@@ -1,16 +1,9 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Ovest,Las Vegas,Los Angeles,28/11/2026,18:15,Challenger 850,15,6353
-USA Ovest,San Jose,Los Angeles,28/11/2026,18:15,Challenger 850,15,7548
-USA Ovest,Las Vegas,Los Angeles,28/11/2026,18:45,Challenger 850,15,6355
-USA Ovest,Houston,North Platte,28/11/2026,21:18,Challenger 604,10,17844
-USA Est,Knoxville,Pittsburgh,28/11/2026,21:30,King Air B200,8,3562
-USA Est,Stuart,Orlando,28/11/2026,21:36,Citation V,7,2994
 USA Ovest,Seattle,Las Vegas,28/11/2026,21:45,Challenger 604,9,7086
 USA Ovest,Colorado Springs,Oklahoma City,28/11/2026,21:54,Learjet 60,8,9326
-USA Est,Louisville,Nashville,28/11/2026,22:57,Phenom 300,7,11513
+USA Est,Louisville,Nashville,28/11/2026,23:00,Phenom 300,7,11513
 USA Est,Charleston,Knoxville,28/11/2026,,King Air F90,7,5068
 USA Est,Chicago,Rochester,28/11/2026,,Challenger 300,9,20836
-USA Est,Greensboro,Dallas,28/11/2026,,Citation Ultra,7,10247
 USA Est,Greensboro,Houston,28/11/2026,,Citation Ultra,7,9786
 USA Ovest,Houston,Las Vegas,28/11/2026,,Premier I,6,4722
 USA Ovest,Houston,Uvalde,28/11/2026,,Citation XLS,9,6678
@@ -19,10 +12,8 @@ USA Ovest,Santa Fe,Cabo San Lucas,28/11/2026,,Learjet 60,8,17268
 USA Ovest,Houston,Cabo San Lucas,29/11/2026,00:18,Challenger 300,9,21527
 USA Est,Chicago,Kansas City,29/11/2026,01:39,Phenom 300,7,11513
 USA Ovest,Omaha,Broomfield,29/11/2026,02:00,Gulfstream G-280,8,11282
-USA Est,Knoxville,Atlanta,29/11/2026,02:30,King Air C90GT,7,3110
 USA Ovest,Dallas,Tucson,29/11/2026,03:00,Learjet 60,8,18880
 USA Ovest,Houston,Dallas,29/11/2026,03:00,Citation Ultra,7,4146
-USA Est,Atlanta,Knoxville,29/11/2026,03:48,King Air C90GT,7,2880
 USA Ovest,Little Rock,Dallas,29/11/2026,04:03,Citation Ultra,7,4951
 Altre Tratte,San Juan,Dayton,29/11/2026,05:30,Global 5000,14,29833
 UK & Irlanda,London,Birmingham,29/11/2026,06:15,Phenom 100,4,2113
@@ -39,6 +30,7 @@ Europa Centrale,Prague,Cairo,29/11/2026,09:30,Praetor 600,10,20434
 USA Ovest,Conroe,Atlanta,29/11/2026,09:44,Legacy 650,13,15656
 Europa Centrale,Zurich,Dortmund,29/11/2026,09:45,Citation Mustang,4,1836
 USA Ovest,Las Vegas,La Paz,29/11/2026,10:00,Learjet 45XR,8,5006
+UK & Irlanda,London,Zurich,29/11/2026,10:00,Pilatus PC-24,8,8548
 USA Ovest,Los Angeles,Santa Ana,29/11/2026,10:00,Challenger 850,15,6312
 Europa Centrale,Prague,Belgrade,29/11/2026,10:15,Phenom 300,7,6072
 Europa Centrale,Geneva,Amsterdam,29/11/2026,11:00,Pilatus PC-12/47E (NG),6,6997
@@ -47,8 +39,6 @@ USA Est,Toronto,Sarasota,29/11/2026,11:12,Challenger 350,9,19686
 USA Ovest,Houston,Vail,29/11/2026,11:26,Challenger 604,10,21298
 USA Ovest,Las Vegas,Mazatlan,29/11/2026,11:30,Citation XLS,8,5674
 Europa Centrale,Clermont-Ferrand,Venice,29/11/2026,11:45,Citation XLS,7,5381
-USA Est,Toronto,Naples (Stati Uniti),29/11/2026,11:45,Citation Ultra,7,13636
-USA Ovest,Houston,Kalispell,29/11/2026,11:57,Challenger 604,12,26131
 USA Est,Toronto,Tampa,29/11/2026,12:12,Challenger 350,9,23477
 Balcani / EST-EU,Rijeka,Lugano,29/11/2026,12:15,Pilatus PC-24,8,6211
 Europa Centrale,Augsburg,Paris,29/11/2026,12:30,Citation XLS+,9,4978
@@ -62,11 +52,10 @@ Europa Centrale,Geneva,London,29/11/2026,14:05,Citation Mustang,4,1836
 Europa Centrale,Paris,Brussels,29/11/2026,14:25,Citation Mustang,4,2390
 Europa Centrale,Muenster,London,29/11/2026,14:45,Phenom 300,9,5628
 USA Est,Green Bay,Everett,29/11/2026,15:00,Learjet 60XR,7,27743
-UK & Irlanda,Jersey,Augsburg,29/11/2026,15:00,Beechjet 400A,8,11540
+UK & Irlanda,Jersey,Augsburg,29/11/2026,15:00,Beechjet 400A,8,12210
 USA Est,Cleveland,New York,29/11/2026,15:30,Challenger 850,15,6397
 USA Ovest,Los Angeles,Las Vegas,29/11/2026,15:30,Challenger 850,15,6347
 USA Ovest,Los Angeles,Santa Ana,29/11/2026,15:30,Challenger 850,15,6324
-USA Ovest,Houston,Amarillo,29/11/2026,15:42,Citation XLS,9,10937
 USA Est,Cleveland,New York,29/11/2026,16:00,Challenger 850,15,6397
 USA Ovest,Dallas,Minneapolis,29/11/2026,16:00,Challenger 300,8,13816
 USA Ovest,Calgary,Las Vegas,29/11/2026,16:15,Gulfstream G-550,18,11725
@@ -91,7 +80,6 @@ USA Ovest,Phoenix,Las Vegas,29/11/2026,19:00,Citation XLS,8,3938
 USA Ovest,Phoenix,Las Vegas,29/11/2026,19:30,Citation XLS,8,3329
 USA Ovest,Vancouver,Las Vegas,29/11/2026,20:00,Challenger 604,9,8521
 USA Est,Tupelo,Paducah,29/11/2026,20:21,Phenom 300,7,11052
-USA Ovest,Austin,Houston,29/11/2026,20:54,Citation XLS,9,4261
 USA Ovest,Dallas,Houston,29/11/2026,21:00,Pilatus PC 12,7,3570
 USA Ovest,Seattle,Phoenix,29/11/2026,21:00,Legacy 600,13,18995
 Europa Centrale,Budapest,Belgrade,29/11/2026,21:15,Citation XLS,9,6788
@@ -125,6 +113,7 @@ Europa Centrale,Geneva,Rotterdam,30/11/2026,09:00,Pilatus PC-12/47E (NG),6,7684
 Europa Centrale,Zurich,Madrid,30/11/2026,09:00,Falcon 2000EX EASy,9,13927
 Europa Centrale,Geneva,Augsburg,30/11/2026,09:30,Phenom 300E,8,7657
 Europa Centrale,Geneva,Augsburg,30/11/2026,10:00,Phenom 300E,8,7657
+USA Ovest,Kahului,Las Vegas,30/11/2026,10:00,Challenger 604,12,19290
 Balcani / EST-EU,Istanbul,Cologne,30/11/2026,10:15,Challenger 300,9,18132
 Europa Centrale,Munich,Altenrhein,30/11/2026,11:00,Phenom 300,8,3323
 Europa Centrale,Zurich,Milan,30/11/2026,11:45,Citation M2,6,2856
