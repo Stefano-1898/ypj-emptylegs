@@ -1,3 +1,4 @@
+30/11/2026 19:16:50 — Controllo automatico OK: accesso valido, 263 voli in community, 111 con partenza Europa/Med/Medio Oriente, di cui 111 non presenti su Telegram.
 30/11/2026 17:16:17 — Controllo automatico OK: accesso valido, 257 voli in community, 103 con partenza Europa/Med/Medio Oriente, di cui 103 non presenti su Telegram.
 30/11/2026 15:16:16 — Controllo automatico OK: accesso valido, 247 voli in community, 94 con partenza Europa/Med/Medio Oriente, di cui 94 non presenti su Telegram.
 30/11/2026 13:16:14 — Controllo automatico OK: accesso valido, 246 voli in community, 90 con partenza Europa/Med/Medio Oriente, di cui 90 non presenti su Telegram.
@@ -198,4 +199,3 @@
 11/11/2026 01:16:40 — Errore: TimeoutError: Page.goto: Timeout 30000ms exceeded.
 Call log:
   - navigating to "https://community.raffaprivatejet.com/voli", waiting until "networkidle"
-
