@@ -1,3 +1,4 @@
+30/11/2026 23:16:25 — Controllo automatico OK: accesso valido, 276 voli in community, 122 con partenza Europa/Med/Medio Oriente, di cui 122 non presenti su Telegram.
 30/11/2026 21:16:15 — Controllo automatico OK: accesso valido, 275 voli in community, 118 con partenza Europa/Med/Medio Oriente, di cui 118 non presenti su Telegram.
 30/11/2026 19:16:50 — Controllo automatico OK: accesso valido, 263 voli in community, 111 con partenza Europa/Med/Medio Oriente, di cui 111 non presenti su Telegram.
 30/11/2026 17:16:17 — Controllo automatico OK: accesso valido, 257 voli in community, 103 con partenza Europa/Med/Medio Oriente, di cui 103 non presenti su Telegram.
@@ -198,4 +199,3 @@
 11/11/2026 09:16:15 — Controllo automatico OK: accesso valido, 289 voli in community, 83 con partenza Europa/Med/Medio Oriente, di cui 83 non presenti su Telegram.
 11/11/2026 07:16:18 — Controllo automatico OK: accesso valido, 301 voli in community, 92 con partenza Europa/Med/Medio Oriente, di cui 92 non presenti su Telegram.
 11/11/2026 01:16:40 — Errore: TimeoutError: Page.goto: Timeout 30000ms exceeded.
-Call log:
