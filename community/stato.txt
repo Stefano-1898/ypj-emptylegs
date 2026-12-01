@@ -1,3 +1,4 @@
+01/12/2026 19:19:11 — Controllo automatico OK: accesso valido, 252 voli in community, 112 con partenza Europa/Med/Medio Oriente, di cui 112 non presenti su Telegram.
 01/12/2026 17:16:17 — Controllo automatico OK: accesso valido, 241 voli in community, 109 con partenza Europa/Med/Medio Oriente, di cui 109 non presenti su Telegram.
 01/12/2026 15:21:48 — Errore: Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell
 ╔════════════════════════════════════
@@ -198,4 +199,3 @@
 11/11/2026 23:16:21 — Controllo automatico OK: accesso valido, 314 voli in community, 109 con partenza Europa/Med/Medio Oriente, di cui 109 non presenti su Telegram.
 11/11/2026 21:16:18 — Controllo automatico OK: accesso valido, 311 voli in community, 110 con partenza Europa/Med/Medio Oriente, di cui 110 non presenti su Telegram.
 11/11/2026 19:16:13 — Controllo automatico OK: accesso valido, 305 voli in community, 108 con partenza Europa/Med/Medio Oriente, di cui 108 non presenti su Telegram.
-11/11/2026 17:25:55 — Errore: Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1254/chrome-headless-shell-linux64/chrome-headless-shell
