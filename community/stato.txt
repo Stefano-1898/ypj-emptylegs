@@ -1,3 +1,5 @@
+01/12/2026 15:21:48 — Errore: Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════
 01/12/2026 13:16:49 — Controllo automatico OK: accesso valido, 240 voli in community, 104 con partenza Europa/Med/Medio Oriente, di cui 104 non presenti su Telegram.
 01/12/2026 11:16:14 — Controllo automatico OK: accesso valido, 242 voli in community, 102 con partenza Europa/Med/Medio Oriente, di cui 102 non presenti su Telegram.
 01/12/2026 09:16:57 — Controllo automatico OK: accesso valido, 250 voli in community, 101 con partenza Europa/Med/Medio Oriente, di cui 101 non presenti su Telegram.
@@ -198,4 +200,3 @@
 11/11/2026 17:25:55 — Errore: Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1254/chrome-headless-shell-linux64/chrome-headless-shell
 ╔════════════════════════════════════
 11/11/2026 15:25:53 — Errore: Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1254/chrome-headless-shell-linux64/chrome-headless-shell
-╔════════════════════════════════════
