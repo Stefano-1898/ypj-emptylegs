@@ -1,6 +1,5 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA Ovest,San Francisco,Las Vegas,05/12/2026,18:15,Gulfstream G-550,15,8411
-USA Est,Cleveland,Nantucket,05/12/2026,19:25,Hawker 800XP,9,12895
 USA Est,Albany,Titusville,05/12/2026,,Learjet 60,8,21995
 USA Ovest,Santa Barbara,Las Vegas,05/12/2026,,Premier I,6,4774
 USA Ovest,Santa Fe,Las Vegas,06/12/2026,00:00,Premier I,6,4774
@@ -20,13 +19,14 @@ Europa Centrale,Nice,Sevilla,06/12/2026,11:30,Falcon 2000EX EASy,9,15134
 USA Est,Kitchener,Montreal,06/12/2026,11:48,Citation XLS,8,5312
 Europa Centrale,Memmingen,Zurich,06/12/2026,12:00,Challenger 300,8,6810
 USA Ovest,Bakersfield,Camarillo,06/12/2026,12:15,Learjet 45XR,8,3289
+USA Ovest,Las Vegas,Los Angeles,06/12/2026,12:15,Learjet 60,7,4340
 USA Ovest,Bakersfield,Las Vegas,06/12/2026,12:30,Learjet 45XR,8,3322
 USA Ovest,Las Vegas,Los Angeles,06/12/2026,12:30,Learjet 60,7,4709
 Iberia,Madrid,Valencia,06/12/2026,12:45,Citation Mustang,4,1836
 USA Est,Atlanta,New York,06/12/2026,12:54,Citation Ultra,7,7915
 Iberia,Malaga,Faro,06/12/2026,13:00,Phenom 300,7,10890
-USA Ovest,Camarillo,Las Vegas,06/12/2026,13:30,Hawker 900XP,8,3970
 USA Ovest,Camarillo,Ontario,06/12/2026,13:30,Hawker 900XP,8,4631
+USA Ovest,Camarillo,Las Vegas,06/12/2026,13:30,Hawker 900XP,8,3970
 Europa Centrale,Dortmund,Paderborn,06/12/2026,13:30,Phenom 300,9,4225
 Europa Centrale,Oslo,Belgrade,06/12/2026,13:30,Citation XLS+,9,21912
 Italia,Milan,St Moritz,06/12/2026,13:45,Pilatus PC-24,8,4762
@@ -36,8 +36,8 @@ UK & Irlanda,Manchester,Birmingham,06/12/2026,14:00,Phenom 100,4,1452
 Italia,Milan,Lugano,06/12/2026,14:00,Citation CJ1,5,1555
 USA Ovest,San Diego,Santa Ana,06/12/2026,14:00,Challenger 850,15,6979
 USA Ovest,Houston,McKinney,06/12/2026,14:15,Citation Ultra,7,4192
-UK & Irlanda,London,Munich,06/12/2026,14:15,Challenger 300,8,18030
 UK & Irlanda,London,Memmingen,06/12/2026,14:15,Challenger 300,8,15973
+UK & Irlanda,London,Munich,06/12/2026,14:15,Challenger 300,8,18030
 USA Ovest,San Diego,Santa Ana,06/12/2026,14:15,Challenger 850,15,6979
 USA Ovest,San Diego,Las Vegas,06/12/2026,14:30,Challenger 850,15,6424
 Europa Centrale,Lyon,Maastricht,06/12/2026,14:40,Citation Mustang,4,2390
@@ -85,7 +85,7 @@ USA Ovest,Conroe,Dallas,07/12/2026,13:45,Challenger 850,15,6438
 USA Ovest,Los Angeles,Las Vegas,07/12/2026,14:00,Hawker 900XP,8,3924
 USA Ovest,Midland,Las Vegas,07/12/2026,15:00,Challenger 604,12,9574
 USA Ovest,Santa Barbara,Las Vegas,07/12/2026,15:30,Learjet 60XR,7,3974
-Europa Centrale,Paris,London,07/12/2026,17:30,Falcon 2000EX EASy,9,9241
+Europa Centrale,Paris,London,07/12/2026,17:00,Falcon 2000EX EASy,9,9241
 Europa Centrale,Munich,Memmingen,07/12/2026,17:45,Challenger 300,8,6810
 Europa Centrale,Munich,Prague,07/12/2026,17:45,Challenger 300,8,8680
 Europa Centrale,Prague,Berlin,07/12/2026,18:00,Citation CJ2,7,3234
@@ -98,9 +98,9 @@ USA Ovest,Las Vegas,Colorado Springs,08/12/2026,00:20,Learjet 60,7,15130
 USA Est,Cleveland,Charleston,08/12/2026,00:24,Learjet 45,7,12895
 Altre Tratte,Panama City (Panama),Fort Lauderdale,08/12/2026,00:45,Phenom 300,7,17689
 USA Ovest,San Antonio,Houston,08/12/2026,02:42,Citation XLS,9,4889
-UK & Irlanda,London,Paris,08/12/2026,08:00,Pilatus PC-24,8,7333
 UK & Irlanda,Oxford,Milan,08/12/2026,08:00,Pilatus PC-24,8,15187
 Europa Centrale,Annecy,Chambery,08/12/2026,08:45,Citation Mustang,4,2508
+Europa Centrale,Geneva,Paris,08/12/2026,09:00,Pilatus PC-24,8,7987
 Europa Centrale,Oslo,London,08/12/2026,09:45,Citation XLS+,9,16468
 USA Ovest,Houston,Austin,08/12/2026,10:15,Challenger 604,10,7681
 Europa Centrale,Vienna,Geneva,08/12/2026,10:45,Challenger 350,9,23694
@@ -171,10 +171,12 @@ USA Ovest,Phoenix,Santa Fe,10/12/2026,15:54,Gulfstream G-280,8,7100
 USA Ovest,Houston,Austin,10/12/2026,17:33,Citation V,7,3376
 USA Est,Tampa,Toronto,10/12/2026,18:00,Citation Ultra,7,11033
 USA Ovest,Houston,San Angelo,10/12/2026,20:48,Citation Ultra,7,5472
+Europa Centrale,Geneva,Belgrade,10/12/2026,21:15,Citation XLS+,9,14048
 USA Ovest,Las Vegas,Santa Ana,10/12/2026,,Premier I,6,4774
 USA Ovest,Santa Ana,Las Vegas,10/12/2026,,Premier I,6,4774
 USA Est,Miami,Toronto,11/12/2026,00:00,Citation XLS+,8,19694
 USA Ovest,San Antonio,Houston,11/12/2026,00:27,Citation Ultra,7,3376
+Europa Centrale,Geneva,Chisinau,11/12/2026,07:15,Citation XLS+,9,19493
 USA Ovest,Las Vegas,Los Angeles,11/12/2026,08:15,Challenger 850,15,6451
 USA Ovest,Las Vegas,Los Angeles,11/12/2026,08:15,Challenger 850,15,6451
 USA Ovest,Las Vegas,Los Angeles,11/12/2026,08:15,Challenger 850,15,6451
@@ -191,6 +193,7 @@ Europa Centrale,Geneva,Milan,11/12/2026,14:15,Citation M2,6,4588
 Europa Centrale,Berne,Hamburg,11/12/2026,14:30,Phenom 100,7,10253
 Europa Centrale,Geneva,Bucharest,11/12/2026,14:30,Citation XLS+,8,19207
 USA Ovest,Los Angeles,Las Vegas,11/12/2026,14:30,Challenger 850,15,6428
+Europa Centrale,Chambery,Geneva,11/12/2026,15:00,Citation XLS+,9,4186
 Europa Centrale,Chambery,Geneva,11/12/2026,15:00,Citation XLS,9,4186
 Europa Centrale,Dresden,Wroclaw,11/12/2026,16:15,Citation M2,6,4588
 Benelux,Rotterdam,Southampton,11/12/2026,17:00,Citation CJ2,7,4777
@@ -209,7 +212,7 @@ USA Ovest,Las Vegas,Los Angeles,12/12/2026,08:45,Challenger 850,15,6440
 Europa Centrale,Nice,Dusseldorf,12/12/2026,10:15,Phenom 300,9,13178
 Europa Centrale,Dusseldorf,Paderborn,12/12/2026,11:00,Phenom 300,9,4472
 Europa Centrale,Warsaw,Munich,12/12/2026,11:00,Global 5000,14,13332
-Benelux,Brussels,Hamburg,12/12/2026,13:00,Pilatus PC-24,8,12288
+USA Ovest,Las Vegas,Los Angeles,12/12/2026,12:15,Hawker 900XP,8,3978
 UK & Irlanda,Edinburgh,Jersey,12/12/2026,13:00,Phenom 100,4,3871
 UK & Irlanda,Birmingham,Stuttgart,12/12/2026,14:00,Citation M2,6,10360
 Europa Centrale,Frankfurt,Speyer,12/12/2026,14:00,Citation XLS+,9,4536
@@ -239,4 +242,6 @@ USA Ovest,San Angelo,Houston,15/12/2026,17:03,Citation V,7,4656
 USA Est,Ottawa,Toronto,15/12/2026,21:00,Challenger 604,10,7438
 USA Ovest,Houston,New Orleans,15/12/2026,22:03,Citation Ultra,7,4192
 USA Ovest,Phoenix,Dallas,15/12/2026,,Citation Ultra,7,8730
+Europa Centrale,Poznan,Paris,21/12/2026,14:30,Citation XLS,8,5760
 Europa Centrale,Frankfurt,Paris,21/12/2026,20:45,Citation XLS,8,6240
+Europa Centrale,Paris,Poznan,27/12/2026,09:15,Citation XLS,8,6864
