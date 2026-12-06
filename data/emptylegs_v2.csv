@@ -1,8 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Ovest,San Diego,Santa Ana,06/12/2026,14:15,Challenger 850,15,6979
-USA Ovest,San Diego,Las Vegas,06/12/2026,14:30,Challenger 850,15,6424
-USA Ovest,San Francisco,Las Vegas,06/12/2026,16:00,Gulfstream G-550,15,9128
-USA Ovest,El Paso,Vail,06/12/2026,17:10,Learjet 60,8,17106
 USA Ovest,Kelowna,Calgary,06/12/2026,17:30,Beech 1900D,18,4250
 USA Ovest,Phoenix,Jackson,06/12/2026,17:48,Citation XLS,8,9660
 USA Est,Birmingham (Stati Uniti),Springfield,06/12/2026,18:20,Learjet 60,7,14081
@@ -12,6 +8,7 @@ USA Ovest,Las Vegas,Los Angeles,06/12/2026,21:15,Citation XLS,8,3326
 USA Ovest,Carlsbad,Las Vegas,06/12/2026,,Premier I,6,4772
 USA Ovest,Las Vegas,Phoenix,06/12/2026,,Premier I,6,4772
 USA Ovest,Sacramento,Las Vegas,06/12/2026,,Premier I,6,4772
+USA Est,New York,Toronto,07/12/2026,02:21,Challenger 300,9,8581
 USA Ovest,Las Vegas,Ontario,07/12/2026,05:45,Hawker 900XP,8,4694
 USA Ovest,Dallas,Houston,07/12/2026,08:00,Gulfstream G-IV,14,8496
 UK & Irlanda,London,Asturias,07/12/2026,08:00,Phenom 300,7,10890
@@ -25,22 +22,25 @@ Balcani / EST-EU,Dubrovnik,Cannes,07/12/2026,10:00,Pilatus PC-24,8,10933
 Europa Centrale,Innsbruck,Venice,07/12/2026,10:30,Citation Mustang,4,1968
 USA Ovest,Houston,New Orleans,07/12/2026,11:00,Citation CJ3+,6,5936
 USA Ovest,Las Vegas,Phoenix,07/12/2026,11:00,Citation XLS,8,3347
+USA Ovest,Las Vegas,Phoenix,07/12/2026,11:30,Citation XLS,8,3661
+Europa Centrale,Zurich,Milan,07/12/2026,11:45,Pilatus PC-24,8,4762
 Europa Centrale,Bratislava,Belgrade,07/12/2026,12:00,Citation XLS,9,7998
 USA Ovest,Las Vegas,Phoenix,07/12/2026,12:00,Citation XLS,8,3347
-Europa Centrale,Chambery,Milan,07/12/2026,12:30,Phenom 300,7,10560
+UK & Irlanda,London,Berne,07/12/2026,12:00,Phenom 100,7,10253
 UK & Irlanda,Manchester,Marrakech,07/12/2026,12:30,Phenom 300,7,14719
 UK & Irlanda,Northolt,Rotterdam,07/12/2026,12:30,Citation CJ2,7,3218
-Europa Centrale,Zurich,Milan,07/12/2026,12:45,Pilatus PC-24,8,4762
 Europa Centrale,Geneva,Milan,07/12/2026,13:00,Citation Mustang,4,1968
 UK & Irlanda,Northolt,Paris,07/12/2026,13:00,Citation XLS,9,4536
 Benelux,Luxembourg,Basel,07/12/2026,13:15,Citation Mustang,4,1836
 USA Ovest,Conroe,Dallas,07/12/2026,13:45,Challenger 850,15,6438
 USA Ovest,Conroe,Las Vegas,07/12/2026,13:45,Challenger 850,15,12005
 USA Ovest,Los Angeles,Las Vegas,07/12/2026,14:00,Hawker 900XP,8,3924
+Europa Centrale,Chambery,Athens,07/12/2026,14:15,Phenom 300,7,12920
 USA Ovest,Midland,Las Vegas,07/12/2026,15:00,Challenger 604,12,9574
 USA Ovest,Santa Barbara,Las Vegas,07/12/2026,15:30,Learjet 60XR,7,3974
 USA Est,New York,Dallas,07/12/2026,16:12,Gulfstream G-IV,14,32814
 Europa Centrale,Paris,London,07/12/2026,17:00,Falcon 2000EX EASy,9,9241
+Europa Centrale,Cannes,Jersey,07/12/2026,17:25,Citation Mustang,4,2390
 Europa Centrale,Munich,Memmingen,07/12/2026,17:45,Challenger 300,8,6810
 Europa Centrale,Munich,Prague,07/12/2026,17:45,Challenger 300,8,8680
 Europa Centrale,Prague,Berlin,07/12/2026,18:00,Citation CJ2,7,3234
@@ -65,7 +65,8 @@ Europa Centrale,Stuttgart,Klagenfurt,08/12/2026,11:30,Citation M2,6,6515
 USA Ovest,San Antonio,Geneva,08/12/2026,12:00,Gulfstream G-500,15,164868
 Europa Centrale,Memmingen,Prague,08/12/2026,13:00,Challenger 300,8,9616
 Italia,Milan,Zurich,08/12/2026,13:00,Pilatus PC-12/47E (NG),6,4252
-Europa Centrale,Frankfurt,Northolt,08/12/2026,14:30,Citation XLS,9,5702
+Europa Centrale,Munich,Prague,08/12/2026,13:15,Challenger 300,8,8680
+Europa Centrale,Frankfurt,Northolt,08/12/2026,14:00,Citation XLS,9,5702
 USA Ovest,Los Angeles,Las Vegas,08/12/2026,14:30,Learjet 60,7,3965
 Europa Centrale,Nice,Munich,08/12/2026,15:45,Challenger 350,9,20750
 Europa Centrale,Oslo,London,08/12/2026,15:45,Citation XLS+,9,16468
@@ -92,7 +93,6 @@ Benelux,Amsterdam,Dortmund,09/12/2026,07:45,Phenom 300,9,4308
 Europa Centrale,Geneva,Paris,09/12/2026,07:45,Citation XLS+,9,7998
 USA Ovest,Phoenix,Dallas,09/12/2026,08:15,Learjet 60XR,7,5341
 Europa Centrale,Annecy,Zurich,09/12/2026,09:00,Pilatus PC-24,8,6446
-Balcani / EST-EU,Belgrade,Paris,09/12/2026,09:00,Citation XLS,8,14760
 Europa Centrale,Rennes,London,09/12/2026,09:00,Pilatus PC-24,8,8410
 Europa Centrale,Warsaw,Copenhagen,09/12/2026,09:30,Gulfstream G-650ER,15,24773
 UK & Irlanda,London,Sevilla,09/12/2026,09:45,Pilatus PC-24,8,21732
@@ -102,6 +102,7 @@ USA Est,Toronto,New York,09/12/2026,12:48,Citation Ultra,7,4250
 Europa Centrale,Zurich,Paderborn,09/12/2026,13:15,Phenom 300E,9,4852
 Europa Centrale,Zurich,Paderborn,09/12/2026,13:30,Phenom 300E,9,7030
 Europa Centrale,Swidnik,Vienna,09/12/2026,13:45,Citation XLS+,9,5639
+USA Ovest,Provo,Phoenix,09/12/2026,14:12,Learjet 60,7,13034
 Europa Centrale,Berne,Cuneo,09/12/2026,15:00,Gulfstream G-280,9,6865
 Italia,Rome,Speyer,09/12/2026,15:00,Citation XLS,7,7294
 USA Ovest,Phoenix,Las Vegas,09/12/2026,16:45,Citation XLS,8,3360
@@ -125,6 +126,7 @@ USA Ovest,Las Vegas,Los Angeles,10/12/2026,12:00,Challenger 850,15,6436
 USA Ovest,San Diego,Las Vegas,10/12/2026,12:30,Citation XLS,8,3346
 Europa Centrale,Tremuson,Paris,10/12/2026,12:30,Citation Mustang,4,6385
 USA Ovest,Las Vegas,Los Angeles,10/12/2026,12:45,Challenger 850,15,6433
+Balcani / EST-EU,Belgrade,Paris,10/12/2026,13:00,Citation XLS,8,14760
 Italia,Rome,Geneva,10/12/2026,13:15,Citation M2,6,10034
 Europa Centrale,Helsinki,Friedrichshafen,10/12/2026,14:00,Falcon 2000EX EASy,9,26885
 USA Ovest,Phoenix,Broomfield,10/12/2026,15:09,Challenger 605,10,10940
