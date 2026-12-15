@@ -1,31 +1,23 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,San Francisco,Las Vegas,15/12/2026,10:30,Challenger 850,15,6454
-USA,Los Angeles,Las Vegas,15/12/2026,12:00,Challenger 850,15,5881
 USA,San Francisco,Las Vegas,15/12/2026,13:00,Challenger 850,15,7139
-USA,Cleveland,Buffalo,15/12/2026,15:42,Learjet 45,7,4805
+USA,Cleveland,Buffalo,15/12/2026,15:42,Learjet 45,7,4802
 USA,San Jose,Las Vegas,15/12/2026,15:45,Citation XLS,8,3372
-USA,Stuart,New Orleans,15/12/2026,16:00,Learjet 60,8,18318
+USA,Stuart,New Orleans,15/12/2026,16:00,Learjet 60,8,18311
 USA,Santa Ana,San Diego,15/12/2026,16:15,Challenger 850,15,6360
-Europa Centrale,Paris,Caen,15/12/2026,17:00,Citation CJ2,6,4230
-USA,San Angelo,Houston,15/12/2026,17:03,Citation V,7,4696
-Europa Centrale,Lille,Paris,15/12/2026,17:45,Citation CJ2,6,5780
-Europa Centrale,Lille,Luxembourg,15/12/2026,18:00,Citation CJ2,6,5674
-Altre Tratte,North Eleuthera,Toronto,15/12/2026,19:00,Citation XLS,8,20012
-USA,Fort Lauderdale,New York,15/12/2026,19:10,Learjet 60,8,18906
-Europa Centrale,Paris,Friedrichshafen,15/12/2026,19:15,Phenom 300E,9,7885
-Benelux,Antwerp,Dublin,15/12/2026,19:25,Citation Mustang,4,1452
-Benelux,Brussels,Paris,15/12/2026,20:00,Citation CJ2+,6,2795
+USA,San Angelo,Houston,15/12/2026,17:03,Citation V,7,4698
+Altre Tratte,North Eleuthera,Toronto,15/12/2026,19:00,Citation XLS,8,20016
+USA,Fort Lauderdale,New York,15/12/2026,19:10,Learjet 60,8,18898
 UK & Irlanda,London,Brussels,15/12/2026,20:30,Phenom 300,9,4349
-USA,Key West,Fort Myers,15/12/2026,21:00,Hawker 900XP,8,7152
-USA,Phoenix,Las Vegas,15/12/2026,21:42,Citation Ultra,7,4696
+USA,Key West,Fort Myers,15/12/2026,21:00,Hawker 900XP,8,7150
+USA,Phoenix,Las Vegas,15/12/2026,21:42,Citation Ultra,7,4698
 Iberia,Madrid,Ostrava,15/12/2026,21:45,Global 5000,16,27085
-USA,Houston,New Orleans,15/12/2026,22:03,Citation Ultra,7,4225
-USA,Baltimore,Titusville,15/12/2026,,Learjet 60,8,21488
-USA,Santa Fe,Naples (Stati Uniti),15/12/2026,,Challenger 300,8,30060
-USA,Buffalo,Cleveland,16/12/2026,01:42,Learjet 45,7,4805
-USA,Atlanta,Cleveland,16/12/2026,05:00,Learjet 45,7,8327
-Europa Centrale,Muenster,Hamburg,16/12/2026,06:15,Phenom 300,9,4225
+USA,Houston,New Orleans,15/12/2026,22:03,Citation Ultra,7,4228
+USA,Baltimore,Titusville,15/12/2026,,Learjet 60,8,21480
+USA,Santa Fe,Naples (Stati Uniti),15/12/2026,,Challenger 300,8,30048
+USA,Buffalo,Cleveland,16/12/2026,01:42,Learjet 45,7,4802
+USA,Atlanta,Cleveland,16/12/2026,05:00,Learjet 45,7,8324
 UK & Irlanda,London,Belgrade,16/12/2026,07:00,Citation XLS,9,18888
+Europa Centrale,Speyer,Hamburg,16/12/2026,07:00,Citation XLS,7,4536
 Benelux,Antwerp,Durham Tees Valley,16/12/2026,07:15,Embraer ERJ 135,30,15775
 Benelux,Liege,Durham Tees Valley,16/12/2026,07:15,Embraer ERJ 135,30,15973
 Europa Centrale,Vienna,Oxford,16/12/2026,08:30,Citation XLS,8,8357
@@ -34,47 +26,50 @@ Europa Centrale,Geneva,Dole,16/12/2026,08:45,Citation M2,5,2772
 USA,Chicago,Las Vegas,16/12/2026,09:00,Hawker 900XP,8,12067
 Europa Centrale,Vienna,Nice,16/12/2026,09:00,Phenom 300,7,10890
 Europa Centrale,Paris,Humberside,16/12/2026,09:10,Citation Mustang,4,2390
-Europa Centrale,Cologne,London,16/12/2026,09:40,Citation Mustang,4,1856
+Europa Centrale,Cologne,London,16/12/2026,09:35,Citation Mustang,4,1856
 Italia,Ancona,Milan,16/12/2026,10:00,Hawker 400A,7,4978
-Iberia,Malaga,Faro,16/12/2026,10:00,Beechjet 400A,8,8185
 Europa Centrale,Paris,Geneva,16/12/2026,10:00,Global Express XRS,14,13200
 Balcani / EST-EU,Trabzon,Rhodes,16/12/2026,10:15,Citation XLS+,9,15863
 USA,Los Angeles,Las Vegas,16/12/2026,10:30,Hawker 900XP,8,3949
 Balcani / EST-EU,Trabzon,Rhodes,16/12/2026,10:30,Citation XLS+,9,14653
 USA,Toronto,Sault Ste. Marie,16/12/2026,10:48,Citation XLS+,8,6347
+Balcani / EST-EU,Vilnius,Budapest,16/12/2026,11:15,Legacy 650,13,13332
 Benelux,Amsterdam,Paris,16/12/2026,11:30,Pilatus PC-12/47E (NG),6,5167
 Europa Centrale,Berne,Karlsruhe/Baden Baden,16/12/2026,11:45,Phenom 300,8,4775
 USA,Las Vegas,Lynchburg,16/12/2026,12:00,Learjet 60,7,10477
 Italia,Bolzano,Munich,16/12/2026,12:13,Citation Mustang,4,1968
 Europa Centrale,Hanover,Bologna,16/12/2026,12:30,Phenom 300,8,10976
-UK & Irlanda,Oxford,Malaga,16/12/2026,13:00,Phenom 300,7,13345
+UK & Irlanda,Oxford,Malaga,16/12/2026,13:00,Phenom 300,7,12262
 Altre Tratte,Marrakech,Porto,16/12/2026,13:30,Phenom 300,7,10890
 Europa Centrale,Muenster,Stuttgart,16/12/2026,13:45,Citation M2,6,3908
-Europa Centrale,Salzburg,Berlin,16/12/2026,14:00,Citation CJ2,7,3460
-Europa Centrale,Nuremberg,Stuttgart,16/12/2026,14:15,Pilatus PC-24,8,4621
+Europa Centrale,Paris,Northolt,16/12/2026,13:55,Citation Mustang,4,2390
+Europa Centrale,Salzburg,Berlin,16/12/2026,14:00,Citation CJ2,7,3234
+Europa Centrale,Nuremberg,Stuttgart,16/12/2026,14:15,Pilatus PC-24,8,4247
+Iberia,Palma Mallorca,Memmingen,16/12/2026,14:15,Phenom 300E,9,10890
+Europa Centrale,Paris,Dortmund,16/12/2026,14:25,Citation Mustang,4,2390
 Iberia,Palma Mallorca,Friedrichshafen,16/12/2026,14:30,Phenom 300E,9,13231
-Europa Centrale,Geneva,Venice,16/12/2026,14:45,Citation CJ1,5,4165
-USA,El Paso,Jackson,16/12/2026,14:48,Learjet 60,8,24659
-Europa Centrale,Friedrichshafen,Paderborn,16/12/2026,15:00,Phenom 300,9,5710
+Europa Centrale,Geneva,Venice,16/12/2026,14:45,Citation CJ1,5,3830
+USA,El Paso,Jackson,16/12/2026,14:48,Learjet 60,8,24649
+Europa Centrale,Friedrichshafen,Paderborn,16/12/2026,15:00,Phenom 300,9,5257
 Europa Centrale,Geneva,Paris,16/12/2026,15:00,Global Express XRS,14,13332
-USA,Palm Springs,Calgary,16/12/2026,15:00,Challenger 300,8,15132
+USA,Palm Springs,Calgary,16/12/2026,15:00,Challenger 300,8,15134
 Europa Centrale,Memmingen,Innsbruck,16/12/2026,15:15,Challenger 300,8,6810
-USA,Detroit,Pierre,16/12/2026,15:42,Learjet 60,7,25716
+USA,Detroit,Pierre,16/12/2026,15:42,Learjet 60,7,25706
 USA,Thermal,Las Vegas,16/12/2026,15:45,Learjet 60XR,7,3935
-USA,Jacksonville,West Palm Beach,16/12/2026,16:00,Citation XLS,8,5755
+USA,Jacksonville,West Palm Beach,16/12/2026,16:00,Citation XLS,8,5754
 USA,Sacramento,Las Vegas,16/12/2026,16:00,Challenger 850,15,6443
 USA,Thermal,Las Vegas,16/12/2026,16:30,Learjet 60XR,7,3955
-USA,Middletown,Cleveland,16/12/2026,17:09,Challenger 605,12,10675
+USA,Middletown,Cleveland,16/12/2026,17:09,Challenger 605,12,10672
 Iberia,Ibiza,Nice,16/12/2026,17:30,Gulfstream G-280,9,11352
 Europa Centrale,Paris,Milan,16/12/2026,17:30,Hawker 400A,7,10452
-USA,Austin,Vail,16/12/2026,17:48,Learjet 60,8,23603
-USA,Houston,Dallas,16/12/2026,18:03,Citation Ultra,7,4225
+USA,Austin,Vail,16/12/2026,17:48,Learjet 60,8,23593
+USA,Houston,Dallas,16/12/2026,18:03,Citation Ultra,7,4228
 Europa Centrale,Caen,Paris,16/12/2026,19:00,Citation CJ2,6,4747
 UK & Irlanda,Manchester,Memmingen,16/12/2026,19:00,Challenger 300,8,18965
 Europa Centrale,Toulon,Geneva,16/12/2026,19:15,Citation CJ1+,5,4252
-USA,Boca Raton,Toronto,16/12/2026,20:00,Challenger 350,9,18792
-USA,Naples (Stati Uniti),Myrtle Beach,17/12/2026,02:27,Learjet 45,7,9500
-USA,Charleston,Knoxville,17/12/2026,02:42,King Air F90,7,5164
+USA,Boca Raton,Toronto,16/12/2026,20:00,Challenger 350,9,18796
+USA,Naples (Stati Uniti),Myrtle Beach,17/12/2026,02:27,Learjet 45,7,9497
+USA,Charleston,Knoxville,17/12/2026,02:42,King Air F90,7,5168
 Balcani / EST-EU,Rijeka,Manchester,17/12/2026,06:45,Pilatus PC-24,8,18085
 Europa Centrale,Cannes,Oxford,17/12/2026,07:00,Pilatus PC-24,8,14804
 UK & Irlanda,Birmingham,Newquay,17/12/2026,07:30,Phenom 100,4,2771
@@ -82,108 +77,111 @@ Europa Centrale,Dortmund,Muenster,17/12/2026,07:30,Phenom 300,9,4225
 Italia,Verona,Tivat,17/12/2026,07:30,Citation XLS+,9,10418
 Europa Centrale,Stuttgart,Dusseldorf,17/12/2026,07:45,Citation M2,6,5729
 Balcani / EST-EU,Bucharest,Vienna,17/12/2026,08:00,HondaJet,5,8603
+Europa Centrale,Muenster,Dusseldorf,17/12/2026,08:00,Citation M2,6,2390
 USA,Las Vegas,Los Angeles,17/12/2026,08:30,Challenger 850,15,6403
 Italia,Verona,Tivat,17/12/2026,08:30,Citation XLS+,9,10418
 Europa Centrale,Berne,Karlsruhe/Baden Baden,17/12/2026,09:00,Phenom 300,8,4049
-USA,Kauai Island,Las Vegas,17/12/2026,09:01,Gulfstream G-400,14,58122
+USA,Kauai Island,Las Vegas,17/12/2026,09:01,Gulfstream G-400,14,58099
 USA,Sacramento,Los Angeles,17/12/2026,09:15,Challenger 850,15,6520
 Iberia,Ibiza,Nice,17/12/2026,09:45,Gulfstream G-280,9,8548
 Europa Centrale,Paris,Munich,17/12/2026,10:15,Falcon 2000EX EASy,9,9241
-Europa Centrale,Frankfurt,Paderborn,17/12/2026,10:30,Phenom 300,9,4225
+Europa Centrale,Dortmund,Paderborn,17/12/2026,10:45,Phenom 300,9,4225
 Europa Centrale,Sion,London,17/12/2026,12:15,Pilatus PC-24,8,10792
-USA,Boston,Cleveland,17/12/2026,12:42,Hawker 900XP,9,13012
+USA,Boston,Cleveland,17/12/2026,12:42,Hawker 900XP,9,13007
 USA,Santa Ana,Las Vegas,17/12/2026,12:45,Citation XLS,8,3320
 Balcani / EST-EU,Riga,Nice,17/12/2026,13:00,Global Express XRS,13,30427
-Benelux,Antwerp,Dundee,17/12/2026,13:15,Citation XLS,7,7294
-Italia,Rimini,Geneva,17/12/2026,13:15,Pilatus PC-24,8,9950
-USA,El Paso,Houston,17/12/2026,13:24,Learjet 60,8,16206
+Benelux,Antwerp,Dundee,17/12/2026,13:15,Citation XLS,7,6269
+Italia,Rimini,Geneva,17/12/2026,13:15,Pilatus PC-24,8,8548
+USA,El Paso,Houston,17/12/2026,13:24,Learjet 60,8,16199
 Europa Centrale,Graz,Belgrade,17/12/2026,14:00,Citation XLS+,9,7393
 Iberia,Gibraltar,Birmingham,17/12/2026,14:15,Phenom 100,4,9104
 Europa Centrale,Friedrichshafen,Zurich,17/12/2026,15:00,Phenom 300E,9,2904
-Europa Centrale,St Moritz,Paris,17/12/2026,15:00,Pilatus PC-12/47E (NG),6,9743
+Europa Centrale,St Moritz,Paris,17/12/2026,15:00,Pilatus PC-12/47E (NG),6,8370
 Europa Centrale,Zurich,Karlsruhe/Baden Baden,17/12/2026,15:00,Citation XLS,8,4536
-Benelux,Lelystad,Stuttgart,17/12/2026,16:15,Pilatus PC-24,8,8641
+Benelux,Lelystad,Stuttgart,17/12/2026,15:15,Pilatus PC-24,8,8641
 USA,Butte,Las Vegas,17/12/2026,16:45,Challenger 850,15,7079
-USA,Baton Rouge,West Palm Beach,17/12/2026,16:48,Challenger 300,9,14549
-Altre Tratte,San JosÃ© del Cabo,Toronto,17/12/2026,16:48,Challenger 300,9,29530
+USA,Baton Rouge,West Palm Beach,17/12/2026,16:48,Challenger 300,9,14558
+Altre Tratte,San JosÃ© del Cabo,Toronto,17/12/2026,16:48,Challenger 300,9,29534
 Iberia,Palma Mallorca,Zurich,17/12/2026,17:00,Phenom 300E,9,11839
+Europa Centrale,Geneva,Muenster,17/12/2026,19:00,Citation XLS,7,6300
 USA,Salt Lake City,Las Vegas,17/12/2026,19:00,Challenger 604,9,6524
-USA,Sarasota,Toronto,17/12/2026,19:00,Challenger 300,9,16921
-USA,Hayden,Dallas,17/12/2026,20:06,Challenger 300,8,12683
-USA,Windsor,Toronto,17/12/2026,22:00,Citation Ultra,7,3012
-USA,Cleveland,Dallas,17/12/2026,,Hawker 900XP,9,20056
-USA,Houston,Washington,17/12/2026,,Citation Ultra,7,11616
-USA,Aspen,Phoenix,18/12/2026,00:24,Gulfstream G-280,8,9983
-Altre Tratte,Nassau,Cleveland,18/12/2026,00:54,Learjet 45XR,9,18883
-Altre Tratte,Providenciales,Sarasota,18/12/2026,03:30,Challenger 604,10,19476
+USA,Sarasota,Toronto,17/12/2026,19:00,Challenger 300,9,16918
+USA,Hayden,Dallas,17/12/2026,20:06,Challenger 300,8,12678
+USA,Windsor,Toronto,17/12/2026,22:00,Citation Ultra,7,3011
+USA,Cleveland,Dallas,17/12/2026,,Hawker 900XP,9,20048
+USA,Houston,Washington,17/12/2026,,Citation Ultra,7,11624
+USA,Aspen,Phoenix,18/12/2026,00:24,Gulfstream G-280,8,9978
+Altre Tratte,Nassau,Cleveland,18/12/2026,00:54,Learjet 45XR,9,18875
+Altre Tratte,Providenciales,Sarasota,18/12/2026,03:30,Challenger 604,10,19489
 USA,Las Vegas,Tucson,18/12/2026,07:15,Hawker 900XP,8,4036
+Europa Centrale,Frankfurt,Geneva,18/12/2026,07:45,Phenom 300,9,6618
 Benelux,Brussels,Hamburg,18/12/2026,08:15,Citation M2,6,5524
 USA,Toronto,Montreal,18/12/2026,08:59,Citation Excel,7,5208
 Europa Centrale,Bratislava,Kosice,18/12/2026,09:15,Citation XLS+,9,4846
 Europa Centrale,Munich,Sion,18/12/2026,10:00,Phenom 300,9,6618
 Iberia,Palma Mallorca,Zurich,18/12/2026,10:30,Phenom 300E,9,9058
-USA,Calgary,Belgrade (Stati Uniti),18/12/2026,11:56,Challenger 350,8,7648
-Europa Centrale,Geneva,Rome,18/12/2026,12:00,Citation XLS,9,10418
+Europa Centrale,Memmingen,Zurich,18/12/2026,11:15,Phenom 300E,9,3787
+USA,Calgary,Belgrade (Stati Uniti),18/12/2026,11:56,Challenger 350,8,7650
 Europa Centrale,Geneva,Rome,18/12/2026,12:00,Citation XLS+,9,10418
-Altre Tratte,Puerto Vallarta,New York,18/12/2026,12:04,Learjet 60,8,50724
+Europa Centrale,Geneva,Rome,18/12/2026,12:00,Citation XLS,9,10418
+Altre Tratte,Puerto Vallarta,New York,18/12/2026,12:04,Learjet 60,8,50705
 Europa Centrale,Geneva,Rome,18/12/2026,12:30,Citation XLS+,9,10418
-Europa Centrale,Geneva,Muenster,18/12/2026,12:30,Citation XLS,7,6300
 USA,Las Vegas,Seattle,18/12/2026,12:30,Learjet 45XR,8,5468
 Italia,Milan,Rome,18/12/2026,12:30,Hawker 400A,7,8726
-USA,Vail,Toronto,18/12/2026,12:54,Challenger 604,10,20419
-Europa Centrale,Geneva,London,18/12/2026,14:30,Pilatus PC-24,8,17898
-Europa Centrale,Speyer,Antwerp,18/12/2026,14:30,Citation XLS+,9,6584
+USA,Vail,Toronto,18/12/2026,12:54,Challenger 604,10,20416
+UK & Irlanda,Aberdeen,Amsterdam,18/12/2026,13:00,Citation XLS,7,6300
+Europa Centrale,Geneva,London,18/12/2026,14:30,Pilatus PC-24,8,12569
+Europa Centrale,Speyer,Antwerp,18/12/2026,14:30,Citation XLS+,9,4648
 USA,Aspen,Las Vegas,18/12/2026,15:00,Learjet 45XR,8,3893
-Italia,Milan,Antwerp,18/12/2026,15:00,Phenom 300,9,11484
 USA,Oklahoma City,Las Vegas,18/12/2026,15:00,Hawker 900XP,8,7553
 Europa Centrale,Salzburg,Wroclaw,18/12/2026,15:00,Citation M2,6,6568
-USA,Venice (Stati Uniti),Dallas,18/12/2026,15:00,Challenger 300,9,21001
+USA,Venice (Stati Uniti),Dallas,18/12/2026,15:00,Challenger 300,9,21016
 USA,Oklahoma City,Washington,18/12/2026,15:15,Hawker 900XP,8,5989
-USA,New York,Toronto,18/12/2026,16:12,Citation XLS+,8,6833
+USA,New York,Toronto,18/12/2026,16:12,Citation XLS+,8,6834
 USA,Dallas,Las Vegas,18/12/2026,16:15,Gulfstream G-550,15,13165
-USA,Cleveland,Buffalo,18/12/2026,16:18,Beechjet 400A,8,7152
-Europa Centrale,Salzburg,London,18/12/2026,16:30,Pilatus PC-12/47E (NG),6,18151
-USA,El Paso,Los Angeles,18/12/2026,17:00,Learjet 60,8,21488
+USA,Cleveland,Buffalo,18/12/2026,16:18,Beechjet 400A,8,7150
+Europa Centrale,Annecy,London,18/12/2026,16:30,Pilatus PC-12/47E (NG),6,14178
+USA,El Paso,Los Angeles,18/12/2026,17:00,Learjet 60,8,21480
 UK & Irlanda,Oxford,Nuremberg,18/12/2026,17:00,Phenom 300,8,7529
-USA,Dallas,New Orleans,18/12/2026,17:03,Learjet 60,8,9395
+USA,Dallas,New Orleans,18/12/2026,17:03,Learjet 60,8,9391
 USA,Santa Ana,Las Vegas,18/12/2026,18:00,Citation XLS,8,3365
 Europa Centrale,Zurich,Jersey,18/12/2026,18:00,Citation XLS,8,10836
 Europa Centrale,Dusseldorf,Stuttgart,18/12/2026,18:30,Citation M2,6,5552
-USA,Winnipeg,Brandon,18/12/2026,18:30,Citation X,9,5452
-USA,Aspen,Dallas,18/12/2026,18:48,Citation Ultra,7,7510
-USA,Jacksonville,Naples (Stati Uniti),18/12/2026,18:54,Citation XLS,8,6319
+USA,Winnipeg,Brandon,18/12/2026,18:30,Citation X,9,5453
+USA,Aspen,Dallas,18/12/2026,18:48,Citation Ultra,7,7516
+USA,Jacksonville,Naples (Stati Uniti),18/12/2026,18:54,Citation XLS,8,6317
 USA,Salt Lake City,Las Vegas,18/12/2026,19:00,Challenger 604,9,6540
 USA,Santa Barbara,Las Vegas,18/12/2026,19:15,Learjet 45XR,8,3374
-USA,Hobbs,McKinney,18/12/2026,19:32,Citation V,7,5047
-UK & Irlanda,London,Birmingham,18/12/2026,19:45,Phenom 100,4,1892
-USA,Knoxville,Charleston,18/12/2026,19:48,King Air F90,7,4225
-USA,Santa Fe,San Francisco,18/12/2026,20:06,Learjet 60,7,25716
-USA,Minneapolis,Houston,18/12/2026,20:36,Challenger 300,9,22878
-USA,Salt Lake City,El Paso,18/12/2026,21:33,Learjet 60,8,16206
-USA,New Orleans,Jacksonville,18/12/2026,22:18,Citation XLS,8,8010
-USA,Jackson,Phoenix,18/12/2026,,Citation XLS,8,10570
-USA,Miami,Montreal,18/12/2026,,Learjet 60,8,16271
-USA,Naples (Stati Uniti),New York,18/12/2026,,Citation XLS,8,18202
-USA,Phoenix,North Bend,18/12/2026,,Citation XLS,8,13036
-USA,Waukegan,Naples (Stati Uniti),18/12/2026,,Challenger 300,8,29473
-USA,Oklahoma City,Cleveland,19/12/2026,01:42,Learjet 45,7,17708
-USA,Buffalo,Cleveland,19/12/2026,02:30,Beechjet 400A,8,7152
-USA,Gunnison,Hayden,19/12/2026,02:30,Challenger 300,8,5404
+USA,Hobbs,McKinney,18/12/2026,19:32,Citation V,7,5051
+UK & Irlanda,London,Birmingham,18/12/2026,19:45,Phenom 100,4,2156
+USA,Knoxville,Charleston,18/12/2026,19:48,King Air F90,7,4228
+USA,Santa Fe,San Francisco,18/12/2026,20:06,Learjet 60,7,25706
+USA,Minneapolis,Houston,18/12/2026,20:36,Challenger 300,9,22894
+USA,Salt Lake City,El Paso,18/12/2026,21:33,Learjet 60,8,16199
+USA,New Orleans,Jacksonville,18/12/2026,22:18,Citation XLS,8,8006
+USA,Jackson,Phoenix,18/12/2026,,Citation XLS,8,10566
+USA,Miami,Montreal,18/12/2026,,Learjet 60,8,16273
+USA,Naples (Stati Uniti),New York,18/12/2026,,Citation XLS,8,18193
+USA,Oklahoma City,Cleveland,18/12/2026,,Learjet 45,7,15354
+USA,Phoenix,North Bend,18/12/2026,,Citation XLS,8,13031
+USA,Waukegan,Naples (Stati Uniti),18/12/2026,,Challenger 300,8,29462
+USA,Buffalo,Cleveland,19/12/2026,02:30,Beechjet 400A,8,7150
+USA,Gunnison,Hayden,19/12/2026,02:30,Challenger 300,8,5401
 USA,Las Vegas,San Diego,19/12/2026,06:15,Citation XLS,8,3373
 Europa Centrale,Memmingen,Prague,19/12/2026,07:00,Challenger 300,8,9616
-USA,Los Angeles,Phoenix,19/12/2026,07:12,Challenger 300,9,6695
+USA,Los Angeles,Phoenix,19/12/2026,07:12,Challenger 300,9,6692
 Italia,Milan,Madrid,19/12/2026,07:15,Pilatus PC-24,8,24443
-UK & Irlanda,Aberdeen,Amsterdam,19/12/2026,07:30,Citation XLS,7,8946
 Europa Centrale,Budapest,Zurich,19/12/2026,08:00,Phenom 300E,9,7146
 USA,Las Vegas,Sacramento,19/12/2026,08:15,Gulfstream G-550,15,7742
 Europa Centrale,Muenster,Amsterdam,19/12/2026,08:30,Phenom 300,9,4472
+Italia,Milan,Antwerp,19/12/2026,09:00,Phenom 300,9,11484
+Iberia,Malaga,Northolt,19/12/2026,09:15,Beechjet 400A,8,20262
 Europa Centrale,Rzeszow,Hamburg,19/12/2026,09:30,Citation M2,6,13002
-Europa Centrale,Dortmund,Antwerp,19/12/2026,09:45,Phenom 300,9,5173
+Europa Centrale,Salzburg,Sion,19/12/2026,10:30,Pilatus PC-12/47E (NG),6,9400
 Europa Centrale,Berlin,Amsterdam,19/12/2026,11:00,Challenger 300,10,9743
 Altre Tratte,Punta Arenas,Ushuaia,19/12/2026,11:00,Global 5000,13,13332
-Europa Centrale,Annecy,Sion,19/12/2026,11:15,Pilatus PC-12/47E (NG),6,3882
 Europa Centrale,Zurich,Milan,19/12/2026,11:15,Citation M2,6,4588
-USA,El Paso,Cleveland,19/12/2026,11:54,Learjet 60,7,31939
+USA,El Paso,Cleveland,19/12/2026,11:54,Learjet 60,7,31926
 UK & Irlanda,Aberdeen,Amsterdam,19/12/2026,12:00,Citation CJ3,6,9978
 Europa Centrale,Dusseldorf,Geneva,19/12/2026,12:00,Citation CJ2+,6,7212
 Europa Centrale,Basel,Seo de Urgel,19/12/2026,12:15,Citation Mustang,4,5390
@@ -194,151 +192,157 @@ Balcani / EST-EU,Chisinau,Belgrade,19/12/2026,13:00,Citation XLS+,9,11022
 USA,Las Vegas,Los Angeles,19/12/2026,13:00,Challenger 850,15,6469
 Europa Centrale,Lyon,Milan,19/12/2026,13:30,Hawker 400A,7,6484
 Europa Centrale,Innsbruck,Memmingen,19/12/2026,14:15,Phenom 300,9,4472
-USA,Thermal,Winnipeg,19/12/2026,15:30,Citation X,9,24976
-USA,Aspen,Los Angeles,19/12/2026,17:03,Citation XLS,9,13610
-Altre Tratte,Nassau,Toronto,19/12/2026,17:36,Challenger 350,9,20980
-USA,Naples (Stati Uniti),Ottawa,19/12/2026,18:30,Challenger 605,12,22524
-USA,Dallas,Houston,19/12/2026,18:54,Citation Ultra,7,3874
-USA,New York,Dallas,19/12/2026,19:01,Gulfstream G-IV,14,33113
+USA,Thermal,Winnipeg,19/12/2026,15:30,Citation X,9,24979
+USA,Aspen,Los Angeles,19/12/2026,17:03,Citation XLS,9,13620
+Altre Tratte,Nassau,Toronto,19/12/2026,17:36,Challenger 350,9,20983
+USA,Naples (Stati Uniti),Ottawa,19/12/2026,18:30,Challenger 605,12,22529
+USA,Dallas,Houston,19/12/2026,18:54,Citation Ultra,7,3876
+USA,New York,Dallas,19/12/2026,19:01,Gulfstream G-IV,14,33100
 Altre Tratte,Tel Aviv-Yafo,Larnaca,19/12/2026,19:30,Challenger 300,10,6997
-USA,Salt Lake City,Phoenix,19/12/2026,20:36,Citation XLS,8,6695
+USA,Salt Lake City,Phoenix,19/12/2026,20:36,Citation XLS,8,6692
 USA,Las Vegas,Los Angeles,19/12/2026,21:00,Challenger 850,15,6498
-USA,Aspen,Phoenix,19/12/2026,21:30,Citation XLS,8,7633
-USA,Tampa,Naples (Stati Uniti),19/12/2026,23:09,Hawker 900XP,9,5978
-USA,Albuquerque,Houston,19/12/2026,,Citation XLS,9,12437
-USA,New York,Knoxville,19/12/2026,,Citation V,7,9973
-USA,Evansville,Columbia (COU),20/12/2026,02:59,Citation Ultra,7,5047
-USA,Santa Ana,Phoenix,20/12/2026,03:06,Challenger 300,9,7165
+USA,Aspen,Phoenix,19/12/2026,21:30,Citation XLS,8,7631
+USA,Tampa,Naples (Stati Uniti),19/12/2026,23:09,Hawker 900XP,9,5977
+USA,Albuquerque,Houston,19/12/2026,,Citation XLS,9,12445
+USA,New York,Knoxville,19/12/2026,,Citation V,7,9982
+USA,Evansville,Columbia (COU),20/12/2026,02:59,Citation Ultra,7,5051
+USA,Santa Ana,Phoenix,20/12/2026,03:06,Challenger 300,9,7162
 Balcani / EST-EU,Bucharest,Paris,20/12/2026,07:00,HondaJet,5,20922
 Iberia,Barcelona,Paris,20/12/2026,07:30,HondaJet,5,11022
-Benelux,Amsterdam,Brussels,20/12/2026,08:30,Phenom 300,9,4472
 Europa Centrale,Munich,London,20/12/2026,08:30,Challenger 300,8,17095
 Europa Centrale,Zurich,Palma Mallorca,20/12/2026,08:30,Phenom 100,7,11771
 Europa Centrale,Karlsruhe/Baden Baden,Copenhagen,20/12/2026,10:00,Phenom 300,8,6763
-USA,Las Vegas,Santa Ana,20/12/2026,10:03,Gulfstream G-400,14,9865
+USA,Las Vegas,Santa Ana,20/12/2026,10:03,Gulfstream G-400,14,9862
 Europa Centrale,Annecy,London,20/12/2026,10:30,Pilatus PC-24,8,17386
 Europa Centrale,Berne,Antwerp,20/12/2026,10:45,Challenger 605,12,14191
-USA,Honolulu,Calgary,20/12/2026,11:00,Challenger 350,8,48646
-USA,Houston,Austin,20/12/2026,11:15,Challenger 604,10,7752
+USA,Honolulu,Calgary,20/12/2026,11:00,Challenger 350,8,48655
+USA,Houston,Austin,20/12/2026,11:15,Challenger 604,10,7748
 Europa Centrale,Berne,Luxembourg,20/12/2026,12:00,Citation XLS,8,6584
-USA,Calgary,Victoria,20/12/2026,12:00,King Air 350,9,6997
+USA,Calgary,Victoria,20/12/2026,12:00,King Air 350,9,6998
 Europa Centrale,Vienna,Frankfurt,20/12/2026,12:00,Challenger 350,9,20328
-USA,Kahului,Calgary,20/12/2026,12:36,Challenger 604,12,45209
+USA,Kahului,Calgary,20/12/2026,12:36,Challenger 604,12,45220
 USA,Las Vegas,Salt Lake City,20/12/2026,12:45,Challenger 604,9,6498
 Europa Centrale,Geneva,Karlsruhe/Baden Baden,20/12/2026,13:00,Citation CJ1,5,4786
 Europa Centrale,Kosice,Bratislava,20/12/2026,13:15,Citation XLS+,9,6491
 Europa Centrale,Vienna,Frankfurt,20/12/2026,13:30,Challenger 350,9,20328
-USA,Toronto,New York,20/12/2026,13:48,Citation XLS+,8,4799
+USA,Toronto,New York,20/12/2026,13:48,Citation XLS+,8,4800
 Europa Centrale,Berne,Speyer,20/12/2026,14:00,Citation XLS,7,5166
 Altre Tratte,San Juan,Las Vegas,20/12/2026,14:00,Hawker 900XP,8,22178
-USA,Vail,Houston,20/12/2026,14:00,Challenger 604,10,19259
-USA,Salt Lake City,Conroe,20/12/2026,14:06,Legacy 650,13,22897
+USA,Vail,Houston,20/12/2026,14:00,Challenger 604,10,19250
+USA,Salt Lake City,Conroe,20/12/2026,14:06,Legacy 650,13,22889
 Europa Centrale,Chambery,Nuremberg,20/12/2026,14:15,Challenger 300,8,12710
 USA,St. John's,Boston,20/12/2026,14:45,Falcon 2000LX,9,26215
 Balcani / EST-EU,Suceava,Bucharest,20/12/2026,14:45,HondaJet,5,5082
-USA,New York,Fort Lauderdale,20/12/2026,15:00,Learjet 60XR,6,20668
+USA,New York,Fort Lauderdale,20/12/2026,15:00,Learjet 60XR,6,20658
 Europa Centrale,Sion,Muenster,20/12/2026,15:00,Phenom 300,9,10783
 Europa Centrale,Zurich,Berne,20/12/2026,15:00,Phenom 100,7,3676
-USA,Kelowna,Calgary,20/12/2026,15:30,Learjet 45,8,4556
+USA,Kelowna,Calgary,20/12/2026,15:30,Learjet 45,8,4558
 Europa Centrale,Paris,Stockholm,20/12/2026,16:00,Global Express XRS,14,22285
 Europa Centrale,Munich,Zurich,20/12/2026,17:00,Citation CJ2,7,3565
-USA,Houston,Austin,20/12/2026,17:18,Challenger 300,9,6220
+USA,Houston,Austin,20/12/2026,17:18,Challenger 300,9,6223
 Europa Centrale,Biarritz,Geneva,20/12/2026,17:45,Citation CJ1,5,8930
 UK & Irlanda,Durham Tees Valley,Antwerp,20/12/2026,17:45,Embraer ERJ 135,30,15181
 Europa Centrale,Geneva,Friedrichshafen,20/12/2026,18:00,Falcon 2000EX EASy,9,9373
-USA,Panama City,Hobbs,20/12/2026,19:07,Citation V,7,13259
-USA,Jacksonville,New Orleans,20/12/2026,19:18,Citation XLS,8,6319
-USA,Waukegan,Las Vegas,20/12/2026,19:58,Gulfstream G-400,14,38396
-USA,Charleston,Knoxville,20/12/2026,,King Air F90,7,5164
-USA,Dallas,Fort Lauderdale,20/12/2026,,Praetor 600,9,21488
-USA,Durango,Boca Raton,20/12/2026,,Challenger 300,9,31207
-USA,Montrose,Houston,20/12/2026,,Challenger 604,10,17248
-USA,Naples (Stati Uniti),Jacksonville,21/12/2026,00:06,Citation XLS,8,5755
-USA,Conroe,Naples (Stati Uniti),21/12/2026,01:12,Citation V,7,9973
-USA,Sun Valley,Phoenix,21/12/2026,01:54,Gulfstream G-280,8,11743
+USA,Panama City,Hobbs,20/12/2026,19:07,Citation V,7,13267
+USA,Jacksonville,New Orleans,20/12/2026,19:18,Citation XLS,8,6317
+USA,Waukegan,Las Vegas,20/12/2026,19:58,Gulfstream G-400,14,38382
+USA,Boca Raton,Cleveland,20/12/2026,,Hawker 850XP,9,22396
+USA,Charleston,Knoxville,20/12/2026,,King Air F90,7,5168
+USA,Dallas,Fort Lauderdale,20/12/2026,,Praetor 600,9,21480
+USA,Durango,Boca Raton,20/12/2026,,Challenger 300,9,31229
+USA,Montrose,Houston,20/12/2026,,Challenger 604,10,17258
+USA,Naples (Stati Uniti),Jacksonville,21/12/2026,00:06,Citation XLS,8,5754
+USA,Conroe,Naples (Stati Uniti),21/12/2026,01:12,Citation V,7,9982
+USA,Sun Valley,Phoenix,21/12/2026,01:54,Gulfstream G-280,8,11738
 USA,Los Angeles,Las Vegas,21/12/2026,02:15,Challenger 850,15,6458
 Europa Centrale,Geneva,London,21/12/2026,08:00,Citation CJ4 Gen2,8,9221
 Europa Centrale,Stuttgart,Leipzig/Halle,21/12/2026,08:00,Citation M2,6,6032
 Europa Centrale,Paris,London,21/12/2026,08:30,Pilatus PC-24,8,9906
-Italia,Bolzano,Vienna,21/12/2026,09:00,Phenom 300,9,7979
 USA,Las Vegas,San Diego,21/12/2026,09:00,Learjet 60,7,3998
-USA,Milan,Gander,21/12/2026,09:00,Challenger 650,12,40592
+USA,Milan,Gander,21/12/2026,09:00,Challenger 650,12,40601
 Europa Centrale,Vienna,Nice,21/12/2026,09:15,Citation XLS+,9,10364
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Learjet 60XR,7,4003
 Europa Centrale,Basel,Zurich,21/12/2026,10:00,Global Express,14,14764
-Europa Centrale,Cannes,Nice,21/12/2026,10:45,Pilatus PC-12/47E (NG),6,4310
 Europa Centrale,Salzburg,Giebelstadt,21/12/2026,11:30,Phenom 300,8,4010
 Italia,Bolzano,Stuttgart,21/12/2026,11:45,Citation M2,6,5072
-USA,Gander,Montreal,21/12/2026,12:00,Challenger 650,12,15782
+USA,Gander,Montreal,21/12/2026,12:00,Challenger 650,12,15786
 UK & Irlanda,Northolt,Warsaw,21/12/2026,12:30,Global 5000,14,18844
-USA,Gillette,Dayton,21/12/2026,13:30,Learjet 60,7,24659
+USA,Gillette,Dayton,21/12/2026,13:30,Learjet 60,7,24649
 Europa Centrale,Poznan,Paris,21/12/2026,14:30,Citation XLS,8,5760
-USA,Calgary,Fort Lauderdale,21/12/2026,15:00,Challenger 604,12,47086
+USA,Calgary,Fort Lauderdale,21/12/2026,15:00,Challenger 604,12,47066
 Europa Centrale,Chambery,Turin,21/12/2026,15:00,Beechjet 400A,8,5252
 Europa Centrale,Geneva,Barcelona,21/12/2026,15:00,Pilatus PC-24,8,15094
-USA,Fort Lauderdale,Panama City (Panama),21/12/2026,15:57,Phenom 300,7,16322
+Europa Centrale,Paris,Amsterdam,21/12/2026,15:00,Citation XLS,9,7459
+USA,Fort Lauderdale,Panama City (Panama),21/12/2026,15:57,Phenom 300,7,16316
 Europa Centrale,Lyon,Hamburg,21/12/2026,16:00,Pilatus PC-24,8,21126
 USA,Sun Valley,Portland,21/12/2026,16:15,Learjet 60XR,7,4050
 Europa Centrale,Zurich,Salzburg,21/12/2026,16:15,Citation M2,6,4588
-USA,Dallas,Austin,21/12/2026,16:42,Challenger 300,8,6108
-USA,Sault Ste. Marie,Toronto,21/12/2026,17:06,Citation XLS+,8,4799
+USA,Dallas,Austin,21/12/2026,16:42,Challenger 300,8,6106
+USA,Sault Ste. Marie,Toronto,21/12/2026,17:06,Citation XLS+,8,4800
 USA,Savannah,Las Vegas,21/12/2026,17:15,Citation XLS,8,12700
 Europa Centrale,Graz,Vienna,21/12/2026,18:00,Challenger 350,9,7988
-USA,Houston,Rockport,21/12/2026,18:18,Citation Ultra,7,3404
-USA,Vail,Las Vegas,21/12/2026,20:10,Learjet 60,7,15265
-USA,Raleigh/Durham,New York,21/12/2026,20:42,Citation V,7,5515
+USA,Houston,Rockport,21/12/2026,18:18,Citation Ultra,7,3407
+USA,Vail,Las Vegas,21/12/2026,20:10,Learjet 60,7,15260
+USA,Raleigh/Durham,New York,21/12/2026,20:42,Citation V,7,5519
 Europa Centrale,Frankfurt,Paris,21/12/2026,20:45,Citation XLS,8,6240
-USA,Salt Lake City,Hayden,21/12/2026,21:18,Challenger 300,8,6108
-USA,Vail,Dallas,21/12/2026,,Challenger 300,9,14549
+USA,Salt Lake City,Hayden,21/12/2026,21:18,Challenger 300,8,6106
+USA,New York,Cleveland,21/12/2026,,Hawker 900XP,8,14180
+USA,Stuart,Nassau,21/12/2026,,Hawker 900XP,8,8324
+USA,Vail,Dallas,21/12/2026,,Challenger 300,9,14558
 Europa Centrale,Berne,Amsterdam,22/12/2026,08:00,Pilatus PC-24,8,15094
+UK & Irlanda,London,Amsterdam,22/12/2026,08:00,Gulfstream G-200,9,9373
 Balcani / EST-EU,Bucharest,Frankfurt,22/12/2026,09:00,Gulfstream G-200,10,22572
-Europa Centrale,Frankfurt,Amsterdam,22/12/2026,09:00,Gulfstream G-200,9,9373
 Italia,Ancona,Inverness,22/12/2026,09:45,Beechjet 400A,8,22276
 UK & Irlanda,Aberdeen,Cherbourg,22/12/2026,10:00,Falcon 2000LX,9,15181
 Europa Centrale,Westerland,Berlin,22/12/2026,10:00,Phenom 300,9,7979
 Balcani / EST-EU,Vilnius,Vienna,22/12/2026,10:15,Citation XLS,8,11309
 Europa Centrale,Le Mans,Oxford,22/12/2026,10:45,Gulfstream G-280,9,9532
-USA,San Francisco,Chicago,22/12/2026,11:06,Learjet 60,7,37105
-USA,Austin,Providenciales,22/12/2026,12:30,Challenger 604,10,33436
-Altre Tratte,Liberia,Fort Lauderdale,22/12/2026,13:24,Learjet 60,7,27712
+USA,San Francisco,Chicago,22/12/2026,11:06,Learjet 60,7,37090
+USA,Austin,Providenciales,22/12/2026,12:30,Challenger 604,10,33458
+Altre Tratte,Liberia,Fort Lauderdale,22/12/2026,13:24,Learjet 60,7,27701
 Balcani / EST-EU,Larnaca,Poznan,22/12/2026,14:00,Challenger 300,10,33080
-USA,Palm Springs,Calgary,22/12/2026,14:00,Challenger 300,8,16271
+USA,Palm Springs,Calgary,22/12/2026,14:00,Challenger 300,8,16273
 USA,Palm Springs,Las Vegas,22/12/2026,14:45,Learjet 60XR,7,3973
+Europa Centrale,Paris,Venice,22/12/2026,14:45,Pilatus PC-24,8,18320
 Europa Centrale,Cannes,Salzburg,22/12/2026,16:45,Phenom 300,8,6289
-USA,Denver,Las Vegas,22/12/2026,17:08,Learjet 60,8,18318
-USA,Phoenix,Jackson,22/12/2026,17:48,Citation XLS,8,10570
+USA,Denver,Las Vegas,22/12/2026,17:08,Learjet 60,8,18311
+USA,Phoenix,Jackson,22/12/2026,17:48,Citation XLS,8,10566
 Europa Centrale,Muenster,Stuttgart,22/12/2026,18:00,Citation M2,6,6032
-USA,Fort Lauderdale,Toronto,22/12/2026,18:24,Citation Ultra,7,12199
-USA,Dallas,Hayden,22/12/2026,18:54,Challenger 300,8,15618
-USA,Naples (Stati Uniti),Toronto,22/12/2026,19:24,Citation Ultra,7,11791
-USA,Phoenix,Santa Ana,22/12/2026,19:54,Challenger 300,9,8690
-USA,Georgetown,Houston,23/12/2026,02:12,Citation XLS,9,4343
-USA,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9973
-USA,Dallas,Houston,23/12/2026,05:01,Citation Ultra,7,3874
-USA,Houston,Austin,23/12/2026,11:15,Challenger 604,10,7752
-USA,Calgary,Vancouver,23/12/2026,12:00,Challenger 350,8,7811
-USA,Vail,Houston,23/12/2026,13:47,Challenger 604,10,19259
-USA,Kalispell,Calgary,23/12/2026,14:45,King Air 200,6,4150
-USA,Dallas,San JosÃ© del Cabo,23/12/2026,14:48,Challenger 604,10,21587
-USA,San Jose,Salt Lake City,23/12/2026,15:30,Learjet 60,8,11743
-USA,Denver,Dallas,23/12/2026,16:54,Learjet 60,7,15265
-USA,Regina,Calgary,23/12/2026,21:00,Challenger 300,9,9190
-USA,Lubbock,Houston,23/12/2026,21:18,Challenger 300,9,10795
-USA,Phoenix,Aspen,23/12/2026,,Gulfstream G-280,8,9512
-USA,Tampa,New York,23/12/2026,,Learjet 60,7,14561
-USA,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,14209
-Altre Tratte,Grand Cayman Island,Toronto,24/12/2026,13:24,Falcon 2000,11,20826
-USA,Springfield,Cincinnati,24/12/2026,15:42,Learjet 60,8,12095
-USA,Toronto,Calgary,24/12/2026,19:00,Challenger 350,8,25300
-USA,Broomfield,Dallas,24/12/2026,21:06,HondaJet,6,5168
-USA,Atlanta,Jacksonville,24/12/2026,22:08,Citation Ultra,7,4225
-USA,Las Vegas,Monterey,25/12/2026,06:42,Gulfstream G-400,14,12800
+USA,Fort Lauderdale,Toronto,22/12/2026,18:24,Citation Ultra,7,12202
+USA,Dallas,Hayden,22/12/2026,18:54,Challenger 300,8,15612
+USA,Naples (Stati Uniti),Toronto,22/12/2026,19:24,Citation Ultra,7,11794
+USA,Phoenix,Santa Ana,22/12/2026,19:54,Challenger 300,9,8687
+USA,Atlanta,Cleveland,22/12/2026,,Learjet 45,7,11844
+USA,Boston,Morristown,22/12/2026,,Hawker 850XP,9,8324
+USA,Cleveland,New Orleans,22/12/2026,,Learjet 45,7,20048
+USA,Fort Myers,Cleveland,22/12/2026,,Hawker 900XP,8,22396
+USA,Georgetown,Houston,23/12/2026,02:12,Citation XLS,9,4346
+USA,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9982
+USA,Dallas,Houston,23/12/2026,05:01,Citation Ultra,7,3876
+USA,Houston,Austin,23/12/2026,11:15,Challenger 604,10,7748
+USA,Calgary,Vancouver,23/12/2026,12:00,Challenger 350,8,7812
+USA,Vail,Houston,23/12/2026,13:47,Challenger 604,10,19250
+USA,Kalispell,Calgary,23/12/2026,14:45,King Air 200,6,4151
+USA,Dallas,San JosÃ© del Cabo,23/12/2026,14:48,Challenger 604,10,21602
+USA,San Jose,Salt Lake City,23/12/2026,15:30,Learjet 60,8,11738
+USA,Denver,Dallas,23/12/2026,16:54,Learjet 60,7,15260
+USA,Regina,Calgary,23/12/2026,21:00,Challenger 300,9,9192
+USA,Lubbock,Houston,23/12/2026,21:18,Challenger 300,9,10802
+USA,Phoenix,Aspen,23/12/2026,,Gulfstream G-280,8,9509
+USA,Tampa,New York,23/12/2026,,Learjet 60,7,14556
+USA,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,14203
+Altre Tratte,Grand Cayman Island,Toronto,24/12/2026,13:24,Falcon 2000,11,20830
+USA,Springfield,Cincinnati,24/12/2026,15:42,Learjet 60,8,12091
+USA,Toronto,Calgary,24/12/2026,19:00,Challenger 350,8,25306
+USA,Broomfield,Dallas,24/12/2026,21:06,HondaJet,6,5166
+USA,Atlanta,Jacksonville,24/12/2026,22:08,Citation Ultra,7,4228
+USA,Las Vegas,Monterey,25/12/2026,06:42,Gulfstream G-400,14,12796
 Europa Centrale,Chambery,Paris,25/12/2026,11:45,Citation XLS,8,6744
-USA,Colorado Springs,Chicago,25/12/2026,19:00,Learjet 60,8,20432
-USA,Toronto,Denver,25/12/2026,19:00,Challenger 350,8,26266
-USA,McKinney,Chicago,25/12/2026,20:12,Learjet 60,8,18318
-USA,Naples (Stati Uniti),Toronto,25/12/2026,20:18,Citation XLS+,8,13906
-USA,New Orleans,Houston,25/12/2026,22:00,Citation Ultra,7,5047
-USA,Atlanta,Savannah,25/12/2026,22:05,Citation Ultra,7,3404
-USA,Toronto,Casper,25/12/2026,22:30,Challenger 650,12,29029
+USA,Colorado Springs,Chicago,25/12/2026,19:00,Learjet 60,8,20424
+USA,Toronto,Denver,25/12/2026,19:00,Challenger 350,8,26270
+USA,McKinney,Chicago,25/12/2026,20:12,Learjet 60,8,18311
+USA,Naples (Stati Uniti),Toronto,25/12/2026,20:18,Citation XLS+,8,13908
+USA,New Orleans,Houston,25/12/2026,22:00,Citation Ultra,7,5051
+USA,Atlanta,Savannah,25/12/2026,22:05,Citation Ultra,7,3407
+USA,Toronto,Casper,25/12/2026,22:30,Challenger 650,12,29035
 Europa Centrale,Paris,Poznan,27/12/2026,09:15,Citation XLS,8,6864
