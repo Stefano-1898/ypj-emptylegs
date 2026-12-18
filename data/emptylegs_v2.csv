@@ -1,15 +1,6 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Ovest,Las Vegas,Seattle,18/12/2026,12:30,Learjet 45XR,8,5468
-USA Ovest,Santa Ana,Los Angeles,18/12/2026,12:45,Challenger 850,15,7066
-USA Ovest,Aspen,Las Vegas,18/12/2026,15:00,Learjet 45XR,8,3893
-USA Ovest,Oklahoma City,Las Vegas,18/12/2026,15:00,Hawker 900XP,8,7553
-USA Ovest,Oklahoma City,Washington,18/12/2026,15:15,Hawker 900XP,8,5989
 USA Est,Jacksonville,Philadelphia,18/12/2026,15:42,Learjet 60,7,17255
 Altre Tratte,San JosÃ© del Cabo,Toronto,18/12/2026,16:00,Challenger 350,8,31506
-USA Est,New York,Toronto,18/12/2026,16:12,Citation XLS+,8,6840
-USA Ovest,Dallas,Las Vegas,18/12/2026,16:15,Gulfstream G-550,15,13165
-USA Ovest,Tulsa,Las Vegas,18/12/2026,16:15,Challenger 604,12,12557
-USA Est,Cleveland,Buffalo,18/12/2026,16:18,Beechjet 400A,8,7150
 USA Ovest,Santa Fe,Los Angeles,18/12/2026,17:06,Learjet 60,8,20424
 USA Est,Chicago,Las Vegas,18/12/2026,17:30,Challenger 850,15,16282
 USA Ovest,Santa Ana,Las Vegas,18/12/2026,18:00,Citation XLS,8,3365
