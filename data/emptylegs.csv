@@ -1,8 +1,6 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Miami,Toronto,19/12/2026,00:00,Challenger 350,9,18400
-USA,Los Angeles,Phoenix,19/12/2026,07:12,Challenger 300,9,6692
 USA,Las Vegas,Los Angeles,19/12/2026,13:00,Challenger 850,15,6469
-Altre Tratte,Punta Arenas,Ushuaia,19/12/2026,14:30,Global 5000,13,13332
 USA,Thermal,Winnipeg,19/12/2026,15:30,Citation X,9,24992
 USA,Phoenix,Omaha,19/12/2026,15:36,Gulfstream G-280,8,16081
 USA,Conroe,McKinney,19/12/2026,16:41,Legacy 650,13,8921
@@ -14,7 +12,6 @@ Altre Tratte,Nassau,Miami,19/12/2026,17:36,Challenger 350,9,6026
 USA,Fort Myers,Philadelphia,19/12/2026,17:42,Learjet 60,8,18193
 USA,Naples (Stati Uniti),Ottawa,19/12/2026,18:30,Challenger 605,12,22550
 USA,Dallas,Houston,19/12/2026,18:54,Citation Ultra,7,3875
-Altre Tratte,Tel Aviv-Yafo,Larnaca,19/12/2026,19:30,Challenger 300,10,5280
 USA,Las Vegas,Los Angeles,19/12/2026,21:00,Challenger 850,15,6498
 USA,Aspen,Phoenix,19/12/2026,21:30,Citation XLS,8,7631
 USA,Dallas,Toronto,19/12/2026,22:12,Challenger 300,9,16933
