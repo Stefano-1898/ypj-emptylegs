@@ -1,17 +1,13 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA Est,Miami,Toronto,19/12/2026,00:00,Challenger 350,9,18400
 USA Ovest,Los Angeles,Phoenix,19/12/2026,07:12,Challenger 300,9,6692
-USA Ovest,Las Vegas,Sacramento,19/12/2026,08:15,Gulfstream G-550,15,7742
-USA Ovest,Phoenix,Sacramento,19/12/2026,09:00,Gulfstream G-550,15,9726
 USA Ovest,Las Vegas,Los Angeles,19/12/2026,13:00,Challenger 850,15,6469
 Altre Tratte,Punta Arenas,Ushuaia,19/12/2026,14:30,Global 5000,13,13332
 USA Ovest,Thermal,Winnipeg,19/12/2026,15:30,Citation X,9,24992
 USA Ovest,Phoenix,Omaha,19/12/2026,15:36,Gulfstream G-280,8,16081
 USA Ovest,Conroe,McKinney,19/12/2026,16:41,Legacy 650,13,8921
-Europa Centrale,Berne,Luxembourg,19/12/2026,16:45,Citation XLS,8,4536
 USA Ovest,Aspen,Los Angeles,19/12/2026,17:03,Citation XLS,9,13616
 USA Ovest,Tyler,Paducah,19/12/2026,17:12,Learjet 60,7,13147
-Iberia,Barcelona,Prague,19/12/2026,17:15,Citation XLS+,9,13756
 USA Est,Chicago,Las Vegas,19/12/2026,17:30,Challenger 850,15,17615
 Altre Tratte,Nassau,Toronto,19/12/2026,17:36,Challenger 350,9,21005
 Altre Tratte,Nassau,Miami,19/12/2026,17:36,Challenger 350,9,6026
