@@ -1,6 +1,5 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA Est,Miami,Toronto,19/12/2026,00:00,Challenger 350,9,18400
-USA Ovest,Las Vegas,Los Angeles,19/12/2026,13:00,Challenger 850,15,6469
 USA Ovest,Thermal,Winnipeg,19/12/2026,15:30,Citation X,9,24992
 USA Ovest,Phoenix,Omaha,19/12/2026,15:36,Gulfstream G-280,8,16081
 USA Ovest,Conroe,McKinney,19/12/2026,16:41,Legacy 650,13,8921
