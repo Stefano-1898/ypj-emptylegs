@@ -1,20 +1,11 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA Est,Miami,Toronto,19/12/2026,00:00,Challenger 350,9,18400
-USA Est,Buffalo,Cleveland,19/12/2026,02:30,Beechjet 400A,8,7150
-USA Ovest,Gunnison,Hayden,19/12/2026,02:30,Challenger 300,8,5401
-USA Ovest,Houston,Dallas,19/12/2026,03:00,Citation Ultra,7,4228
 USA Ovest,Las Vegas,San Diego,19/12/2026,06:15,Citation XLS,8,3373
 USA Est,Chicago,New York,19/12/2026,07:00,Hawker 900XP,8,5557
 USA Ovest,Los Angeles,Phoenix,19/12/2026,07:12,Challenger 300,9,6692
 USA Est,Chicago,New York,19/12/2026,07:30,Hawker 900XP,8,5557
 USA Ovest,Las Vegas,Sacramento,19/12/2026,08:15,Gulfstream G-550,15,7742
 USA Ovest,Phoenix,Sacramento,19/12/2026,09:00,Gulfstream G-550,15,9726
-Europa Centrale,Rzeszow,Hamburg,19/12/2026,09:30,Citation M2,6,8713
-Europa Centrale,Vienna,Cologne,19/12/2026,09:30,Citation XLS+,9,5702
-Europa Centrale,Berlin,Amsterdam,19/12/2026,11:00,Challenger 300,10,7340
-Europa Centrale,Paris,London,19/12/2026,11:00,Pilatus PC-24,8,5887
-Europa Centrale,Annecy,Sion,19/12/2026,11:15,Pilatus PC-12/47E (NG),6,2680
-Europa Centrale,Zurich,Milan,19/12/2026,11:15,Citation M2,6,3102
 UK & Irlanda,Aberdeen,Amsterdam,19/12/2026,12:00,Citation CJ3,6,9978
 Europa Centrale,Dusseldorf,Geneva,19/12/2026,12:00,Citation CJ2+,6,4852
 Europa Centrale,Lyon,Oxford,19/12/2026,12:15,Phenom 300,8,8604
@@ -49,7 +40,6 @@ USA Ovest,Las Vegas,Los Angeles,19/12/2026,21:00,Challenger 850,15,6498
 USA Ovest,Aspen,Phoenix,19/12/2026,21:30,Citation XLS,8,7631
 USA Ovest,Dallas,Toronto,19/12/2026,22:12,Challenger 300,9,16933
 USA Ovest,Albuquerque,Houston,19/12/2026,,Citation XLS,9,12443
-USA Ovest,Los Angeles,Wichita,19/12/2026,,Learjet 60,7,26644
 USA Est,New York,Knoxville,19/12/2026,,Citation V,7,9978
 Altre Tratte,Nassau,Naples (Stati Uniti),20/12/2026,00:00,Citation XLS,8,6574
 Altre Tratte,Providenciales,Naples (Stati Uniti),20/12/2026,00:00,Citation XLS,8,13675
