@@ -1,17 +1,12 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 Altre Tratte,Nassau,Naples (Stati Uniti),20/12/2026,00:00,Citation XLS,8,6574
 Altre Tratte,Providenciales,Naples (Stati Uniti),20/12/2026,00:00,Citation XLS,8,13675
-USA,Las Vegas,Santa Ana,20/12/2026,10:03,Gulfstream G-400,14,9862
 USA,Honolulu,Calgary,20/12/2026,11:00,Challenger 350,8,48682
-USA,Houston,Austin,20/12/2026,11:15,Challenger 604,10,7748
-USA,Calgary,Vancouver,20/12/2026,11:36,Learjet 45,8,7002
-USA,Calgary,Victoria,20/12/2026,12:00,King Air 350,9,7002
 USA,Las Vegas,Los Angeles,20/12/2026,12:30,Challenger 850,15,6482
 USA,Kahului,Calgary,20/12/2026,12:36,Challenger 604,12,45264
 USA,Las Vegas,Salt Lake City,20/12/2026,12:45,Challenger 604,9,6498
 USA,Toronto,New York,20/12/2026,13:48,Citation XLS+,8,4805
 USA,Miami,Las Vegas,20/12/2026,14:00,Learjet 60XR,7,15054
-Altre Tratte,San Juan,Las Vegas,20/12/2026,14:00,Hawker 900XP,8,22178
 USA,Vail,Houston,20/12/2026,14:00,Challenger 604,10,19249
 USA,Salt Lake City,Conroe,20/12/2026,14:06,Legacy 650,13,22889
 USA,Las Vegas,Los Angeles,20/12/2026,14:30,Challenger 850,15,6480
@@ -19,10 +14,6 @@ USA,Kelowna,Calgary,20/12/2026,15:30,Learjet 45,8,3665
 USA,Dallas,Omaha,20/12/2026,16:30,Challenger 300,8,10447
 USA,Morristown,Chicago,20/12/2026,17:00,Learjet 60,8,23593
 USA,Houston,Austin,20/12/2026,17:18,Challenger 300,9,6222
-Europa Centrale,Biarritz,Geneva,20/12/2026,17:45,Citation CJ1,5,7069
-UK & Irlanda,Durham Tees Valley,Antwerp,20/12/2026,17:45,Embraer ERJ 135,30,15181
-Europa Centrale,Geneva,Friedrichshafen,20/12/2026,18:00,Falcon 2000EX EASy,9,9373
-Europa Centrale,Chambery,Ostrava,20/12/2026,18:30,Global 5000,16,21091
 USA,Panama City,Hobbs,20/12/2026,19:07,Citation V,7,13265
 USA,Jacksonville,New Orleans,20/12/2026,19:18,Citation XLS,8,6317
 USA,Waukegan,Las Vegas,20/12/2026,19:58,Gulfstream G-400,14,38380
