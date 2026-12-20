@@ -1,21 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Est,Miami,Toronto,19/12/2026,00:00,Challenger 350,9,18400
-USA Ovest,Thermal,Winnipeg,19/12/2026,15:30,Citation X,9,24992
-USA Ovest,Phoenix,Omaha,19/12/2026,15:36,Gulfstream G-280,8,16081
-USA Ovest,Conroe,McKinney,19/12/2026,16:41,Legacy 650,13,8921
-USA Ovest,Aspen,Los Angeles,19/12/2026,17:03,Citation XLS,9,13616
-USA Ovest,Tyler,Paducah,19/12/2026,17:12,Learjet 60,7,13147
-USA Est,Chicago,Las Vegas,19/12/2026,17:30,Challenger 850,15,17615
-Altre Tratte,Nassau,Toronto,19/12/2026,17:36,Challenger 350,9,21005
-Altre Tratte,Nassau,Miami,19/12/2026,17:36,Challenger 350,9,6026
-USA Est,Fort Myers,Philadelphia,19/12/2026,17:42,Learjet 60,8,18193
-USA Est,Naples (Stati Uniti),Ottawa,19/12/2026,18:30,Challenger 605,12,22550
-USA Ovest,Dallas,Houston,19/12/2026,18:54,Citation Ultra,7,3875
-USA Ovest,Las Vegas,Los Angeles,19/12/2026,21:00,Challenger 850,15,6498
-USA Ovest,Aspen,Phoenix,19/12/2026,21:30,Citation XLS,8,7631
-USA Ovest,Dallas,Toronto,19/12/2026,22:12,Challenger 300,9,16933
-USA Ovest,Albuquerque,Houston,19/12/2026,,Citation XLS,9,12443
-USA Est,New York,Knoxville,19/12/2026,,Citation V,7,9978
 Altre Tratte,Nassau,Naples (Stati Uniti),20/12/2026,00:00,Citation XLS,8,6574
 Altre Tratte,Providenciales,Naples (Stati Uniti),20/12/2026,00:00,Citation XLS,8,13675
 USA Ovest,Santa Ana,Phoenix,20/12/2026,00:36,Challenger 300,9,7162
@@ -76,10 +59,12 @@ USA Est,Jacksonville,New Orleans,20/12/2026,19:18,Citation XLS,8,6317
 USA Est,Waukegan,Las Vegas,20/12/2026,19:58,Gulfstream G-400,14,38380
 Europa Centrale,Kittila,Stockholm,20/12/2026,20:45,Global Express XRS,14,16589
 USA Ovest,Las Vegas,Santa Ana,20/12/2026,21:36,Challenger 300,8,6810
+USA Ovest,Albuquerque,Houston,20/12/2026,,Citation XLS,9,12443
 USA Ovest,Dallas,Fort Lauderdale,20/12/2026,,Praetor 600,9,21480
 USA Ovest,Durango,Boca Raton,20/12/2026,,Challenger 300,9,31220
 USA Ovest,Gillette,Phoenix,20/12/2026,,Learjet 60,8,16550
 USA Ovest,Montrose,Houston,20/12/2026,,Challenger 604,10,17255
+USA Est,New York,Knoxville,20/12/2026,,Citation V,7,9978
 USA Ovest,Phoenix,Los Angeles,21/12/2026,00:48,Challenger 300,9,8687
 USA Ovest,Sun Valley,Phoenix,21/12/2026,01:54,Gulfstream G-280,8,11738
 USA Ovest,Los Angeles,Las Vegas,21/12/2026,02:15,Challenger 850,15,6458
