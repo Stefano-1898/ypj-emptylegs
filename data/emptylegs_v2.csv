@@ -1,13 +1,8 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Est,Jacksonville,Nassau,21/12/2026,14:24,Citation CJ3,8,6926
-USA Ovest,Calgary,Fort Lauderdale,21/12/2026,15:00,Challenger 605,10,47065
 USA Est,Fort Lauderdale,Panama City (Panama),21/12/2026,15:57,Phenom 300,7,16316
 USA Ovest,Sun Valley,Portland,21/12/2026,16:15,Learjet 60XR,7,4050
 USA Ovest,Sun Valley,Portland,21/12/2026,16:15,Citation XLS,8,3624
 USA Ovest,Dallas,Austin,21/12/2026,16:42,Challenger 300,8,6106
-USA Est,Sault Ste. Marie,Toronto,21/12/2026,17:06,Citation XLS+,8,4805
-USA Est,Savannah,Phoenix,21/12/2026,17:15,Citation XLS,8,11766
-USA Est,Savannah,Las Vegas,21/12/2026,17:15,Citation XLS,8,12700
 USA Est,Stuart,Nassau,21/12/2026,18:06,Hawker 900XP,8,8323
 USA Ovest,Houston,Rockport,21/12/2026,18:18,Citation Ultra,7,3407
 USA Ovest,Vail,Santa Ana,21/12/2026,18:38,Learjet 60,8,15730
