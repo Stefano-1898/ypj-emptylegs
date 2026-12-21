@@ -1,16 +1,10 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Phoenix,Los Angeles,21/12/2026,00:48,Challenger 300,9,8687
 USA,Sun Valley,Phoenix,21/12/2026,01:54,Gulfstream G-280,8,11738
-USA,Los Angeles,Las Vegas,21/12/2026,02:15,Challenger 850,15,6458
-USA,McKinney,Conroe,21/12/2026,02:49,Legacy 650,13,8100
 USA,Conroe,Naples (Stati Uniti),21/12/2026,03:00,Citation V,7,9978
 USA,Las Vegas,San Diego,21/12/2026,09:00,Learjet 60,7,3998
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Learjet 60XR,7,4003
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Citation XLS,8,3415
-Europa Centrale,Salzburg,Nice,21/12/2026,09:30,Citation XLS+,9,8946
 USA,Charleston,Knoxville,21/12/2026,09:42,King Air F90,7,5166
-Europa Centrale,Basel,Zurich,21/12/2026,10:00,Global Express,14,14764
-Europa Centrale,Cannes,Avignon,21/12/2026,10:00,Pilatus PC-12/47E (NG),6,6026
 Europa Centrale,Salzburg,Giebelstadt,21/12/2026,11:30,Phenom 300,8,4010
 Italia,Bolzano,Stuttgart,21/12/2026,11:45,Citation M2,6,5072
 USA,Gander,Montreal,21/12/2026,12:00,Challenger 650,12,15794
