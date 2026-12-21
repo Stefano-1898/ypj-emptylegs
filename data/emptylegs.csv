@@ -1,20 +1,14 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Sun Valley,Phoenix,21/12/2026,01:54,Gulfstream G-280,8,11738
-USA,Conroe,Naples (Stati Uniti),21/12/2026,03:00,Citation V,7,9978
 USA,Las Vegas,San Diego,21/12/2026,09:00,Learjet 60,7,3998
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Learjet 60XR,7,4003
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Citation XLS,8,3415
 USA,Charleston,Knoxville,21/12/2026,09:42,King Air F90,7,5166
-Europa Centrale,Salzburg,Giebelstadt,21/12/2026,11:30,Phenom 300,8,4010
-Italia,Bolzano,Stuttgart,21/12/2026,11:45,Citation M2,6,5072
 USA,Gander,Montreal,21/12/2026,12:00,Challenger 650,12,15794
-Europa Centrale,Nice,Paris,21/12/2026,12:30,Legacy 650,13,16937
 UK & Irlanda,Northolt,Warsaw,21/12/2026,12:30,Global 5000,14,18844
 Italia,Bologna,Zurich,21/12/2026,14:15,Phenom 300,8,6466
 USA,Jacksonville,Nassau,21/12/2026,14:24,Citation CJ3,8,6926
 Europa Centrale,Poznan,Paris,21/12/2026,14:30,Citation XLS,8,5760
 Europa Centrale,St Moritz,Milan,21/12/2026,14:30,Citation XLS+,9,4126
-Balcani / EST-EU,Ankara,Prague,21/12/2026,15:00,Citation XLS,9,22378
 Europa Centrale,Basel,Seo de Urgel,21/12/2026,15:00,Citation Mustang,4,5682
 USA,Calgary,Fort Lauderdale,21/12/2026,15:00,Challenger 605,10,47065
 Europa Centrale,Chambery,Turin,21/12/2026,15:00,Beechjet 400A,8,5252
