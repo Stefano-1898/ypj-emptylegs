@@ -1,3 +1,4 @@
+21/12/2026 17:17:10 — Controllo automatico OK: accesso valido, 202 voli in community, 52 con partenza Europa/Med/Medio Oriente, di cui 52 non presenti su Telegram.
 21/12/2026 15:16:22 — Controllo automatico OK: accesso valido, 207 voli in community, 55 con partenza Europa/Med/Medio Oriente, di cui 55 non presenti su Telegram.
 21/12/2026 13:16:18 — Controllo automatico OK: accesso valido, 214 voli in community, 62 con partenza Europa/Med/Medio Oriente, di cui 62 non presenti su Telegram.
 21/12/2026 11:16:19 — Controllo automatico OK: accesso valido, 220 voli in community, 66 con partenza Europa/Med/Medio Oriente, di cui 66 non presenti su Telegram.
@@ -198,4 +199,3 @@
 01/12/2026 21:16:15 — Controllo automatico OK: accesso valido, 248 voli in community, 112 con partenza Europa/Med/Medio Oriente, di cui 112 non presenti su Telegram.
 01/12/2026 19:19:11 — Controllo automatico OK: accesso valido, 252 voli in community, 112 con partenza Europa/Med/Medio Oriente, di cui 112 non presenti su Telegram.
 01/12/2026 17:16:17 — Controllo automatico OK: accesso valido, 241 voli in community, 109 con partenza Europa/Med/Medio Oriente, di cui 109 non presenti su Telegram.
-01/12/2026 15:21:48 — Errore: Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell

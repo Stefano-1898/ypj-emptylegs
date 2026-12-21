@@ -2,18 +2,13 @@ area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Las Vegas,San Diego,21/12/2026,09:00,Learjet 60,7,3998
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Learjet 60XR,7,4003
 USA,Las Vegas,Los Angeles,21/12/2026,09:30,Citation XLS,8,3415
-USA,Charleston,Knoxville,21/12/2026,09:42,King Air F90,7,5166
-USA,Gander,Montreal,21/12/2026,12:00,Challenger 650,12,15794
 USA,Jacksonville,Nassau,21/12/2026,14:24,Citation CJ3,8,6926
 USA,Calgary,Fort Lauderdale,21/12/2026,15:00,Challenger 605,10,47065
-Italia,Rimini,Bremen,21/12/2026,15:45,Phenom 300,9,14992
 USA,Fort Lauderdale,Panama City (Panama),21/12/2026,15:57,Phenom 300,7,16316
 USA,Sun Valley,Portland,21/12/2026,16:15,Learjet 60XR,7,4050
 USA,Sun Valley,Portland,21/12/2026,16:15,Citation XLS,8,3624
-Europa Centrale,Zurich,Salzburg,21/12/2026,16:15,Citation M2,6,4588
 USA,Dallas,Austin,21/12/2026,16:42,Challenger 300,8,6106
 USA,Sault Ste. Marie,Toronto,21/12/2026,17:06,Citation XLS+,8,4805
-Italia,Milan,Leeds,21/12/2026,17:15,Pilatus PC-24,8,24443
 USA,Savannah,Phoenix,21/12/2026,17:15,Citation XLS,8,11766
 USA,Savannah,Las Vegas,21/12/2026,17:15,Citation XLS,8,12700
 Europa Centrale,Paris,Hamburg,21/12/2026,17:30,Pilatus PC-24,8,16451
