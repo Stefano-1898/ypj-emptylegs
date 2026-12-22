@@ -1,17 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Est,Fort Lauderdale,Panama City (Panama),21/12/2026,15:57,Phenom 300,7,16316
-USA Ovest,Sun Valley,Portland,21/12/2026,16:15,Learjet 60XR,7,4050
-USA Ovest,Sun Valley,Portland,21/12/2026,16:15,Citation XLS,8,3624
-USA Ovest,Dallas,Austin,21/12/2026,16:42,Challenger 300,8,6106
-USA Est,Stuart,Nassau,21/12/2026,18:06,Hawker 900XP,8,8323
-USA Ovest,Houston,Rockport,21/12/2026,18:18,Citation Ultra,7,3407
-USA Ovest,Vail,Santa Ana,21/12/2026,18:38,Learjet 60,8,15730
-Altre Tratte,Liberia,Miami,21/12/2026,19:00,Learjet 60,8,27701
-USA Est,Raleigh/Durham,New York,21/12/2026,20:42,Citation V,7,5518
-USA Ovest,Salt Lake City,Hayden,21/12/2026,21:18,Challenger 300,8,6106
-USA Est,Cleveland,New Orleans,21/12/2026,,Learjet 45,7,15354
-USA Est,New York,Cleveland,21/12/2026,,Hawker 900XP,8,14179
-USA Ovest,Vail,Dallas,21/12/2026,,Challenger 300,9,14555
 USA Ovest,Austin,Providenciales,22/12/2026,00:31,Challenger 604,10,33451
 Altre Tratte,Sint Maarten,Boca Raton,22/12/2026,03:00,Learjet 60,8,31925
 Italia,Milan,Amsterdam,22/12/2026,07:45,Pilatus PC-24,8,18833
@@ -45,9 +32,12 @@ USA Est,Naples (Stati Uniti),Toronto,22/12/2026,19:24,Citation Ultra,7,11806
 USA Ovest,Phoenix,Santa Ana,22/12/2026,19:54,Challenger 300,9,8687
 USA Est,Atlanta,Cleveland,22/12/2026,21:35,Learjet 45,7,11844
 USA Est,Boston,Morristown,22/12/2026,,Hawker 850XP,9,8323
+USA Est,Cleveland,New Orleans,22/12/2026,,Learjet 45,7,15354
 USA Ovest,El Paso,Columbus,22/12/2026,,Learjet 60,7,29812
 USA Est,Fort Myers,Cleveland,22/12/2026,,Hawker 900XP,8,22394
+USA Est,New York,Cleveland,22/12/2026,,Hawker 900XP,8,14179
 USA Est,Tampa,Cleveland,22/12/2026,,Hawker 900XP,9,18874
+USA Ovest,Vail,Dallas,22/12/2026,,Challenger 300,9,14555
 USA Est,Greenville,Trenton,23/12/2026,01:00,Phenom 300,8,11386
 USA Ovest,Georgetown,Houston,23/12/2026,02:12,Citation XLS,9,4345
 USA Ovest,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9978
