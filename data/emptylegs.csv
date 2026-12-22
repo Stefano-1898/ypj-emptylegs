@@ -1,8 +1,6 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Little Rock,Fort Lauderdale,22/12/2026,13:54,Learjet 60,8,22536
 USA,Palm Springs,Las Vegas,22/12/2026,14:45,Citation XLS,8,3382
 USA,Palm Springs,Las Vegas,22/12/2026,14:45,Learjet 60XR,7,3973
-USA,San Antonio,Geneva,22/12/2026,15:00,Gulfstream G-500,15,152197
 Altre Tratte,Cabo San Lucas,San Diego,22/12/2026,15:54,Learjet 60,8,23593
 USA,Vail,Las Vegas,22/12/2026,17:10,Learjet 60,8,11738
 USA,Fort Lauderdale,Greenville,22/12/2026,18:00,Phenom 300,8,11386
