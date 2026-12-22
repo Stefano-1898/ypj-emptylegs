@@ -1,10 +1,8 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Palm Springs,Calgary,22/12/2026,12:00,Challenger 300,8,16283
 USA,Little Rock,Fort Lauderdale,22/12/2026,13:54,Learjet 60,8,22536
-Italia,Bologna,Zurich,22/12/2026,14:15,Phenom 300,8,6466
 USA,Palm Springs,Las Vegas,22/12/2026,14:45,Citation XLS,8,3382
 USA,Palm Springs,Las Vegas,22/12/2026,14:45,Learjet 60XR,7,3973
-Europa Centrale,Paris,Venice,22/12/2026,14:45,Pilatus PC-24,8,18320
 USA,San Antonio,Geneva,22/12/2026,15:00,Gulfstream G-500,15,152197
 Altre Tratte,Cabo San Lucas,San Diego,22/12/2026,15:54,Learjet 60,8,23593
 Italia,Bologna,Speyer,22/12/2026,16:15,Citation XLS,7,8002
