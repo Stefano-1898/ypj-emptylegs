@@ -1,13 +1,9 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Austin,Providenciales,22/12/2026,00:31,Challenger 604,10,33451
 Altre Tratte,Sint Maarten,Boca Raton,22/12/2026,03:00,Learjet 60,8,31925
-Italia,Milan,Amsterdam,22/12/2026,07:45,Pilatus PC-24,8,18833
-UK & Irlanda,London,Amsterdam,22/12/2026,08:00,Gulfstream G-200,9,9373
-Balcani / EST-EU,Bucharest,Frankfurt,22/12/2026,09:00,Gulfstream G-200,10,22572
 Italia,Ancona,Inverness,22/12/2026,09:45,Beechjet 400A,8,22276
 Europa Centrale,Westerland,Berlin,22/12/2026,10:00,Phenom 300,9,7979
 Europa Centrale,Prague,Stockholm,22/12/2026,10:15,Citation XLS,9,13822
-Balcani / EST-EU,Vilnius,Vienna,22/12/2026,10:15,Citation XLS,8,11309
 Europa Centrale,Cannes,Dusseldorf,22/12/2026,10:45,Phenom 300,8,11489
 Europa Centrale,Le Mans,Oxford,22/12/2026,10:45,Gulfstream G-280,9,9532
 Europa Centrale,Berlin,Muenster,22/12/2026,11:15,Citation CJ2,7,3667
@@ -35,7 +31,6 @@ USA,Boston,Morristown,22/12/2026,,Hawker 850XP,9,8323
 USA,El Paso,Columbus,22/12/2026,,Learjet 60,7,29812
 USA,Fort Myers,Cleveland,22/12/2026,,Hawker 900XP,8,22394
 USA,Tampa,Cleveland,22/12/2026,,Hawker 900XP,9,18874
-USA,Vail,Dallas,22/12/2026,,Challenger 300,9,14555
 USA,Greenville,Trenton,23/12/2026,01:00,Phenom 300,8,11386
 USA,Georgetown,Houston,23/12/2026,02:12,Citation XLS,9,4345
 USA,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9978
