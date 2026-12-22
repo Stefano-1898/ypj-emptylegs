@@ -1,13 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Austin,Providenciales,22/12/2026,00:31,Challenger 604,10,33451
-Altre Tratte,Sint Maarten,Boca Raton,22/12/2026,03:00,Learjet 60,8,31925
-Italia,Ancona,Inverness,22/12/2026,09:45,Beechjet 400A,8,22276
-Europa Centrale,Westerland,Berlin,22/12/2026,10:00,Phenom 300,9,7979
-Europa Centrale,Prague,Stockholm,22/12/2026,10:15,Citation XLS,9,13822
-Europa Centrale,Cannes,Dusseldorf,22/12/2026,10:45,Phenom 300,8,11489
-Europa Centrale,Le Mans,Oxford,22/12/2026,10:45,Gulfstream G-280,9,9532
-Europa Centrale,Berlin,Muenster,22/12/2026,11:15,Citation CJ2,7,3667
-Europa Centrale,Prague,Stockholm,22/12/2026,11:15,Citation XLS,9,13822
 USA,Palm Springs,Calgary,22/12/2026,12:00,Challenger 300,8,16283
 USA,Little Rock,Fort Lauderdale,22/12/2026,13:54,Learjet 60,8,22536
 Italia,Bologna,Zurich,22/12/2026,14:15,Phenom 300,8,6466
