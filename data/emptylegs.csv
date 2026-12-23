@@ -1,17 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Palm Springs,Las Vegas,22/12/2026,14:45,Citation XLS,8,3382
-USA,Palm Springs,Las Vegas,22/12/2026,14:45,Learjet 60XR,7,3973
-Altre Tratte,Cabo San Lucas,San Diego,22/12/2026,15:54,Learjet 60,8,23593
-USA,Vail,Las Vegas,22/12/2026,17:10,Learjet 60,8,11738
-USA,Fort Lauderdale,Greenville,22/12/2026,18:00,Phenom 300,8,11386
-USA,Fort Lauderdale,Toronto,22/12/2026,18:24,Citation Ultra,7,12212
-USA,Naples (Stati Uniti),Toronto,22/12/2026,19:24,Citation Ultra,7,11806
-USA,Phoenix,Santa Ana,22/12/2026,19:54,Challenger 300,9,8687
-USA,Atlanta,Cleveland,22/12/2026,21:35,Learjet 45,7,11844
-USA,Boston,Morristown,22/12/2026,,Hawker 850XP,9,8323
-USA,El Paso,Columbus,22/12/2026,,Learjet 60,7,29812
-USA,Fort Myers,Cleveland,22/12/2026,,Hawker 900XP,8,22394
-USA,Tampa,Cleveland,22/12/2026,,Hawker 900XP,9,18874
 USA,Greenville,Trenton,23/12/2026,01:00,Phenom 300,8,11386
 USA,Georgetown,Houston,23/12/2026,02:12,Citation XLS,9,4345
 USA,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9978
@@ -46,6 +33,10 @@ USA,Phoenix,Jackson,23/12/2026,17:48,Citation XLS,8,10565
 USA,Phoenix,Aspen,23/12/2026,18:48,Gulfstream G-280,8,9509
 USA,Regina,Calgary,23/12/2026,21:00,Challenger 300,9,9202
 USA,Broomfield,Dallas,23/12/2026,21:06,HondaJet,6,5166
+USA,Boston,Morristown,23/12/2026,,Hawker 850XP,9,8323
+USA,El Paso,Columbus,23/12/2026,,Learjet 60,7,29812
+USA,Fort Myers,Cleveland,23/12/2026,,Hawker 900XP,8,22394
+USA,Tampa,Cleveland,23/12/2026,,Hawker 900XP,9,18874
 USA,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,11856
 USA,Eugene,Los Angeles,24/12/2026,02:15,Challenger 850,15,7368
 USA,Eugene,Las Vegas,24/12/2026,02:15,Challenger 850,15,6792
