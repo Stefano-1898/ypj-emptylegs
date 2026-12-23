@@ -1,11 +1,8 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Est,Greenville,Trenton,23/12/2026,01:00,Phenom 300,8,11386
 USA Ovest,Georgetown,Houston,23/12/2026,02:12,Citation XLS,9,4345
 USA Ovest,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9978
 USA Ovest,Las Vegas,Eugene,23/12/2026,05:15,Challenger 850,15,7165
 USA Ovest,Dallas,Houston,23/12/2026,06:01,Citation Ultra,7,3875
-Europa Centrale,Zurich,Amsterdam,23/12/2026,08:30,Pilatus PC-24,8,15094
-Europa Centrale,Hamburg,Riga,23/12/2026,08:45,Pilatus PC-24,8,18833
 Benelux,Antwerp,Rotterdam,23/12/2026,09:45,Citation XLS,8,4694
 Europa Centrale,Zurich,London,23/12/2026,09:45,Pilatus PC-24,8,17898
 UK & Irlanda,Aberdeen,Cherbourg,23/12/2026,10:00,Falcon 2000LX,9,15181
@@ -34,8 +31,6 @@ USA Ovest,Phoenix,Aspen,23/12/2026,18:48,Gulfstream G-280,8,9509
 USA Ovest,Regina,Calgary,23/12/2026,21:00,Challenger 300,9,9202
 USA Ovest,Broomfield,Dallas,23/12/2026,21:06,HondaJet,6,5166
 USA Ovest,El Paso,Columbus,23/12/2026,,Learjet 60,7,29812
-USA Est,Fort Myers,Cleveland,23/12/2026,,Hawker 900XP,8,22394
-USA Est,Tampa,Cleveland,23/12/2026,,Hawker 900XP,9,18874
 USA Est,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,11856
 USA Ovest,Eugene,Los Angeles,24/12/2026,02:15,Challenger 850,15,7368
 USA Ovest,Eugene,Las Vegas,24/12/2026,02:15,Challenger 850,15,6792
