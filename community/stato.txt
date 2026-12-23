@@ -1,3 +1,4 @@
+23/12/2026 17:16:59 — Controllo automatico OK: accesso valido, 121 voli in community, 15 con partenza Europa/Med/Medio Oriente, di cui 15 non presenti su Telegram.
 23/12/2026 15:23:28 — Controllo automatico OK: accesso valido, 126 voli in community, 20 con partenza Europa/Med/Medio Oriente, di cui 20 non presenti su Telegram.
 23/12/2026 13:16:38 — Controllo automatico OK: accesso valido, 130 voli in community, 21 con partenza Europa/Med/Medio Oriente, di cui 21 non presenti su Telegram.
 23/12/2026 11:16:24 — Controllo automatico OK: accesso valido, 134 voli in community, 25 con partenza Europa/Med/Medio Oriente, di cui 25 non presenti su Telegram.
@@ -198,4 +199,3 @@
 03/12/2026 21:16:30 — Controllo automatico OK: accesso valido, 261 voli in community, 103 con partenza Europa/Med/Medio Oriente, di cui 103 non presenti su Telegram.
 03/12/2026 19:16:16 — Controllo automatico OK: accesso valido, 255 voli in community, 100 con partenza Europa/Med/Medio Oriente, di cui 100 non presenti su Telegram.
 03/12/2026 17:16:12 — Controllo automatico OK: accesso valido, 254 voli in community, 96 con partenza Europa/Med/Medio Oriente, di cui 96 non presenti su Telegram.
-03/12/2026 15:16:47 — Controllo automatico OK: accesso valido, 253 voli in community, 92 con partenza Europa/Med/Medio Oriente, di cui 92 non presenti su Telegram.
