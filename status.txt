@@ -1,3 +1,5 @@
+23/12/2026 15:23 — Elenco unico: 126 voli (Community 126, Telegram 0, doppioni tolti 0). Per area: USA Ovest 50, USA Est 40, Altre Tratte 16, Europa Centrale 11, Iberia 3, Italia 3, UK & Irlanda 2, Benelux 1.
+23/12/2026 15:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
 23/12/2026 13:16 — Elenco unico: 130 voli (Community 130, Telegram 0, doppioni tolti 0). Per area: USA Ovest 53, USA Est 40, Altre Tratte 16, Europa Centrale 12, Iberia 3, Italia 3, UK & Irlanda 2, Benelux 1.
 23/12/2026 13:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
 23/12/2026 11:16 — Elenco unico: 134 voli (Community 134, Telegram 0, doppioni tolti 0). Per area: USA Ovest 53, USA Est 40, Altre Tratte 16, Europa Centrale 15, Iberia 4, Italia 3, UK & Irlanda 2, Benelux 1.
@@ -57,5 +59,3 @@
 20/12/2026 17:16 — Elenco unico: 264 voli (Community 264, Telegram 0, doppioni tolti 0, partenze corrette 1). Per area: USA Ovest 98, USA Est 66, Europa Centrale 51, Altre Tratte 22, Italia 12, UK & Irlanda 6, Iberia 4, Balcani / EST-EU 3, Benelux 2.
 20/12/2026 17:15 — Controllo eseguito, nessuna novità: 0 voli futuri.
 20/12/2026 15:16 — Elenco unico: 268 voli (Community 268, Telegram 0, doppioni tolti 0, partenze corrette 1). Per area: USA Ovest 98, USA Est 66, Europa Centrale 55, Altre Tratte 22, Italia 12, UK & Irlanda 6, Iberia 4, Balcani / EST-EU 3, Benelux 2.
-20/12/2026 15:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
-20/12/2026 13:16 — Elenco unico: 277 voli (Community 277, Telegram 0, doppioni tolti 0, partenze corrette 1). Per area: USA Ovest 98, USA Est 66, Europa Centrale 63, Altre Tratte 22, Italia 12, UK & Irlanda 6, Balcani / EST-EU 4, Iberia 4, Benelux 2.

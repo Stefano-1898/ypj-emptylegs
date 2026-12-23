@@ -1,12 +1,8 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Ovest,Salt Lake City,Dallas,23/12/2026,04:30,Citation Ultra,7,9978
-USA Ovest,Las Vegas,Eugene,23/12/2026,05:15,Challenger 850,15,7165
-USA Ovest,Dallas,Houston,23/12/2026,06:01,Citation Ultra,7,3875
 USA Ovest,Houston,Austin,23/12/2026,11:15,Challenger 604,10,7748
 USA Ovest,Calgary,Vancouver,23/12/2026,12:00,Challenger 350,8,7817
 Altre Tratte,San JosÃ© del Cabo,Phoenix,23/12/2026,12:00,Global Express,14,38537
 USA Ovest,Vail,Houston,23/12/2026,13:47,Challenger 604,10,19249
-Europa Centrale,Nuremberg,Memmingen,23/12/2026,14:00,Challenger 300,8,7745
 USA Ovest,Las Vegas,El Paso,23/12/2026,14:20,Learjet 60,7,14203
 Iberia,Faro,Malaga,23/12/2026,14:30,Beechjet 400A,8,4159
 USA Ovest,Kalispell,Calgary,23/12/2026,14:45,King Air 200,6,4153
