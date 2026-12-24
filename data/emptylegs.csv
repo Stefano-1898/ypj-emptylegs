@@ -1,9 +1,5 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,11856
-USA,Eugene,Las Vegas,24/12/2026,02:45,Challenger 850,15,6259
-Europa Centrale,Aalesund,Muenster,24/12/2026,12:00,Citation XLS+,9,12726
-Europa Centrale,Nuremberg,Stuttgart,24/12/2026,12:30,Citation M2,6,4591
-Europa Centrale,Vienna,Memmingen,24/12/2026,13:00,Phenom 300,8,5234
 Altre Tratte,Grand Cayman Island,Toronto,24/12/2026,13:24,Falcon 2000,11,20840
 Benelux,Rotterdam,Nantes,24/12/2026,15:00,Pilatus PC-12/47E (NG),6,12487
 Iberia,Malaga,Milan,24/12/2026,15:30,Pilatus PC-24,8,28183
