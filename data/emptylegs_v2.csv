@@ -1,13 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA Ovest,Las Vegas,El Paso,23/12/2026,14:20,Learjet 60,7,14203
-USA Ovest,Fort Worth,San JosÃ© del Cabo,23/12/2026,14:48,Challenger 604,10,24179
-USA Ovest,Vail,Austin,23/12/2026,14:50,Learjet 60,8,19367
-USA Ovest,New Orleans,Greensboro/High Point,23/12/2026,15:18,Learjet 60,8,13381
-USA Ovest,Minneapolis,Rochester,23/12/2026,16:12,Learjet 60,8,16198
-USA Ovest,Phoenix,Jackson,23/12/2026,17:48,Citation XLS,8,10565
-USA Ovest,Phoenix,Aspen,23/12/2026,18:48,Gulfstream G-280,8,9509
-USA Ovest,Regina,Calgary,23/12/2026,21:00,Challenger 300,9,9202
-USA Ovest,Broomfield,Dallas,23/12/2026,21:06,HondaJet,6,5166
 USA Est,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,11856
 USA Ovest,Eugene,Los Angeles,24/12/2026,02:15,Challenger 850,15,7368
 USA Ovest,Eugene,Las Vegas,24/12/2026,02:15,Challenger 850,15,6792
