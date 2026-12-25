@@ -1,9 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Naples (Stati Uniti),Nassau,24/12/2026,00:00,Citation XLS,8,11856
-USA,Toronto,Calgary,24/12/2026,19:00,Challenger 350,8,25319
-USA,Boca Raton,Nassau,24/12/2026,19:13,Challenger 604,10,6457
-USA,Atlanta,Jacksonville,24/12/2026,22:08,Citation Ultra,7,4228
-USA,Sarasota,New Orleans,24/12/2026,,Learjet 60,7,15259
 USA,Las Vegas,Monterey,25/12/2026,06:42,Gulfstream G-400,14,12794
 USA,Las Vegas,Los Angeles,25/12/2026,06:45,Challenger 850,15,6504
 Italia,Milan,Stuttgart,25/12/2026,07:30,Pilatus PC-24,8,10418
@@ -24,6 +19,7 @@ USA,Tampa,Chicago,25/12/2026,20:30,Learjet 60,8,25704
 USA,New Orleans,Houston,25/12/2026,22:00,Citation Ultra,7,5050
 USA,Atlanta,Savannah,25/12/2026,22:05,Citation Ultra,7,3407
 Altre Tratte,San Jose (Costa Rica),Toronto,25/12/2026,,Gulfstream G-200,9,26051
+USA,Sarasota,New Orleans,25/12/2026,,Learjet 60,7,15259
 USA,Shreveport,Waukegan,25/12/2026,,Citation XLS,8,20776
 USA,Vero Beach,Philadelphia,25/12/2026,,Learjet 60,8,15730
 USA,Boca Raton,Dallas,26/12/2026,03:07,Challenger 604,10,23357
