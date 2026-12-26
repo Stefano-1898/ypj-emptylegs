@@ -1,15 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Phoenix,Saint Louis,25/12/2026,14:18,Learjet 60,8,20542
-USA,Miami,Allentown,25/12/2026,18:00,Learjet 60,8,24649
-USA,Colorado Springs,Chicago,25/12/2026,19:00,Learjet 60,8,20424
-USA,Toronto,Denver,25/12/2026,19:00,Challenger 350,8,26296
-USA,Naples (Stati Uniti),Toronto,25/12/2026,20:18,Citation XLS+,8,13922
-USA,Tampa,Chicago,25/12/2026,20:30,Learjet 60,8,25704
-USA,New Orleans,Houston,25/12/2026,22:00,Citation Ultra,7,5050
-USA,Atlanta,Savannah,25/12/2026,22:05,Citation Ultra,7,3407
-Altre Tratte,San Jose (Costa Rica),Toronto,25/12/2026,,Gulfstream G-200,9,26051
-USA,Shreveport,Waukegan,25/12/2026,,Citation XLS,8,20776
-USA,Vero Beach,Philadelphia,25/12/2026,,Learjet 60,8,15730
 USA,Boca Raton,Dallas,26/12/2026,03:07,Challenger 604,10,23357
 USA,San Diego,Santa Barbara,26/12/2026,07:10,Phenom 300,9,5401
 USA,Toronto,Windsor,26/12/2026,09:30,Falcon 2000,11,5782
@@ -38,6 +27,9 @@ USA,Miami,Toronto,26/12/2026,20:45,Citation XLS+,8,14410
 USA,Panama City,Knoxville,26/12/2026,21:12,King Air B200,8,5635
 Altre Tratte,San JosÃ© del Cabo,Houston,26/12/2026,21:16,Challenger 604,10,19015
 Altre Tratte,Cancun,Toronto,26/12/2026,23:15,Challenger 350,8,24750
+Altre Tratte,San Jose (Costa Rica),Toronto,26/12/2026,,Gulfstream G-200,9,26051
+USA,Shreveport,Waukegan,26/12/2026,,Citation XLS,8,20776
+USA,Vero Beach,Philadelphia,26/12/2026,,Learjet 60,8,15730
 USA,Hayden,Jacksonville,27/12/2026,00:00,Citation XLS,8,20400
 Altre Tratte,Cancun,Houston,27/12/2026,02:24,Challenger 300,9,18311
 USA,Stuart,Brunswick,27/12/2026,03:01,Citation Ultra,7,4697
