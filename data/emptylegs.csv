@@ -1,26 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-USA,Belgrade (Stati Uniti),Minneapolis,26/12/2026,14:00,Learjet 60,8,19367
-USA,Tucson,San Antonio,26/12/2026,14:12,Learjet 60,8,18311
-USA,Fort Lauderdale,Boston,26/12/2026,15:09,Phenom 300,7,16198
-USA,Naples (Stati Uniti),Westhampton,26/12/2026,15:54,Learjet 60,8,25704
-USA,Santa Ana,Calgary,26/12/2026,16:00,Challenger 350,8,16771
-USA,Boca Raton,New York,26/12/2026,16:30,Learjet 60,8,24649
-USA,Savannah,Toronto,26/12/2026,17:24,Citation Ultra,7,8550
-Altre Tratte,Nassau,Toronto,26/12/2026,17:30,Challenger 300,9,19702
-USA,Brandon,Winnipeg,26/12/2026,18:15,Citation X,9,4723
-USA,Boca Raton,Toronto,26/12/2026,18:18,Citation Ultra,7,11806
-USA,Naples (Stati Uniti),Toronto,26/12/2026,18:30,Citation Excel,7,13922
-USA,Boca Raton,Atlanta,26/12/2026,19:12,Citation Ultra,7,7514
-Altre Tratte,Grand Cayman Island,Atlanta,26/12/2026,19:22,Citation Sovereign,9,20306
-USA,Sarasota,Toronto,26/12/2026,19:54,Challenger 350,9,17668
-USA,Austin,Houston,26/12/2026,20:04,Challenger 604,10,6106
-USA,Houston,Dallas,26/12/2026,20:33,Citation XLS,9,6222
-USA,Miami,Toronto,26/12/2026,20:45,Citation XLS+,8,14410
-USA,Panama City,Knoxville,26/12/2026,21:12,King Air B200,8,5635
-Altre Tratte,San JosÃ© del Cabo,Houston,26/12/2026,21:16,Challenger 604,10,19015
-Altre Tratte,Cancun,Toronto,26/12/2026,23:15,Challenger 350,8,24750
-Altre Tratte,San Jose (Costa Rica),Toronto,26/12/2026,,Gulfstream G-200,9,26051
-USA,Shreveport,Waukegan,26/12/2026,,Citation XLS,8,20776
 USA,Hayden,Jacksonville,27/12/2026,00:00,Citation XLS,8,20400
 Altre Tratte,Cancun,Houston,27/12/2026,02:24,Challenger 300,9,18311
 USA,Stuart,Brunswick,27/12/2026,03:01,Citation Ultra,7,4697
@@ -44,6 +22,8 @@ USA,Aspen,New Orleans,27/12/2026,20:48,Citation Ultra,7,11622
 Altre Tratte,San JosÃ© del Cabo,Vail,27/12/2026,20:48,Challenger 300,9,21596
 USA,Miami,Toronto,27/12/2026,22:00,Challenger 300,9,18318
 USA,Dallas,Broomfield,27/12/2026,,HondaJet,6,6340
+Altre Tratte,San Jose (Costa Rica),Toronto,27/12/2026,,Gulfstream G-200,9,26051
+USA,Shreveport,Waukegan,27/12/2026,,Citation XLS,8,20776
 USA,Conroe,Liberia,28/12/2026,10:27,Legacy 650,13,29929
 USA,Houston,Midland,28/12/2026,10:35,Challenger 604,12,11034
 USA,Dallas,Houston,28/12/2026,11:00,Gulfstream G-IV,14,8570
