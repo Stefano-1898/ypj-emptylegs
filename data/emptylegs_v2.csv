@@ -1,10 +1,8 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA Ovest,Hayden,Jacksonville,27/12/2026,00:00,Citation XLS,8,20400
-Altre Tratte,Cancun,Houston,27/12/2026,02:24,Challenger 300,9,18311
 USA Est,Stuart,Brunswick,27/12/2026,03:01,Citation Ultra,7,4697
 USA Est,Atlanta,Houston,27/12/2026,04:00,Citation Ultra,7,9625
 USA Est,Montreal,Pittsburgh,27/12/2026,07:55,Challenger 650,12,9608
-Italia,Milan,Poznan,27/12/2026,09:15,Citation XLS,8,5160
 USA Ovest,Calgary,Victoria,27/12/2026,10:00,Challenger 350,8,8467
 USA Ovest,San Diego,Oklahoma City,27/12/2026,14:30,Learjet 60,8,24649
 USA Est,Fort Lauderdale,Trenton,27/12/2026,15:00,Challenger 605,10,34741
