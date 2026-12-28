@@ -1,22 +1,5 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Conroe,Liberia,28/12/2026,10:27,Legacy 650,13,29929
-Europa Centrale,Salzburg,Sion,28/12/2026,11:30,Pilatus PC 12,8,4200
-UK & Irlanda,Dublin,Aberdeen,28/12/2026,11:45,Pilatus PC-24,8,6818
-Grecia,Athens,Madrid,28/12/2026,12:00,Challenger 850,14,28680
-Europa Centrale,Sion,Sofia,28/12/2026,12:00,Citation XLS,7,8135
-Grecia,Thessaloniki,Florence,28/12/2026,12:00,Challenger 3500,9,13440
-Europa Centrale,Hamburg,Bremen,28/12/2026,12:15,Citation Mustang,4,3240
-Europa Centrale,Zurich,Rome,28/12/2026,12:15,Citation Mustang,4,5880
-Italia,Brindisi,Sofia,28/12/2026,12:20,Challenger 350,8,5981
-Europa Centrale,Chambery,Vienna,28/12/2026,12:30,Legacy 600,13,8886
-Europa Centrale,Cologne,Palma Mallorca,28/12/2026,12:30,Challenger 605,10,7441
-Balcani / EST-EU,Larnaca,Lyon,28/12/2026,12:30,Embraer Lineage 1000,19,46459
-Europa Centrale,Lahr,Karlsruhe/Baden Baden,28/12/2026,12:45,Pilatus PC-24,8,3733
-Europa Centrale,Lyon,Dijon,28/12/2026,12:45,Citation XLS,8,4590
-Europa Centrale,Geneva,Paris,28/12/2026,12:50,Pilatus PC 12,6,3960
-Europa Centrale,Geneva,Hamburg,28/12/2026,13:00,Phenom 300,8,10808
-Altre Tratte,Nairobi,Milan,28/12/2026,13:00,Gulfstream G-650ER,12,74640
-Europa Centrale,Zurich,Athens,28/12/2026,13:00,Gulfstream G-700,13,25200
 USA,Denver,Chicago,28/12/2026,13:24,Learjet 60,8,20424
 Benelux,Amsterdam,Malta,28/12/2026,13:28,Citation CJ2+,7,15600
 Benelux,Antwerp,Malta,28/12/2026,13:28,Citation CJ2+,7,14880
