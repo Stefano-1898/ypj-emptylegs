@@ -1,20 +1,6 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
 USA,Conroe,Liberia,28/12/2026,10:27,Legacy 650,13,29929
 USA,Denver,Chicago,28/12/2026,13:24,Learjet 60,8,20424
-Benelux,Amsterdam,Malta,28/12/2026,13:28,Citation CJ2+,7,15600
-Benelux,Antwerp,Malta,28/12/2026,13:28,Citation CJ2+,7,14880
-Europa Centrale,Sion,Innsbruck,28/12/2026,13:35,Praetor 600,9,8880
-Iberia,Malaga,Copenhagen,28/12/2026,13:50,Hawker 4000,9,29340
-Europa Centrale,Budapest,Linz,28/12/2026,14:06,Citation Mustang,4,1439
-Europa Centrale,Cannes,Madrid,28/12/2026,14:10,Citation XLS,6,5891
-Europa Centrale,Innsbruck,Prague,28/12/2026,14:15,Gulfstream G-280,10,6818
-Iberia,Ibiza,Dublin,28/12/2026,14:30,Legacy 650,13,13554
-Altre Tratte,Mahe Island,Rome,28/12/2026,14:30,Global 6000,13,75240
-Europa Centrale,Nice,Bolzano,28/12/2026,14:30,King Air 200 GT,8,2452
-Europa Centrale,Copenhagen,Cologne,28/12/2026,14:40,Challenger 350,8,5981
-Europa Centrale,Sion,Clermont-Ferrand,28/12/2026,14:55,Pilatus PC 12,6,3240
-Europa Centrale,Berlin,Warsaw,28/12/2026,15:05,Challenger 300,8,7680
-UK & Irlanda,Shannon,Dublin,28/12/2026,15:10,Challenger 350,8,4488
 USA,Fort Lauderdale,Cincinnati,28/12/2026,15:42,Learjet 60,7,23593
 Europa Centrale,Chambery,Innsbruck,28/12/2026,16:00,Citation XLS+,8,5803
 Europa Centrale,Dusseldorf,Hamburg,28/12/2026,16:00,HondaJet,4,2083
