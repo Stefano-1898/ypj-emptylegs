@@ -1,13 +1,4 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-Iberia,Alicante,Antwerp,28/12/2026,07:30,Citation XLS,8,10560
-Europa Centrale,Sion,Liege,28/12/2026,07:30,Citation Sovereign,9,8640
-Europa Centrale,Annecy,Zurich,28/12/2026,08:45,Citation CJ1,5,3720
-Benelux,Brussels,Innsbruck,28/12/2026,08:45,Citation CJ3,8,8040
-Europa Centrale,Geneva,London,28/12/2026,08:45,Global 7500,14,22066
-Europa Centrale,Zurich,Verona,28/12/2026,08:45,Legacy 650,13,5610
-UK & Irlanda,London,Dublin,28/12/2026,09:15,Citation XLS+,8,5191
-Europa Centrale,Sion,Lyon,28/12/2026,09:15,Citation CJ1,4,3324
-Europa Centrale,Zurich,Nice,28/12/2026,09:15,King Air 200 GT,8,2006
 Balcani / EST-EU,Istanbul,Innsbruck,28/12/2026,09:30,Legacy 650,13,17880
 Balcani / EST-EU,Istanbul,Milan,28/12/2026,09:30,Challenger 350,10,12120
 Balcani / EST-EU,Istanbul,Bolzano,28/12/2026,09:30,Citation XLS+,8,15960
@@ -154,7 +145,6 @@ Europa Centrale,Chambery,Leicestershire,28/12/2026,,Citation Sovereign+,9,12360
 Europa Centrale,Copenhagen,Cologne,28/12/2026,,Pilatus PC-24,8,9344
 UK & Irlanda,Cork,Dublin,28/12/2026,,Gulfstream G-550,19,8368
 UK & Irlanda,Cranfield,Belfast,28/12/2026,,King Air 200,7,4450
-USA,Dallas,Broomfield,28/12/2026,,HondaJet,6,6340
 UAE,Dubai,Paris,28/12/2026,,Global 7500,14,82080
 UAE,Dubai,Rome,28/12/2026,,Global 6000,14,49800
 UAE,Dubai,Geneva,28/12/2026,,Falcon 900LX,14,55320
