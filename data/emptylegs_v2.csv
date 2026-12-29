@@ -1,25 +1,13 @@
 area,partenza,arrivo,data,ora,aereo,posti,prezzo
-Italia,Bolzano,Berne,29/12/2026,11:30,Gulfstream G-280,9,6360
-Europa Centrale,Paris,London,29/12/2026,11:55,Pilatus PC-24,8,5400
-Europa Centrale,Avignon,Le Castellet,29/12/2026,12:15,Pilatus PC-12/47E (NG),9,3000
-Iberia,Malaga,Lisbon,29/12/2026,12:15,Embraer Lineage 1000,18,11992
-Europa Centrale,Geneva,Perugia,29/12/2026,12:30,Citation CJ2,6,7920
-Medio Oriente & Africa,Nairobi,Milan,29/12/2026,12:30,Gulfstream G-650ER,12,74640
-Benelux,Antwerp,Dublin,29/12/2026,12:40,Challenger 850,14,8902
-Europa Centrale,Hamburg,Hanover,29/12/2026,12:51,Citation Mustang,4,1860
-Europa Centrale,Lyon,Nice,29/12/2026,13:00,Learjet 60XR,7,4920
-Europa Centrale,Chambery,Paris,29/12/2026,13:05,Legacy 650,13,6480
-Europa Centrale,Chambery,Paris,29/12/2026,13:05,Gulfstream G-550,13,8191
-Benelux,Liege,London,29/12/2026,13:15,Citation Mustang,4,3960
-Europa Centrale,Prague,Amsterdam,29/12/2026,13:15,Citation XLS+,8,9600
 Europa Centrale,Sion,Bologna,29/12/2026,13:30,Citation XLS+,8,6000
 Europa Centrale,Geneva,Memmingen,29/12/2026,13:45,Phenom 300E,9,6865
+Altre Tratte,Punta Cana,Birmingham,29/12/2026,13:45,Global 8000,14,100320
 Iberia,Faro,Turin,29/12/2026,14:00,Citation XLS+,8,15720
 Iberia,Faro,Manchester,29/12/2026,14:00,Citation XLS,8,16682
 Altre Tratte,Nassau,London,29/12/2026,14:05,Global 7500,14,108120
 Europa Centrale,Orleans,Amsterdam,29/12/2026,14:15,Pilatus PC-24,8,7560
 Europa Centrale,Chambery,Brussels,29/12/2026,14:30,Citation CJ2+,9,7560
-Europa Centrale,Sion,Sevilla,29/12/2026,14:30,Challenger 350,8,11400
+Europa Centrale,Sion,Sevilla,29/12/2026,14:30,Challenger 350,9,10440
 Italia,Turin,Budapest,29/12/2026,14:30,Citation Mustang,4,1752
 UK & Irlanda,Blackpool,Geneva,29/12/2026,14:45,Pilatus PC-24,8,12360
 Europa Centrale,Saint Tropez,Payerne,29/12/2026,15:00,Pilatus PC 12,8,3840
@@ -27,38 +15,60 @@ Iberia,Tenerife,Palermo,29/12/2026,15:00,Praetor 600,9,40200
 Europa Centrale,Chambery,Stuttgart,29/12/2026,15:15,Pilatus PC-12/47E (NG),8,5706
 Europa Centrale,Chambery,Milan,29/12/2026,15:40,Gulfstream G-150,7,6480
 Europa Centrale,Biarritz,Innsbruck,29/12/2026,15:45,Citation XLS,8,9600
-Benelux,Brussels,Innsbruck,29/12/2026,15:45,Citation CJ3,8,8160
-Europa Centrale,Geneva,Bucharest,29/12/2026,15:45,Gulfstream G-200,10,13200
+Europa Centrale,Geneva,Bucharest,29/12/2026,15:45,Gulfstream G-200,10,14160
 Iberia,Malaga,Stuttgart,29/12/2026,15:45,Phenom 300,7,14520
-Europa Centrale,Paris,Zielona Gora,29/12/2026,15:45,Legacy 650,13,11640
 Europa Centrale,St Moritz,Milan,29/12/2026,15:45,Citation CJ2+,7,2400
 Europa Centrale,Dusseldorf,Northolt,29/12/2026,16:00,Piaggio Avanti II,7,4560
 Europa Centrale,Basel,Paris,29/12/2026,16:15,Falcon 900DX,12,7680
 Italia,Bolzano,St Moritz,29/12/2026,16:15,King Air 200 GT,8,2760
-Europa Centrale,Bordeaux,Santander,29/12/2026,16:15,Citation CJ2+,7,4920
-Europa Centrale,Chambery,Brussels,29/12/2026,16:15,Legacy 450,8,8760
+Europa Centrale,Bordeaux,Santander,29/12/2026,16:15,Citation CJ2+,7,5280
 Europa Centrale,Chambery,Nice,29/12/2026,16:15,Global 6000,14,8400
-Europa Centrale,Dusseldorf,Rovaniemi,29/12/2026,16:15,Challenger 350,8,14760
 Europa Centrale,Gstaad,Nice,29/12/2026,16:15,Pilatus PC 12,8,3240
-Iberia,Madrid,Rome,29/12/2026,16:15,Gulfstream G-280,9,14280
-Iberia,Malaga,Tires,29/12/2026,16:15,Challenger 350,9,5760
+Iberia,Madrid,Rome,29/12/2026,16:15,Gulfstream G-280,9,10272
+Iberia,Malaga,Tires,29/12/2026,16:15,Challenger 350,9,7452
 Iberia,Palma Mallorca,Milan,29/12/2026,16:15,Challenger 350,8,8400
 Iberia,Palma Mallorca,Prague,29/12/2026,16:15,Citation XLS+,9,14880
 Iberia,Palma Mallorca,Geneva,29/12/2026,16:15,Challenger 3500,8,11760
 Iberia,Palma Mallorca,Manchester,29/12/2026,16:15,Citation XLS,8,11520
-Europa Centrale,Paris,Sion,29/12/2026,16:15,Challenger 350,8,5760
-Italia,Perugia,Dublin,29/12/2026,16:15,Challenger 850,14,18264
+Europa Centrale,Paris,Sion,29/12/2026,16:15,Challenger 350,9,5520
 Europa Centrale,Salzburg,Dortmund,29/12/2026,16:15,King Air B200,9,5400
-Europa Centrale,Tours,ChÃ¢lons-en-Champagne,29/12/2026,16:15,Citation XLS+,7,3372
 Italia,Verona,Bodrum,29/12/2026,16:15,Challenger 850,14,24600
-Benelux,Brussels,Speyer,29/12/2026,16:30,Citation XLS+,7,6000
+UK & Irlanda,London,New York,29/12/2026,16:30,Gulfstream G-550,8,76200
 Iberia,Malaga,Antwerp,29/12/2026,16:45,Citation CJ2+,7,14400
 Iberia,Malaga,Manchester,29/12/2026,17:00,Citation XLS,8,13200
 Europa Centrale,Nice,London,29/12/2026,17:11,Citation Mustang,4,1994
-Medio Oriente & Africa,Abu Dhabi,London,29/12/2026,17:30,Praetor 600,9,73080
-Europa Centrale,Pardubice,Paris,29/12/2026,17:50,HondaJet,5,6840
+Medio Oriente & Africa,Abu Dhabi,London,29/12/2026,17:30,Praetor 600,9,89724
+UK & Irlanda,Bristol,Brussels,29/12/2026,17:30,Citation CJ2+,6,6840
+UK & Irlanda,London,New York,29/12/2026,17:30,Global Express,14,89902
+UK & Irlanda,London,Dublin,29/12/2026,17:30,Beechjet 400A,7,5640
+Europa Centrale,Mengen,Manchester,29/12/2026,17:30,Phenom 300E,8,5880
+Italia,Olbia,Stockholm,29/12/2026,17:30,Gulfstream G-V,18,23640
+Europa Centrale,Sion,Blackpool,29/12/2026,17:30,Premier I,6,13320
 UK & Irlanda,London,Dusseldorf,29/12/2026,18:00,Phenom 300,8,6120
 UK & Irlanda,London,Dublin,29/12/2026,18:00,Citation CJ2,6,4800
+Benelux,Brussels,Speyer,29/12/2026,18:15,Citation XLS,7,4524
+Europa Centrale,Avignon,Straubing,29/12/2026,18:30,Citation CJ4 Gen2,9,6480
+Benelux,Brussels,Innsbruck,29/12/2026,18:30,Citation CJ3+,8,5880
+Benelux,Brussels,London,29/12/2026,18:30,Citation CJ3,7,5400
+Iberia,Castellon de la Plana,Porto,29/12/2026,18:30,Citation XLS+,9,5640
+Europa Centrale,Chambery,Berne,29/12/2026,18:30,Legacy 650,13,5620
+Europa Centrale,Chambery,Brussels,29/12/2026,18:30,Legacy 450,9,8880
+Europa Centrale,Cologne,Venice,29/12/2026,18:30,Citation CJ2,5,8640
+Europa Centrale,Dusseldorf,Rovaniemi,29/12/2026,18:30,Challenger 350,8,13680
+Iberia,Ibiza,Madrid,29/12/2026,18:30,Citation CJ3,7,6720
+Iberia,Ibiza,Florence,29/12/2026,18:30,Challenger 350,8,9000
+Europa Centrale,Karlsruhe/Baden Baden,Vienna,29/12/2026,18:30,Citation XLS+,7,4214
+Italia,Milan,Amsterdam,29/12/2026,18:30,Legacy 650,13,9720
+Iberia,Palma Mallorca,Manchester,29/12/2026,18:30,Pilatus PC-24,8,14520
+Europa Centrale,Paris,Zielona Gora,29/12/2026,18:30,Legacy 650,13,11645
+Europa Centrale,Paris,Gstaad,29/12/2026,18:30,Pilatus PC12 NGX,8,4200
+Italia,Perugia,Dublin,29/12/2026,18:30,Challenger 850,14,19440
+Europa Centrale,Salzburg,Prague,29/12/2026,18:30,Citation XLS+,9,5760
+Europa Centrale,Tours,ChÃ¢lons-en-Champagne,29/12/2026,18:30,Citation XLS+,7,5760
+Italia,Venice,Cannes,29/12/2026,18:30,Legacy 650,13,6091
+Europa Centrale,Vienna,Istanbul,29/12/2026,18:30,Legacy 600,13,11711
+Europa Centrale,Zurich,Budapest,29/12/2026,18:30,Citation Mustang,4,6480
+Europa Centrale,Zurich,Grosseto,29/12/2026,18:30,Citation XLS+,7,8040
 Europa Centrale,Figari,Clermont-Ferrand,29/12/2026,18:45,Pilatus PC 12,8,5400
 Medio Oriente & Africa,Dubai,Paris,29/12/2026,19:15,Gulfstream G-550,14,75720
 Europa Centrale,Figari,Zurich,29/12/2026,19:52,Citation Mustang,4,5640
@@ -87,19 +97,19 @@ Iberia,Barcelona,Vienna,29/12/2026,,Phenom 300,8,11880
 Balcani / EST-EU,Belgrade,Valletta,29/12/2026,,Citation XLS+,9,11028
 Balcani / EST-EU,Belgrade,Milan,29/12/2026,,Challenger 3500,10,13860
 Balcani / EST-EU,Belgrade,Humberside,29/12/2026,,Citation XLS+,9,11760
-USA Est,Belgrade,Hamburg,29/12/2026,,Falcon 2000LXS,7,80040
+USA Est,Belgrade,Hamburg,29/12/2026,,Falcon 2000LXS,7,85440
 Europa Centrale,Berlin,Warsaw,29/12/2026,,Challenger 300,9,11028
 Europa Centrale,Berne,Istanbul,29/12/2026,,Falcon 2000LXS,10,19680
 Europa Centrale,Berne,Leeds,29/12/2026,,Gulfstream G-700,16,19560
-Europa Centrale,Berne,Orleans,29/12/2026,,Citation XLS+,7,4879
+Europa Centrale,Berne,Orleans,29/12/2026,,Citation XLS+,7,6720
 Europa Centrale,Biarritz,Manchester,29/12/2026,,Citation XLS,8,9360
-UK & Irlanda,Blackpool,Kittila,29/12/2026,,Phenom 300E,8,11880
+UK & Irlanda,Blackpool,Kittila,29/12/2026,,Phenom 300E,8,12480
 Italia,Bolzano,St Moritz,29/12/2026,,King Air 200,6,1799
 Italia,Bolzano,Milan,29/12/2026,,Pilatus PC-24,8,5400
 Balcani / EST-EU,Bourgas,Palermo,29/12/2026,,King Air 200,6,2676
 Altre Tratte,Bridgetown,London,29/12/2026,,Praetor 600,9,90600
 Italia,Brindisi,Salerno,29/12/2026,,Citation CJ1,5,3720
-Italia,Brindisi,Amman,29/12/2026,,Challenger 350,8,14040
+Italia,Brindisi,Amman,29/12/2026,,Challenger 350,8,12840
 Benelux,Brussels,Mengen,29/12/2026,,Pilatus PC-12/47,8,6228
 Benelux,Brussels,Memmingen,29/12/2026,,Pilatus PC-12/47E (NG),8,5280
 Benelux,Brussels,Oslo,29/12/2026,,Legacy 500,8,13560
@@ -107,54 +117,54 @@ Medio Oriente & Africa,Cairo,Milan,29/12/2026,,Legacy 500,9,23280
 Europa Centrale,Cannes,Salzburg,29/12/2026,,Pilatus PC-12,6,8268
 Europa Centrale,Cannes,Albert,29/12/2026,,Citation CJ1,5,8868
 Europa Centrale,Cannes,Kortrijk,29/12/2026,,Citation CJ4 Gen2,9,5922
-Europa Centrale,Cannes,Oxford,29/12/2026,,Citation CJ2+,7,11280
+Europa Centrale,Cannes,Oxford,29/12/2026,,Citation CJ2+,7,11880
 Medio Oriente & Africa,Cape Town,Amsterdam,29/12/2026,,Falcon 900B,13,94680
 Medio Oriente & Africa,Casablanca,Faro,29/12/2026,,Falcon 2000,10,14354
 Europa Centrale,Chambery,Brussels,29/12/2026,,Legacy 500,8,8640
-Europa Centrale,Chambery,Larnaca,29/12/2026,,Legacy 600,13,29400
-Europa Centrale,Chambery,Dubai,29/12/2026,,Challenger 604,10,55920
+Europa Centrale,Chambery,Larnaca,29/12/2026,,Legacy 600,13,27480
+Europa Centrale,Chambery,Dubai,29/12/2026,,Challenger 604,10,53040
 Balcani / EST-EU,Chisinau,Cherbourg,29/12/2026,,Falcon 2000LXS,8,23520
 Europa Centrale,Dortmund,Wilhelmshaven,29/12/2026,,Citation CJ4,8,4799
 Medio Oriente & Africa,Dubai,Paris,29/12/2026,,Falcon 2000EX,8,45480
-UK & Irlanda,Edinburgh,Amsterdam,29/12/2026,,Citation XLS+,8,9480
+UK & Irlanda,Edinburgh,Amsterdam,29/12/2026,,Citation XLS+,8,9000
 UK & Irlanda,Edinburgh,Reykjavik,29/12/2026,,Global 6000,13,16680
 Iberia,Faro,Seo De Urgel,29/12/2026,,Pilatus PC-24,8,12348
 Iberia,Faro,Leicestershire,29/12/2026,,Hawker 400XP,7,11280
 Iberia,Faro,London,29/12/2026,,Citation Latitude,6,18600
-Iberia,Faro,London,29/12/2026,,Legacy 650,13,16680
+Iberia,Faro,London,29/12/2026,,Legacy 650,13,14640
 Iberia,Faro,Chambery,29/12/2026,,Falcon 2000,10,25500
-USA Est,Fort Lauderdale,Madrid,29/12/2026,,Global 6000,13,81960
+USA Est,Fort Lauderdale,Madrid,29/12/2026,,Global 6000,13,82320
 Europa Centrale,Frankfurt,Bergamo,29/12/2026,,Citation CJ,6,6108
 Europa Centrale,Frankfurt,Milan,29/12/2026,,Citation XLS+,9,8028
 Europa Centrale,Frankfurt,Geneva,29/12/2026,,Falcon 900LX,12,7560
 Europa Centrale,Frankfurt,Dublin,29/12/2026,,Citation XLS+,8,13560
 Europa Centrale,Frankfurt,Krakow,29/12/2026,,Pilatus PC-24,8,6694
-Europa Centrale,Frankfurt,Hanover,29/12/2026,,Citation XLS+,8,6120
+Europa Centrale,Frankfurt,Hanover,29/12/2026,,Citation XLS+,8,5760
 Iberia,Funchal,Innsbruck,29/12/2026,,Citation Sovereign,8,31920
-Medio Oriente & Africa,Gassim,Malaga,29/12/2026,,Global Express XRS,15,87840
+Medio Oriente & Africa,Gassim,Malaga,29/12/2026,,Global Express XRS,13,80880
 Europa Centrale,Geneva,Innsbruck,29/12/2026,,Citation Sovereign,9,7908
 Europa Centrale,Geneva,Memmingen,29/12/2026,,Phenom 300,9,2702
 Europa Centrale,Geneva,Billund,29/12/2026,,Challenger 3500,9,18600
 Europa Centrale,Geneva,Klagenfurt,29/12/2026,,Gulfstream G-500,10,14280
 Europa Centrale,Geneva,Belgrade,29/12/2026,,Citation XLS,8,9480
-Europa Centrale,Geneva,Florence,29/12/2026,,Phenom 300,8,6480
+Europa Centrale,Geneva,Florence,29/12/2026,,Phenom 300,8,6840
 Iberia,Gibraltar,Oxford,29/12/2026,,Pilatus PC-24,8,15840
-Iberia,Girona,Leicestershire,29/12/2026,,Beechjet 400A,7,10320
+Iberia,Girona,Leicestershire,29/12/2026,,Beechjet 400A,7,9480
 Medio Oriente & Africa,Giza,London,29/12/2026,,Praetor 600,9,41880
 UK & Irlanda,Gloucester,Edinburgh,29/12/2026,,Citation Bravo,7,4680
 Europa Centrale,Grenoble,Paris,29/12/2026,,Phenom 300,8,7024
 Europa Centrale,Gstaad,Lausanne,29/12/2026,,Pilatus PC-12,8,3348
-Europa Centrale,Gstaad,Cambridge,29/12/2026,,Pilatus PC12 NGX,8,6000
+Europa Centrale,Gstaad,Cambridge,29/12/2026,,Pilatus PC12 NGX,8,5520
 Europa Centrale,Hamburg,Bridgetown,29/12/2026,,Falcon 8X,6,192480
 Iberia,Ibiza,Annecy,29/12/2026,,Citation CJ2+,6,9588
 Iberia,Ibiza,Aix-Les-Bains,29/12/2026,,Citation CJ2+,6,9348
 Iberia,Ibiza,Barcelona,29/12/2026,,Citation CJ2+,6,4188
 Iberia,Ibiza,Geneva,29/12/2026,,Pilatus PC-24,8,11388
-Iberia,Ibiza,Paris,29/12/2026,,Citation CJ2+,8,11400
+Iberia,Ibiza,Paris,29/12/2026,,Citation CJ2+,8,12120
 Iberia,Ibiza,Berne,29/12/2026,,Challenger 3500,9,17880
 Europa Centrale,Innsbruck,Dortmund,29/12/2026,,Legacy 500,9,13728
 Europa Centrale,Innsbruck,Amsterdam,29/12/2026,,Falcon 2000LXS,10,19068
-Balcani / EST-EU,Istanbul,London,29/12/2026,,Gulfstream G-IVSP,16,30120
+Balcani / EST-EU,Istanbul,London,29/12/2026,,Gulfstream G-IVSP,13,28320
 Iberia,Jerez De La Frontera,Olbia,29/12/2026,,Citation CJ3,8,13080
 Europa Centrale,Kassel,Lyon,29/12/2026,,Pilatus PC12 NGX,8,6000
 Europa Centrale,Klagenfurt,Innsbruck,29/12/2026,,Citation M2,5,3948
@@ -163,7 +173,7 @@ Europa Centrale,KÃ¶ln/Bonn,Palma de Mallorca,29/12/2026,,Challenger 605,12,275
 Europa Centrale,La Roche-Sur-Yon,Paris,29/12/2026,,Citation M2,6,5388
 Balcani / EST-EU,Larnaca,Hamburg,29/12/2026,,Falcon 2000LX,10,55068
 Iberia,Las Palmas,Frankfurt,29/12/2026,,Challenger 3500,8,49368
-Iberia,Las Palmas,Madrid,29/12/2026,,Legacy 650,12,16200
+Iberia,Las Palmas,Madrid,29/12/2026,,Legacy 650,12,14760
 Benelux,Liege,Sion,29/12/2026,,Citation Sovereign,9,8520
 Europa Centrale,Linz,Antwerp,29/12/2026,,Citation Mustang,4,6240
 Iberia,Lisbon,Barcelona,29/12/2026,,Legacy 650,12,11520
@@ -172,10 +182,10 @@ Balcani / EST-EU,Ljubljana,Geneva,29/12/2026,,Citation CJ3+,7,7428
 UK & Irlanda,London,Budapest,29/12/2026,,Citation III,8,15840
 UK & Irlanda,London,Paris,29/12/2026,,Phenom 300,8,10032
 UK & Irlanda,London,Berne,29/12/2026,,Pilatus PC-24,8,9960
-UK & Irlanda,London,Riyadh,29/12/2026,,Global Express XRS,14,89400
+UK & Irlanda,London,Riyadh,29/12/2026,,Global Express XRS,13,81360
 UK & Irlanda,London,Avignon,29/12/2026,,Pilatus PC-12/47,8,6360
 UK & Irlanda,London,New York,29/12/2026,,Global 6000,6,62040
-UK & Irlanda,London,Muenster,29/12/2026,,Pilatus PC12 NGX,8,4800
+UK & Irlanda,London,Muenster,29/12/2026,,Pilatus PC12 NGX,8,4560
 UK & Irlanda,London,Chester,29/12/2026,,Pilatus PC-12/47E (NG),8,4200
 UK & Irlanda,London,Geneva,29/12/2026,,Citation CJ2,6,8760
 UK & Irlanda,London,Chambery,29/12/2026,,Citation CJ2,6,9120
@@ -186,12 +196,12 @@ UK & Irlanda,London,Dublin,29/12/2026,,Falcon 900EX,14,9624
 UK & Irlanda,London,Badajoz,29/12/2026,,Citation XLS,7,10800
 UK & Irlanda,London,Perpignan,29/12/2026,,Challenger 605,12,14160
 UK & Irlanda,London,Malaga,29/12/2026,,Citation CJ2+,8,13800
-UK & Irlanda,London,Berne,29/12/2026,,Phenom 300,8,8520
+UK & Irlanda,London,Berne,29/12/2026,,Phenom 300,8,9000
 UK & Irlanda,London,Dubai,29/12/2026,,Challenger 604,10,42600
-UK & Irlanda,London,Speyer,29/12/2026,,Citation XLS+,9,9240
+UK & Irlanda,London,Speyer,29/12/2026,,Citation XLS+,9,8760
 Europa Centrale,Lublin,Innsbruck,29/12/2026,,Citation Sovereign,9,14988
 Europa Centrale,Lulea,Amsterdam,29/12/2026,,Falcon 2000LXS,10,18840
-Benelux,Luxembourg,Blackpool,29/12/2026,,Premier I,6,10920
+Benelux,Luxembourg,Blackpool,29/12/2026,,Premier I,6,10200
 Benelux,Luxembourg,Brussels,29/12/2026,,Citation M2,5,3720
 Europa Centrale,Lyon,Istanbul,29/12/2026,,Challenger 605,12,39948
 Europa Centrale,Lyon,Cambridge,29/12/2026,,Citation XLS,8,7440
@@ -203,8 +213,8 @@ Iberia,Madrid,Nice,29/12/2026,,Global Express,10,16500
 Iberia,Madrid,Yerevan,29/12/2026,,Legacy 600,13,45360
 Iberia,Malaga,Palma de Mallorca,29/12/2026,,Challenger 605,6,18588
 Iberia,Malaga,Dublin,29/12/2026,,Challenger 850,14,20880
-Iberia,Malaga,Oxford,29/12/2026,,Citation XLS+,9,17280
-Iberia,Malaga,Helsinki,29/12/2026,,Praetor 600,10,45840
+Iberia,Malaga,Oxford,29/12/2026,,Citation XLS+,9,15960
+Iberia,Malaga,Helsinki,29/12/2026,,Praetor 600,10,43320
 Iberia,Malaga,Lisbon,29/12/2026,,Phenom 300,8,6684
 Iberia,Malaga,Milan,29/12/2026,,Phenom 300E,9,9000
 Iberia,Malaga,Funchal,29/12/2026,,Citation CJ3,8,11400
@@ -212,7 +222,7 @@ UK & Irlanda,Manchester,Bucharest,29/12/2026,,Falcon 900LX,13,24720
 UK & Irlanda,Manchester,Geneva,29/12/2026,,Falcon 900LX,13,14760
 UK & Irlanda,Manchester,Liege,29/12/2026,,Citation Mustang,4,5280
 Europa Centrale,Marseille,Innsbruck,29/12/2026,,Citation Sovereign,9,9960
-Europa Centrale,Marseille,Geneva,29/12/2026,,Phenom 300E,8,3480
+Europa Centrale,Marseille,Geneva,29/12/2026,,Phenom 300E,8,3720
 Europa Centrale,Memmingen,Innsbruck,29/12/2026,,Praetor 600,9,8880
 USA Est,Miami,London,29/12/2026,,Global Express,10,115200
 USA Est,Miami Opa-locka,Brindisi,29/12/2026,,Gulfstream G-550,14,213828
@@ -223,33 +233,33 @@ Italia,Milan,Nice,29/12/2026,,Learjet 60XR,6,5520
 Italia,Milan,Katowice,29/12/2026,,Citation XLS+,8,11880
 Italia,Milan,Sal,29/12/2026,,Gulfstream G-650ER,12,62280
 Italia,Milan,Paris,29/12/2026,,Citation CJ2+,6,6600
-Italia,Milan,St Moritz,29/12/2026,,Citation XLS+,9,6120
+Italia,Milan,St Moritz,29/12/2026,,Citation XLS+,9,5760
 Italia,Milan,Olbia,29/12/2026,,Learjet 45,9,5520
 Italia,Milan,Pisa,29/12/2026,,Citation M2,5,3600
 Italia,Milan,Kerry County,29/12/2026,,Citation CJ2+,6,13080
-Europa Centrale,Muenster,Umea,29/12/2026,,Pilatus PC12 NGX,8,9960
+Europa Centrale,Muenster,Umea,29/12/2026,,Pilatus PC12 NGX,8,9120
 Europa Centrale,Munich,Geneva,29/12/2026,,Citation CJ2,6,5988
 Europa Centrale,Munich,Aix-Les-Bains,29/12/2026,,Citation CJ2,6,6588
 Europa Centrale,Munich,St Moritz,29/12/2026,,Pilatus PC-12/47E (NG),6,3960
 Europa Centrale,Munich,Innsbruck,29/12/2026,,Citation CJ2,6,5280
 Altre Tratte,Nassau,Paris,29/12/2026,,Gulfstream G-700,14,99720
-Altre Tratte,Nassau,Milan,29/12/2026,,Gulfstream G-700,15,106800
+Altre Tratte,Nassau,Milan,29/12/2026,,Gulfstream G-700,15,112560
 USA Est,New York,Vienna,29/12/2026,,Global Express,14,93228
 USA Est,New York,London,29/12/2026,,Global Express,14,91080
 USA Est,New York,London,29/12/2026,,Falcon 2000LX,10,54360
-USA Est,New York,Zurich,29/12/2026,,Global 6000,14,73560
-USA Est,New York,Geneva,29/12/2026,,Global 5000,13,65040
+USA Est,New York,Zurich,29/12/2026,,Global 6000,14,73800
+USA Est,New York,Geneva,29/12/2026,,Global 5000,13,69960
 USA Est,New York,Geneva,29/12/2026,,Global Express,13,101400
 Europa Centrale,Nice,Monchengladbach,29/12/2026,,Piaggio Avanti EVO,7,10188
 Europa Centrale,Nice,Yateley,29/12/2026,,Pilatus PC-12/47,8,7080
 Europa Centrale,Nice,Malta,29/12/2026,,Pilatus PC-24,8,12480
 Europa Centrale,Nice,Yateley,29/12/2026,,Pilatus PC 12,6,6840
 Europa Centrale,Nice,St Moritz,29/12/2026,,King Air 200 GT,8,2400
-Europa Centrale,Nice,Oxford,29/12/2026,,Citation CJ2+,6,11280
+Europa Centrale,Nice,Oxford,29/12/2026,,Citation CJ2+,6,11880
 Europa Centrale,Nice,Le Castellet,29/12/2026,,Pilatus PC 12,6,3840
 Europa Centrale,Nice,London,29/12/2026,,Challenger 350,9,9840
 Europa Centrale,Nice,Chambery,29/12/2026,,Falcon 2000,10,10199
-Europa Centrale,Nice,Hamburg,29/12/2026,,Citation M2,6,9360
+Europa Centrale,Nice,Hamburg,29/12/2026,,Citation M2,6,8880
 Europa Centrale,Nuremberg,Stuttgart,29/12/2026,,Premier IA,6,6240
 Europa Centrale,Nuremberg,Hamburg,29/12/2026,,Premier IA,6,7068
 Europa Centrale,Oberpfaffenhofen,Prague,29/12/2026,,Challenger 604,12,8988
@@ -258,7 +268,7 @@ UK & Irlanda,Oxford,Chambery,29/12/2026,,Citation CJ3+,6,7080
 Iberia,Palma Mallorca,Lisbon,29/12/2026,,Phenom 300,8,7211
 Iberia,Palma Mallorca,Cambridge,29/12/2026,,Citation XLS,8,10200
 Iberia,Palma Mallorca,Cologne,29/12/2026,,Citation CJ2+,6,11400
-Iberia,Palma Mallorca,Annecy,29/12/2026,,Citation CJ3,7,8880
+Iberia,Palma Mallorca,Annecy,29/12/2026,,Citation CJ3,7,9360
 Iberia,Palma Mallorca,Lisbon,29/12/2026,,Citation XLS,7,9000
 Iberia,Palma de Mallorca,"Grosetto, Italy",29/12/2026,,Citation XLS+,6,10188
 Iberia,Palma de Mallorca,Biella,29/12/2026,,Phenom 300,7,8268
@@ -273,7 +283,7 @@ Europa Centrale,Paris,Providenciales,29/12/2026,,Global 6000,13,104400
 Europa Centrale,Paris,London,29/12/2026,,Phenom 300,8,4076
 Italia,Parma,Augsburg,29/12/2026,,Hawker 400XP,7,5748
 Italia,Parma,Pisa,29/12/2026,,Citation Mustang,4,3120
-Europa Centrale,Payerne,Chisinau,29/12/2026,,Challenger 350,9,12720
+Europa Centrale,Payerne,Chisinau,29/12/2026,,Challenger 350,9,11640
 Europa Centrale,Payerne,Leeds,29/12/2026,,Gulfstream G-700,16,19320
 Europa Centrale,Payerne,Chisinau,29/12/2026,,Falcon 50,9,17293
 Europa Centrale,Prague,Milan,29/12/2026,,Phenom 300E,8,7428
@@ -284,11 +294,10 @@ Europa Centrale,Prague,Berne,29/12/2026,,Premier I,6,8820
 Italia,Rome,Malta,29/12/2026,,Citation XLS+,9,4920
 Benelux,Rotterdam,Albert,29/12/2026,,Citation CJ2,6,5280
 Benelux,Rotterdam,Innsbruck,29/12/2026,,Citation XLS+,8,9840
-Altre Tratte,Saint Vincent,Geneva,29/12/2026,,Global 6000,14,78000
+Altre Tratte,Saint Vincent,Geneva,29/12/2026,,Global 6000,14,83160
 Europa Centrale,Saint-Nazaire/Montoir,Linz,29/12/2026,,Citation Mustang,4,13908
 Europa Centrale,Salzburg,Warsaw,29/12/2026,,Challenger 300,9,14868
 Europa Centrale,Salzburg,Antwerp,29/12/2026,,Citation Mustang,4,8868
-Europa Centrale,Salzburg,Prague,29/12/2026,,Citation XLS+,9,4788
 USA Ovest,San Antonio,London,29/12/2026,,Global Express,14,128880
 Iberia,Sevilla,Malaga,29/12/2026,,Citation CJ3,8,5280
 Altre Tratte,Sint Maarten,Klagenfurt,29/12/2026,,Gulfstream G-500,13,185388
@@ -301,7 +310,7 @@ Europa Centrale,Sion,Brussels,29/12/2026,,Citation Sovereign,9,9948
 Europa Centrale,Sion,Leicestershire,29/12/2026,,Citation CJ2+,6,9960
 Europa Centrale,Sion,Sevilla,29/12/2026,,Phenom 300,8,12540
 Europa Centrale,Sion,Humberside,29/12/2026,,Citation XLS+,9,12240
-Europa Centrale,Sion,Oxford,29/12/2026,,Citation XLS+,9,11640
+Europa Centrale,Sion,Oxford,29/12/2026,,Citation XLS+,9,11040
 Europa Centrale,Sion,Innsbruck,29/12/2026,,Praetor 600,9,8880
 Europa Centrale,Sion,Liege,29/12/2026,,Citation Sovereign,9,8640
 Europa Centrale,Speyer,"Grosetto, Italy",29/12/2026,,Citation XLS+,9,9828
@@ -309,7 +318,7 @@ Europa Centrale,Speyer,Leeds,29/12/2026,,Citation XLS,9,7920
 Europa Centrale,Speyer,Oxford,29/12/2026,,Citation XLS+,9,10080
 Europa Centrale,St Moritz,UmeÃ¥,29/12/2026,,Pilatus PC12 NGX,8,11268
 Europa Centrale,St Moritz,London,29/12/2026,,Citation XLS,8,8160
-Europa Centrale,St Moritz,Palma Mallorca,29/12/2026,,Pilatus PC12 NGX,8,6840
+Europa Centrale,St Moritz,Palma Mallorca,29/12/2026,,Pilatus PC12 NGX,8,6360
 Europa Centrale,St. Johann Tirol,Kassel,29/12/2026,,Pilatus PC12 NGX,8,6348
 Europa Centrale,Sylt,Salzburg,29/12/2026,,Citation XLS Gen 2,8,10788
 Italia,Taranto,Barcelona,29/12/2026,,Phenom 300,8,3762
@@ -321,8 +330,8 @@ Italia,Turin,Manchester,29/12/2026,,Hawker 400XP,7,7680
 Italia,Turin,Milan,29/12/2026,,Pilatus PC 12,7,3239
 Italia,Venice,Freiburg im Breisgau,29/12/2026,,Pilatus PC-24,8,6588
 Italia,Venice,Monchengladbach,29/12/2026,,Piaggio Avanti EVO,7,9348
-Italia,Venice,Paris,29/12/2026,,Phenom 300E,8,6360
-Italia,Venice,Bucharest,29/12/2026,,Phenom 300,8,11520
+Italia,Venice,Paris,29/12/2026,,Phenom 300E,8,6720
+Italia,Venice,Bucharest,29/12/2026,,Phenom 300,8,12120
 Italia,Verona,Istanbul,29/12/2026,,Challenger 850,15,17760
 Europa Centrale,Vienna,Palermo,29/12/2026,,Citation CJ2+,6,6960
 Europa Centrale,Vienna,Rome,29/12/2026,,Hawker 400XP,7,6480
@@ -330,37 +339,36 @@ Europa Centrale,Vienna,Ljubljana,29/12/2026,,Citation CJ3+,7,3840
 USA Est,West Palm Beach,Geneva,29/12/2026,,Global Express,13,123360
 Balcani / EST-EU,Zagreb,St Moritz,29/12/2026,,Citation CJ2+,7,4800
 Europa Centrale,Zurich,Rotterdam,29/12/2026,,Citation CJ2+,6,6948
-Europa Centrale,Zurich,Budapest,29/12/2026,,Citation Mustang,4,9708
 Europa Centrale,Zurich,Sint Maarten,29/12/2026,,Falcon 6X,14,126348
 Europa Centrale,Zurich,Antwerp,29/12/2026,,Citation M2,6,5520
 Europa Centrale,Zurich,London,29/12/2026,,Challenger 350,9,7680
 Europa Centrale,Zurich,Saint Nazaire,29/12/2026,,Citation Mustang,4,6480
 Europa Centrale,Nice,Luxembourg,30/12/2026,02:12,Pilatus PC12 NGX,6,8429
-Europa Centrale,Brno,Paris,30/12/2026,05:50,HondaJet,5,7200
+Europa Centrale,Brno,Paris,30/12/2026,05:50,HondaJet,5,6720
 UK & Irlanda,Norwich,Angers,30/12/2026,06:46,Citation Mustang,4,5040
 Iberia,Palma Mallorca,Turin,30/12/2026,07:00,Citation XLS,8,7320
-Iberia,Faro,Dublin,30/12/2026,07:30,Citation XLS+,8,18120
+Iberia,Faro,Dublin,30/12/2026,07:30,Citation XLS+,8,16920
 Europa Centrale,Nice,Malaga,30/12/2026,07:45,Phenom 300,7,10560
 Europa Centrale,Nice,Avignon,30/12/2026,07:45,Pilatus PC-24,8,7069
 Iberia,Madrid,Birmingham,30/12/2026,08:00,Pilatus PC-24,8,14532
-Europa Centrale,Deauville,Birmingham,30/12/2026,08:15,Pilatus PC-24,8,9241
+Europa Centrale,Deauville,Birmingham,30/12/2026,08:15,Pilatus PC-24,8,5640
 Europa Centrale,Dusseldorf,Pristina,30/12/2026,08:30,Phenom 300,7,10873
-Europa Centrale,Stuttgart,Hanover,30/12/2026,08:45,Citation M2,6,6847
+Europa Centrale,Stuttgart,Hanover,30/12/2026,08:45,Citation M2,5,6846
 Iberia,Barcelona,London,30/12/2026,09:00,Global 6000,13,17040
 Iberia,Madrid,London,30/12/2026,09:00,Falcon 7X,12,15246
 Europa Centrale,Zurich,Paris,30/12/2026,09:15,Falcon 900LX,14,15246
 Europa Centrale,Gstaad,London,30/12/2026,09:20,Pilatus PC12 NGX,8,6120
 Europa Centrale,Cannes,Luxembourg,30/12/2026,09:30,Pilatus PC12 NGX,6,9289
-Europa Centrale,Cannes,Salzburg,30/12/2026,09:30,Citation XLS+,9,5402
+Europa Centrale,Cannes,Salzburg,30/12/2026,09:30,Citation XLS+,8,9000
 Europa Centrale,Dusseldorf,Milan,30/12/2026,09:30,Phenom 300,9,11880
 UK & Irlanda,London,Dublin,30/12/2026,09:45,Phenom 300,8,3239
-Europa Centrale,Montpellier,Cranfield,30/12/2026,09:49,Citation Mustang,4,2390
+Europa Centrale,Montpellier,Cranfield,30/12/2026,09:45,Citation Mustang,4,2390
 Europa Centrale,Annemasse,Wiener Neustadt,30/12/2026,10:00,Pilatus PC 12,8,5520
 Europa Centrale,Cannes,Le Castellet,30/12/2026,10:00,Pilatus PC-12/47E (NG),6,5388
 Europa Centrale,ChÃ¢lons-en-Champagne,Paris,30/12/2026,10:00,Falcon 900LX,14,10188
 Europa Centrale,Dusseldorf,Southampton,30/12/2026,10:00,Citation CJ1,5,10188
 UK & Irlanda,London,Prague,30/12/2026,10:00,Citation Sovereign+,9,20988
-Medio Oriente & Africa,Nairobi,London,30/12/2026,10:00,Global 5500,12,84360
+Medio Oriente & Africa,Nairobi,London,30/12/2026,10:00,Global 5500,12,89520
 Europa Centrale,Nice,Lausanne,30/12/2026,10:00,Pilatus PC-12/47E (NG),6,7548
 Iberia,Palma Mallorca,Manchester,30/12/2026,10:00,Pilatus PC-24,8,11489
 Europa Centrale,Paris,Montpellier,30/12/2026,10:00,Phenom 300E,9,10188
@@ -368,14 +376,16 @@ Europa Centrale,Prague,Munich,30/12/2026,10:00,Citation Sovereign+,9,9588
 Europa Centrale,Sion,London,30/12/2026,10:00,Legacy 650,13,23388
 Iberia,Palma Mallorca,Milan,30/12/2026,10:30,Phenom 300,8,9299
 Italia,Turin,Bastia,30/12/2026,11:00,Citation XLS+,8,6000
-Europa Centrale,Tours,ChÃ¢lons-en-Champagne,30/12/2026,11:40,Citation XLS,8,3372
-UK & Irlanda,London,Larnaca,30/12/2026,12:00,Legacy 650,13,30000
+Europa Centrale,Tours,ChÃ¢lons-en-Champagne,30/12/2026,11:40,Citation XLS+,7,5760
+UK & Irlanda,London,Larnaca,30/12/2026,12:00,Legacy 650,13,27480
+Europa Centrale,Poprad/Tatry,Brussels,30/12/2026,12:06,Citation Mustang,4,1836
 Italia,Venice,Cannes,30/12/2026,12:10,Legacy 650,13,6091
 Europa Centrale,Nice,Geneva,30/12/2026,12:15,Pilatus PC 12,8,3120
-Europa Centrale,Nice,Payerne,30/12/2026,12:15,Pilatus PC-12/47E (NG),8,3840
+Europa Centrale,Nice,Payerne,30/12/2026,12:15,Pilatus PC-12/47E (NG),8,4200
 Europa Centrale,Westerland,Stuttgart,30/12/2026,12:15,Citation M2,6,6847
 Benelux,Amsterdam,Geneva,30/12/2026,12:20,Embraer Lineage 1000,19,13942
 Europa Centrale,Poprad/Tatry,Linz,30/12/2026,12:47,Citation Mustang,4,4320
+Europa Centrale,Figari,Nice,30/12/2026,12:50,Citation Mustang,4,3120
 Europa Centrale,Berne,Geneva,30/12/2026,13:00,Falcon 2000LX,10,6600
 Europa Centrale,Hamburg,Geneva,30/12/2026,13:00,Phenom 300,8,11400
 Italia,Bolzano,Memmingen,30/12/2026,13:15,Phenom 300,8,5280
@@ -389,31 +399,36 @@ Benelux,Rotterdam,Cologne,30/12/2026,13:45,Citation CJ1+,5,3840
 Europa Centrale,Vienna,Istanbul,30/12/2026,13:45,Legacy 600,13,14526
 Iberia,Albacete,Valencia,30/12/2026,14:20,Pilatus PC-24,8,5400
 Italia,Olbia,Cagliari,30/12/2026,14:20,Citation Mustang,4,3120
-Iberia,Alicante,Amsterdam,30/12/2026,14:30,Citation CJ3+,7,12487
+Iberia,Alicante,Amsterdam,30/12/2026,14:30,Citation CJ3,7,8400
 Europa Centrale,Annecy,Brussels,30/12/2026,14:35,Citation Mustang,4,5160
+Europa Centrale,Westerland,Muenster,30/12/2026,14:45,King Air 200,6,3360
 UK & Irlanda,London,Memmingen,30/12/2026,15:00,Phenom 300,7,5040
-Iberia,Palma Mallorca,Prague,30/12/2026,15:00,Citation XLS+,8,15120
+Iberia,Palma Mallorca,Prague,30/12/2026,15:00,Citation XLS+,8,14160
 Iberia,Palma Mallorca,Memmingen,30/12/2026,15:15,Pilatus PC-12/47E (NG),8,14521
 Europa Centrale,Lyon,Memmingen,30/12/2026,15:20,Phenom 300,8,3600
 Europa Centrale,Geneva,Paris,30/12/2026,15:38,Citation Mustang,4,4080
-Europa Centrale,Chambery,Bolzano,30/12/2026,16:00,Phenom 300,9,6000
-Italia,Milan,Venice,30/12/2026,16:01,Citation Mustang,4,3120
+Europa Centrale,Chambery,Bolzano,30/12/2026,16:00,Phenom 300,9,6360
+Italia,Milan,Venice,30/12/2026,16:05,Citation Mustang,4,3120
 UK & Irlanda,London,Birmingham,30/12/2026,16:45,Phenom 100,4,7607
 Europa Centrale,Lorient,Laval,30/12/2026,16:45,Pilatus PC 12,8,2640
+Italia,Bolzano,Linz,30/12/2026,16:50,Citation Mustang,4,3120
 Italia,Brindisi,Rome,30/12/2026,17:00,Citation CJ1,4,4800
-Europa Centrale,Reykjavik,Manchester,30/12/2026,17:00,Praetor 600,10,18811
-Benelux,Groningen,Rotterdam,30/12/2026,19:04,Citation Mustang,4,3000
+Europa Centrale,Reykjavik,Manchester,30/12/2026,17:00,Praetor 600,9,21480
+Benelux,Groningen,Rotterdam,30/12/2026,19:06,Citation Mustang,4,3000
 Europa Centrale,Lyon,Geneva,30/12/2026,19:20,Global 6000,12,7867
 Europa Centrale,Lyon,Geneva,30/12/2026,19:20,Falcon 900EX,12,8976
 Europa Centrale,Geneva,Linz,30/12/2026,19:30,Citation Mustang,4,5640
-Altre Tratte,Punta Cana,Paris,30/12/2026,21:00,Global 6000,12,65557
-Altre Tratte,Punta Cana,Zurich,30/12/2026,22:00,Global 8000,18,97409
+Altre Tratte,Punta Cana,Paris,30/12/2026,21:00,Global 6000,14,79680
+Altre Tratte,Punta Cana,Zurich,30/12/2026,22:00,Global 8000,14,97409
 UK & Irlanda,Aberdeen,Bridgetown,30/12/2026,,Falcon 900LX,13,73560
 Iberia,Albacete,Lugano,30/12/2026,,Pilatus PC-24,6,14268
 Iberia,Alicante,Caen,30/12/2026,,Citation CJ2,6,10908
 Europa Centrale,Altenrhein,Prague,30/12/2026,,Citation XLS+,9,7200
 Benelux,Amsterdam,Innsbruck,30/12/2026,,Citation CJ3,7,8988
+Benelux,Amsterdam,Geneva,30/12/2026,,Gulfstream G-650ER,15,16764
+Benelux,Amsterdam,Sonderborg,30/12/2026,,Falcon 7X,16,20216
 Benelux,Amsterdam,Paris,30/12/2026,,Phenom 300,8,6270
+Benelux,Amsterdam,Lulea,30/12/2026,,Falcon 2000LX,10,41212
 Altre Tratte,Anguilla,Aberdeen,30/12/2026,,Falcon 2000LX,10,58800
 Balcani / EST-EU,Antalya,London,30/12/2026,,Challenger 650,12,25560
 Altre Tratte,Antigua,Southampton,30/12/2026,,Falcon 7X,12,134880
@@ -433,15 +448,16 @@ Europa Centrale,Bordeaux,Santander,30/12/2026,,Citation CJ2+,7,4920
 Altre Tratte,Bridgetown,London,30/12/2026,,Praetor 600,9,90600
 Benelux,Brussels,Chambery,30/12/2026,,Legacy 450,9,8640
 Europa Centrale,Cannes,Rome,30/12/2026,,Pilatus PC-24,8,7320
-Europa Centrale,Cannes,Oxford,30/12/2026,,Citation CJ2+,6,11280
+Europa Centrale,Cannes,Oxford,30/12/2026,,Citation CJ2+,8,11280
 Europa Centrale,Cannes,Luxembourg,30/12/2026,,Pilatus PC-12/47E (NG),6,6000
-Europa Centrale,Cannes,Rome,30/12/2026,,Pilatus PC12 NGX,8,4680
+Europa Centrale,Cannes,Rome,30/12/2026,,Pilatus PC12 NGX,8,4440
 Iberia,Castellon de la Plana,Porto,30/12/2026,,Citation XLS+,8,5640
 Medio Oriente & Africa,Dubai,Munich,30/12/2026,,Falcon 2000EX EASy,12,80891
 Medio Oriente & Africa,Dubai,Paris,30/12/2026,,Falcon 2000LX Easy,8,58680
 Medio Oriente & Africa,Dubai,Paris,30/12/2026,,Praetor 600,9,58457
 Europa Centrale,Dusseldorf,Milan,30/12/2026,,Phenom 300E,9,5352
-Europa Centrale,Dusseldorf,Oxford,30/12/2026,,Citation CJ2+,6,6840
+Europa Centrale,Dusseldorf,Berne,30/12/2026,,Pilatus PC-24,8,6846
+Europa Centrale,Dusseldorf,Oxford,30/12/2026,,Citation CJ2+,6,7200
 Europa Centrale,Frankfurt,Milan,30/12/2026,,Citation XLS+,9,8028
 Europa Centrale,Frankfurt,Bergamo,30/12/2026,,Citation CJ,6,6108
 Iberia,Funchal,Geneva,30/12/2026,,Citation Sovereign,8,25560
@@ -472,26 +488,26 @@ Europa Centrale,Klagenfurt,Antwerp,30/12/2026,,Citation CJ2,6,9708
 UK & Irlanda,Leeds,Dortmund,30/12/2026,,Citation CJ1,5,5579
 UK & Irlanda,Leeds,Geneva,30/12/2026,,Citation CJ1,5,7560
 Benelux,Liege,Innsbruck,30/12/2026,,Citation XLS+,8,8400
-Europa Centrale,Linz,Cranfield,30/12/2026,,Citation Mustang,4,7800
+Europa Centrale,Linz,Cranfield,30/12/2026,,Citation Mustang,4,7320
 Iberia,Lisbon,Milan,30/12/2026,,Legacy 600,6,34668
-Iberia,Lisbon,Paris,30/12/2026,,Legacy 650,13,14400
+Iberia,Lisbon,Paris,30/12/2026,,Legacy 650,13,12600
 Benelux,LiÃ¨ge,Saint Brieuc,30/12/2026,,Embraer ERJ 135,37,14628
 Balcani / EST-EU,Ljubljana,Geneva,30/12/2026,,Citation CJ3+,7,7428
 UK & Irlanda,London,New York,30/12/2026,,Legacy 600,6,61080
 UK & Irlanda,London,Budapest,30/12/2026,,Citation III,8,15840
-UK & Irlanda,London,Riyadh,30/12/2026,,Global Express XRS,14,89400
+UK & Irlanda,London,Riyadh,30/12/2026,,Global Express XRS,14,81360
 UK & Irlanda,London,Istanbul,30/12/2026,,Nextant 400XTi,7,14880
-UK & Irlanda,London,Mengen,30/12/2026,,Phenom 300,8,8760
+UK & Irlanda,London,Mengen,30/12/2026,,Phenom 300,8,9240
 UK & Irlanda,London,New York,30/12/2026,,Global Express,14,86880
 UK & Irlanda,London,Larnaca,30/12/2026,,Legacy 600,6,37320
 UK & Irlanda,London,Muenster,30/12/2026,,Citation XLS+,6,8040
 UK & Irlanda,London,Dublin,30/12/2026,,Falcon 900EX,14,10181
-UK & Irlanda,London,Dubai,30/12/2026,,Challenger 604,12,63120
+UK & Irlanda,London,Dubai,30/12/2026,,Challenger 604,12,58440
 UK & Irlanda,London,Chambery,30/12/2026,,Citation CJ2,6,9120
 UK & Irlanda,London,Geneva,30/12/2026,,Citation XLS+,9,9840
 UK & Irlanda,London,Geneva,30/12/2026,,Citation CJ2,6,8760
 UK & Irlanda,London,Lyon,30/12/2026,,Praetor 600,9,14760
-UK & Irlanda,London,Muenster,30/12/2026,,Pilatus PC12 NGX,8,4800
+UK & Irlanda,London,Muenster,30/12/2026,,Pilatus PC12 NGX,8,4560
 Europa Centrale,Lugano,Bucharest,30/12/2026,,Pilatus PC-24,6,16068
 UK & Irlanda,Lydd,Dusseldorf,30/12/2026,,Citation CJ3,7,5280
 Iberia,Madrid,Bern,30/12/2026,,Gulfstream G-280,9,20988
@@ -499,12 +515,12 @@ Iberia,Malaga,Cannes,30/12/2026,,Legacy 650,12,13800
 Iberia,Malaga,Prague,30/12/2026,,Phenom 300,9,18720
 Iberia,Malaga,Zurich,30/12/2026,,Phenom 300,9,8028
 UK & Irlanda,Manchester,Paris,30/12/2026,,Falcon 900LX,13,10080
-UK & Irlanda,Manchester,Buochs,30/12/2026,,Phenom 300E,8,7440
+UK & Irlanda,Manchester,Buochs,30/12/2026,,Phenom 300E,8,8040
 UK & Irlanda,Manchester,Liege,30/12/2026,,Citation Mustang,4,5280
 Europa Centrale,Marseille,Belgrade,30/12/2026,,Citation CJ3,8,11760
 Europa Centrale,Mengen,Nice,30/12/2026,,Phenom 300,7,6708
-Europa Centrale,Mengen,Florence,30/12/2026,,Phenom 300,8,6600
-USA Est,Miami,Geneva,30/12/2026,,Gulfstream G-650ER,14,112680
+Europa Centrale,Mengen,Florence,30/12/2026,,Phenom 300,8,6960
+USA Est,Miami,Geneva,30/12/2026,,Gulfstream G-650ER,13,112680
 USA Est,Miami,London,30/12/2026,,Global Express,14,115200
 USA Est,Miami Opa-locka,Valencia,30/12/2026,,Citation XLS,8,24828
 Italia,Milan,Nice,30/12/2026,,Citation Latitude,9,6600
@@ -513,24 +529,25 @@ Italia,Milan,Stuttgart,30/12/2026,,Pilatus PC-24,8,5520
 Italia,Milan,St Moritz,30/12/2026,,Phenom 300,8,12540
 Italia,Milan,St Moritz,30/12/2026,,Gulfstream G-650ER,15,16736
 Italia,Milan,St Moritz,30/12/2026,,Global 8000,14,10800
-Europa Centrale,Montpellier,Linz,30/12/2026,,Citation Mustang,4,6720
+Europa Centrale,Montpellier,Linz,30/12/2026,,Citation Mustang,4,6360
 Europa Centrale,Munich,Geneva,30/12/2026,,Citation CJ2,6,5988
 Europa Centrale,Munich,Aix-Les-Bains,30/12/2026,,Citation CJ2,6,6588
 Europa Centrale,Munich,Kuusamo,30/12/2026,,Challenger 350,9,15360
 Europa Centrale,Munich,Vienna,30/12/2026,,Citation Sovereign+,9,6240
 Europa Centrale,Munich,Belgrade,30/12/2026,,Citation XLS,9,8579
 Europa Centrale,Munich,Kuusamo,30/12/2026,,Falcon 50,9,20083
-Medio Oriente & Africa,Nairobi,London,30/12/2026,,Global 5000,6,59760
+Medio Oriente & Africa,Nairobi,London,30/12/2026,,Global 5000,6,63240
 Italia,Naples,Rome,30/12/2026,,Hawker 900XP,8,4668
-Altre Tratte,Nassau,Milan,30/12/2026,,Global 6000,13,84360
+Altre Tratte,Nassau,Paris,30/12/2026,,Gulfstream G-700,13,99720
+Altre Tratte,Nassau,Milan,30/12/2026,,Global 6000,13,89760
 Altre Tratte,Nassau,London,30/12/2026,,Global 7500,14,108120
 USA Est,New York,London,30/12/2026,,Global Express,14,91080
 USA Est,New York,London,30/12/2026,,Falcon 2000LX,10,54360
 USA Est,Newburgh,Shannon,30/12/2026,,Global 6000,14,62880
 UK & Irlanda,Newcastle,Florence,30/12/2026,,Gulfstream G-700,13,24240
 Europa Centrale,Nice,London,30/12/2026,,Citation XLS+,9,12840
-Europa Centrale,Nice,Oxford,30/12/2026,,Citation CJ2+,6,11280
-Europa Centrale,Nice,Dublin,30/12/2026,,Citation XLS+,8,15240
+Europa Centrale,Nice,Oxford,30/12/2026,,Citation CJ2+,6,11880
+Europa Centrale,Nice,Dublin,30/12/2026,,Citation XLS+,8,14040
 Europa Centrale,Nice,London,30/12/2026,,Hawker 400XP,7,7920
 Europa Centrale,Nice,Geneva,30/12/2026,,Pilatus PC12 NGX,8,3360
 Europa Centrale,Nice,London,30/12/2026,,Challenger 350,9,9840
@@ -549,29 +566,30 @@ Europa Centrale,Paris,Antwerp,30/12/2026,,Citation XLS,8,4788
 Europa Centrale,Paris,Brussels,30/12/2026,,Citation Mustang,4,4188
 Europa Centrale,Paris,Vienna,30/12/2026,,Premier I,6,11268
 Europa Centrale,Paris,Geneva,30/12/2026,,Challenger 350,6,9468
-Europa Centrale,Paris,Biarritz,30/12/2026,,Phenom 300,8,8040
-Europa Centrale,Paris,Hurghada,30/12/2026,,Hawker 900XP,8,33120
+Europa Centrale,Paris,Biarritz,30/12/2026,,Phenom 300,8,8520
+Europa Centrale,Paris,Hurghada,30/12/2026,,Hawker 900XP,8,29640
 Europa Centrale,Paris,Southampton,30/12/2026,,Premier I,6,6000
 Europa Centrale,Paris,Mauritius,30/12/2026,,Gulfstream G-550,16,131160
-Europa Centrale,Paris,Gstaad,30/12/2026,,Pilatus PC12 NGX,8,4440
+Europa Centrale,Paris,Gstaad,30/12/2026,,Pilatus PC12 NGX,8,4200
 Altre Tratte,Phuket,London,30/12/2026,,Gulfstream G-650,6,123960
 Europa Centrale,Prague,Milan,30/12/2026,,Phenom 300E,8,7428
 Europa Centrale,Prague,Palma de Mallorca,30/12/2026,,Citation Sovereign+,9,22188
 Altre Tratte,Providenciales,Paris,30/12/2026,,Falcon 8X,13,126108
 Benelux,Rotterdam,DÃ¼sseldorf,30/12/2026,,Citation CJ1+,5,7068
 Benelux,Rotterdam,Innsbruck,30/12/2026,,Citation XLS+,8,9720
+Europa Centrale,Saint Yan,Stuttgart,30/12/2026,,Citation M2,6,9779
 Europa Centrale,Salzburg,Vienna,30/12/2026,,Pilatus PC12 NGX,8,4068
 Europa Centrale,Salzburg,Antwerp,30/12/2026,,Citation Mustang,4,8868
 Europa Centrale,Salzburg,Dortmund,30/12/2026,,King Air B200,9,5400
-Europa Centrale,Salzburg,Prague,30/12/2026,,Citation XLS+,8,6120
+Europa Centrale,Salzburg,Prague,30/12/2026,,Citation XLS+,9,5760
 Europa Centrale,Salzburg,Dortmund,30/12/2026,,King Air 200,9,4799
 USA Ovest,San Antonio,London,30/12/2026,,Global Express,14,128880
 Medio Oriente & Africa,Seychelles,Milan,30/12/2026,,Gulfstream G650,6,175788
 Europa Centrale,Sion,Dubai,30/12/2026,,Challenger 604,12,92748
 Europa Centrale,Sion,Rotterdam,30/12/2026,,Legacy 600,13,16188
 Europa Centrale,Sion,Brussels,30/12/2026,,Citation Sovereign,9,9948
-Europa Centrale,Sion,Leicestershire,30/12/2026,,Citation CJ2+,6,10080
-Europa Centrale,Sion,Oxford,30/12/2026,,Citation CJ2+,6,9480
+Europa Centrale,Sion,Leicestershire,30/12/2026,,Citation CJ2+,6,10680
+Europa Centrale,Sion,Oxford,30/12/2026,,Citation CJ2+,6,10080
 Europa Centrale,Sion,Bologna,30/12/2026,,Citation XLS+,9,6000
 Europa Centrale,Speyer,Osnabrueck,30/12/2026,,Citation XLS,8,5268
 Europa Centrale,St Moritz,Klagenfurt,30/12/2026,,Pilatus PC-12,6,4788
@@ -585,39 +603,43 @@ Italia,Turin,Manchester,30/12/2026,,Hawker 400XP,7,7680
 Iberia,Valencia,Biella,30/12/2026,,Phenom 300,7,9468
 Iberia,Valencia,Southampton,30/12/2026,,Citation CJ1,5,8280
 Italia,Venice,Munich,30/12/2026,,Citation XLS,9,7080
-Italia,Venice,Paris,30/12/2026,,Phenom 300E,8,6480
+Italia,Venice,Paris,30/12/2026,,Phenom 300E,8,6840
 Italia,Venice,Paris,30/12/2026,,Citation XLS,8,7680
 Europa Centrale,Vienna,Stockholm,30/12/2026,,Praetor 600,9,17880
+Europa Centrale,Vienna,Istanbul,30/12/2026,,Gulfstream G-550,19,17462
+Europa Centrale,Vienna,Innsbruck,30/12/2026,,Pilatus PC-24,8,4889
 Europa Centrale,Vienna,Innsbruck,30/12/2026,,Citation XLS,9,4182
 Europa Centrale,Vienna,Phuket,30/12/2026,,Global Express,12,133920
 Europa Centrale,Vienna,Geneva,30/12/2026,,Challenger 605,10,11880
 Europa Centrale,Vienna,Zagreb,30/12/2026,,Citation CJ2+,7,3900
-Europa Centrale,Zurich,Palma Mallorca,30/12/2026,,Falcon 2000LXS,10,13680
+Europa Centrale,Zurich,Palma Mallorca,30/12/2026,,Falcon 2000LXS,10,14400
 Europa Centrale,Zurich,Brussels,30/12/2026,,Citation Mustang,4,4560
+Europa Centrale,Zurich,Sofia,30/12/2026,,Hawker 900XP,9,9499
 Europa Centrale,Zurich,London,30/12/2026,,Falcon 900LX,13,12480
 Europa Centrale,Gray,Gstaad,31/12/2026,05:00,Pilatus PC 12,6,1645
 Europa Centrale,Hamburg,Salzburg,31/12/2026,05:00,HondaJet,4,2779
 Italia,Venezia,Torino,31/12/2026,06:00,Challenger 350,8,4486
+Europa Centrale,Prague,Avignon,31/12/2026,07:00,Learjet 75,6,7920
 Europa Centrale,Gstaad,Dusseldorf,31/12/2026,08:00,Pilatus PC-12/47E (NG),6,6997
 Iberia,Malaga,Zurich,31/12/2026,08:00,Phenom 300,9,14290
 Europa Centrale,Gstaad,Dusseldorf,31/12/2026,08:10,Pilatus PC 12,6,1890
 Grecia,Kalamata,Zurich,31/12/2026,08:50,Challenger 850,16,21494
 Europa Centrale,Nice,Lyon,31/12/2026,09:00,Pilatus PC-24,8,5050
-Europa Centrale,Nice,Lyon,31/12/2026,09:00,Challenger 350,9,4800
+Europa Centrale,Nice,Lyon,31/12/2026,09:00,Challenger 350,9,4440
 Italia,Bolzano,Zurich,31/12/2026,09:06,Citation Mustang,4,3000
 Europa Centrale,Paris,Bologna,31/12/2026,09:15,Pilatus PC-24,8,11404
-UK & Irlanda,Bournemouth,Thessaloniki,31/12/2026,09:25,Citation XLS,8,10115
+UK & Irlanda,Bournemouth,Thessaloniki,31/12/2026,09:25,Citation XLS,7,12582
 Europa Centrale,Berne,Luxembourg,31/12/2026,09:30,Challenger 850,12,5610
-UK & Irlanda,Oxford,Zurich,31/12/2026,09:30,Citation XLS,7,5050
+UK & Irlanda,Oxford,Zurich,31/12/2026,09:30,Citation XLS+,8,10800
 Benelux,Amsterdam,Altenrhein,31/12/2026,10:00,Legacy 500,10,11268
 Benelux,Antwerp,Innsbruck,31/12/2026,10:00,Citation XLS+,8,7548
 USA Est,New York,Geneva,31/12/2026,10:00,Global 6000,14,107748
-Altre Tratte,Sint Maarten,Geneva,31/12/2026,10:00,Global 5000,14,69240
+Altre Tratte,Sint Maarten,Geneva,31/12/2026,10:00,Global 5000,14,73560
 USA Est,Tampa,London,31/12/2026,10:00,Global 6000,14,107646
 Europa Centrale,Zurich,Munich,31/12/2026,10:00,Phenom 300E,8,6828
 Europa Centrale,Chambery,Paris,31/12/2026,10:10,Learjet 35A,6,3934
 Europa Centrale,Chambery,Paris,31/12/2026,10:10,Citation XLS,6,3372
-Europa Centrale,Chambery,St Moritz,31/12/2026,10:30,Falcon 900LX,14,15120
+Europa Centrale,Chambery,St Moritz,31/12/2026,10:30,Falcon 900LX,14,22441
 Europa Centrale,Geneva,Paris,31/12/2026,10:30,Citation XLS,8,7686
 Europa Centrale,Lyon,St Moritz,31/12/2026,11:00,Falcon 900LX,14,15120
 Benelux,Amsterdam,Copenhagen,31/12/2026,11:10,Challenger 350,8,6970
@@ -627,7 +649,7 @@ Iberia,Jerez De La Frontera,Belgrade,31/12/2026,13:00,Citation CJ3,7,19800
 Europa Centrale,Berne,Bolzano,31/12/2026,13:31,Gulfstream G-280,9,6360
 Europa Centrale,Chambery,St Moritz,31/12/2026,14:27,Citation Mustang,4,3120
 Iberia,Faro,Barcelona,31/12/2026,14:45,Phenom 300,9,12012
-Europa Centrale,Salzburg,Prague,31/12/2026,15:00,Citation XLS+,8,6120
+Europa Centrale,Salzburg,Prague,31/12/2026,15:00,Citation XLS+,8,5760
 Iberia,Seo de Urgel,Cannes,31/12/2026,16:00,Pilatus PC-24,6,6720
 Europa Centrale,Geneva,Milan,31/12/2026,17:30,Citation XLS+,8,4740
 Italia,Lamezia-Terme,Naples,31/12/2026,18:08,Citation Mustang,4,3000
@@ -637,6 +659,7 @@ Iberia,Alicante,Caen,31/12/2026,,Citation CJ2,6,10908
 Benelux,Amsterdam,Innsbruck,31/12/2026,,Citation CJ3,7,8988
 Benelux,Amsterdam,Copenhagen,31/12/2026,,Pilatus PC-24,8,8368
 Benelux,Amsterdam,Dublin,31/12/2026,,Challenger 350,9,7680
+Benelux,Amsterdam,Copenhagen,31/12/2026,,Falcon 2000EX,10,8382
 Benelux,Amsterdam,Lulea,31/12/2026,,Falcon 2000,10,32388
 Altre Tratte,Anguilla,Aberdeen,31/12/2026,,Falcon 2000LX,10,58800
 Benelux,Antwerp,Bern,31/12/2026,,Challenger 605,12,13188
@@ -644,29 +667,31 @@ Benelux,Antwerp,Inverness,31/12/2026,,Citation CJ3+,7,7320
 Iberia,Barcelona,Palma de Mallorca,31/12/2026,,Citation Sovereign+,9,5148
 Iberia,Barcelona,Granada,31/12/2026,,Citation CJ2+,7,7920
 Europa Centrale,Berlin,Oslo,31/12/2026,,Citation CJ2,6,10200
-Europa Centrale,Berne,Madrid,31/12/2026,,Citation XLS+,8,12480
+Europa Centrale,Berne,Madrid,31/12/2026,,Citation XLS+,8,11400
 Europa Centrale,Berne,Luxembourg,31/12/2026,,Falcon 900EX,12,6732
-Europa Centrale,Berne,Belgrade,31/12/2026,,Falcon 2000LXS,10,13680
-UK & Irlanda,Blackpool,Kittila,31/12/2026,,Phenom 300E,8,11880
+Europa Centrale,Berne,Belgrade,31/12/2026,,Falcon 2000LXS,10,14520
+UK & Irlanda,Blackpool,Kittila,31/12/2026,,Phenom 300E,8,12480
 UK & Irlanda,Blackpool,Barcelona,31/12/2026,,Phenom 300E,8,8520
 Italia,Bologna,Naples,31/12/2026,,Citation Excel,8,6828
+UK & Irlanda,Bournemouth,Thessaloniki,31/12/2026,,Hawker 900XP,9,13970
 Altre Tratte,Bridgetown,London,31/12/2026,,Praetor 600,9,90600
 Italia,Brindisi,Milan,31/12/2026,,Citation XLS,8,11148
 Benelux,Brussels,Paris,31/12/2026,,Citation XLS+,9,4668
 Benelux,Brussels,Sion,31/12/2026,,Citation Sovereign,9,9948
-Medio Oriente & Africa,Doha,Rome,31/12/2026,,Global 5000,13,78112
+Medio Oriente & Africa,Doha,Rome,31/12/2026,,Global 5000,12,78112
 Medio Oriente & Africa,Dubai,Munich,31/12/2026,,Falcon 2000LX Easy,9,50760
 Medio Oriente & Africa,Dubai,Paris,31/12/2026,,Praetor 600,9,54858
 Europa Centrale,Dusseldorf,Leicestershire,31/12/2026,,Citation CJ1+,5,5280
 Iberia,Faro,Kittila,31/12/2026,,Phenom 300E,8,28428
-Iberia,Faro,Glasgow,31/12/2026,,Phenom 300E,8,11760
+Iberia,Faro,Glasgow,31/12/2026,,Phenom 300E,8,12360
 Iberia,Faro,Barcelona,31/12/2026,,Phenom 300E,9,6020
 USA Est,Fort Myers,London,31/12/2026,,GLOBAL 6000,,106800
 Europa Centrale,Frankfurt,Amsterdam,31/12/2026,,Pilatus PC12 NGX,8,5148
 Europa Centrale,Geneva,Paris,31/12/2026,,Citation Mustang,4,4080
 Europa Centrale,Geneva,Blackpool,31/12/2026,,Challenger 350,9,9960
-Europa Centrale,Geneva,Milan,31/12/2026,,Citation XLS Gen 2,8,6070
+Europa Centrale,Geneva,Milan,31/12/2026,,Citation XLS Gen 2,8,6480
 Benelux,Groningen,Paris,31/12/2026,,Citation Mustang,4,5040
+Europa Centrale,Gstaad,Dusseldorf,31/12/2026,,Pilatus PC12 NGX,8,5170
 Iberia,Ibiza,Annecy,31/12/2026,,Citation CJ2+,6,9588
 Iberia,Ibiza,Aix-Les-Bains,31/12/2026,,Citation CJ2+,6,9348
 Grecia,Kalamata,Zurich,31/12/2026,,Falcon 900EX,14,24448
@@ -680,12 +705,12 @@ UK & Irlanda,London,Tashkent,31/12/2026,,Gulfstream G-700,14,75720
 UK & Irlanda,London,New York,31/12/2026,,Global Express,14,86880
 UK & Irlanda,London,Geneva,31/12/2026,,Citation CJ2,6,8760
 UK & Irlanda,London,Geneva,31/12/2026,,Challenger 350,9,7920
-UK & Irlanda,London,Dubai,31/12/2026,,Challenger 604,12,63120
-UK & Irlanda,London,Larnaca,31/12/2026,,Legacy 650,13,30000
+UK & Irlanda,London,Dubai,31/12/2026,,Challenger 604,12,58440
+UK & Irlanda,London,Larnaca,31/12/2026,,Legacy 650,13,27000
 UK & Irlanda,London,Paris,31/12/2026,,Challenger 605,11,7320
 UK & Irlanda,London,Prague,31/12/2026,,Citation Sovereign+,9,12480
 UK & Irlanda,London,Vilnius,31/12/2026,,Gulfstream G-650,13,26400
-USA Ovest,Los Angeles,London,31/12/2026,,Global Express XRS,13,162240
+USA Ovest,Los Angeles,London,31/12/2026,,Global Express XRS,13,152520
 Europa Centrale,Lyon,Istanbul,31/12/2026,,Gulfstream G-400,14,21720
 Europa Centrale,Lyon,Istanbul,31/12/2026,,Gulfstream G-IVSP,13,23520
 Iberia,Madrid,Bern,31/12/2026,,Gulfstream G-280,9,20988
@@ -695,7 +720,7 @@ Iberia,Malaga,Bremen,31/12/2026,,Citation Latitude,9,30108
 Iberia,Malaga,Zurich,31/12/2026,,Phenom 300E,9,9360
 Iberia,Malaga,Toulon,31/12/2026,,Citation XLS,8,8880
 Balcani / EST-EU,Malta,Glasgow,31/12/2026,,Phenom 300E,8,10200
-UK & Irlanda,Manchester,Buochs,31/12/2026,,Phenom 300E,8,7440
+UK & Irlanda,Manchester,Buochs,31/12/2026,,Phenom 300E,8,8040
 USA Est,Miami,London,31/12/2026,,Global Express,14,115200
 USA Est,Miami,Geneva,31/12/2026,,Global 5000,14,83640
 Italia,Milan,Nice,31/12/2026,,Learjet 60XR,6,5520
@@ -703,21 +728,22 @@ Italia,Milan,Toulon,31/12/2026,,Citation XLS,8,4320
 Europa Centrale,Munich,Aix-Les-Bains,31/12/2026,,Citation CJ2,6,6588
 Europa Centrale,Munich,Geneva,31/12/2026,,Citation CJ2,6,5988
 USA Est,New York,London,31/12/2026,,Global Express,14,91080
-USA Est,New York,Edinburgh,31/12/2026,,Global 6000,6,61560
+USA Est,New York,Edinburgh,31/12/2026,,Global 6000,6,61800
 USA Est,New York,Edinburgh,31/12/2026,,Global Express,14,86280
+USA Est,New York,London,31/12/2026,,Falcon 2000LX,8,53760
 USA Est,New York,London,31/12/2026,,Gulfstream G-IVSP,14,56640
 Europa Centrale,Nice,London,31/12/2026,,Hawker 400XP,7,7920
 Europa Centrale,Nice,Leicestershire,31/12/2026,,Citation CJ2+,7,11399
 Altre Tratte,North Eleuthera,Pisa,31/12/2026,,Falcon 6X,16,191388
 Europa Centrale,Nuremberg,Zurich,31/12/2026,,Citation M2,5,4548
-Europa Centrale,Nuremberg,Istanbul,31/12/2026,,Falcon 8X,14,46440
+Europa Centrale,Nuremberg,Istanbul,31/12/2026,,Falcon 8X,14,43800
 Europa Centrale,Paderborn,Bologna,31/12/2026,,Phenom 300,7,8748
 Iberia,Palma Mallorca,London,31/12/2026,,Hawker 400XP,7,8880
 Iberia,Palma Mallorca,London,31/12/2026,,Challenger 3500,8,30294
 Iberia,Palma de Mallorca,Antwerp,31/12/2026,,Challenger 605,12,27588
 Balcani / EST-EU,Paphos,Friedrichshafen,31/12/2026,,Falcon 2000LX,9,24600
 Europa Centrale,Paris,Casablanca,31/12/2026,,Global 5000,13,21120
-Europa Centrale,Paris,Gstaad,31/12/2026,,Pilatus PC12 NGX,8,4440
+Europa Centrale,Paris,Gstaad,31/12/2026,,Pilatus PC12 NGX,8,4200
 Europa Centrale,Paris,Antwerp,31/12/2026,,Citation CJ3+,8,3840
 Europa Centrale,Paris,Gstaad,31/12/2026,,Pilatus PC 12,8,4080
 Italia,Perugia,Zurich,31/12/2026,,Falcon 900EX,14,11854
@@ -731,8 +757,9 @@ Iberia,Seo de Urgel,Cannes,31/12/2026,,Pilatus PC-12/47E (NG),8,4920
 UK & Irlanda,Shannon,Maafaru,31/12/2026,,Global 6000,14,107280
 Europa Centrale,Sion,Rotterdam,31/12/2026,,Legacy 600,13,16188
 Europa Centrale,Sion,Brussels,31/12/2026,,Citation Sovereign,9,9948
-Europa Centrale,Sion,Leicestershire,31/12/2026,,Citation CJ2+,6,10080
+Europa Centrale,Sion,Leicestershire,31/12/2026,,Citation CJ2+,6,10680
 Europa Centrale,Sion,Leicestershire,31/12/2026,,Citation CJ1+,5,9960
+Europa Centrale,Stockholm,Geneva,31/12/2026,,Falcon 8X,15,44870
 USA Est,Teterboro,Amsterdam,31/12/2026,,Gulfstream G-IVSP,14,84108
 Iberia,Valencia,Barcelona,31/12/2026,,Challenger 3500,9,7668
 USA Ovest,Vancouver,London,31/12/2026,,Global Express,14,122040
@@ -742,21 +769,23 @@ Europa Centrale,Vienna,Athens,31/12/2026,,Legacy 600,13,10744
 Europa Centrale,Vienna,Athens,31/12/2026,,Gulfstream G-550,19,14809
 Europa Centrale,Zurich,Rzeszow,31/12/2026,,Phenom 300,9,18900
 USA Est,New York,Lyon,01/01/2027,03:30,Global 7500,14,98640
-Altre Tratte,Punta Cana,Lyon,01/01/2027,04:30,Global 8000,14,93655
-Europa Centrale,Paris,Hurghada,01/01/2027,06:05,Hawker 900XP,8,33120
+Altre Tratte,Punta Cana,Lyon,01/01/2027,04:30,Global 8000,14,106680
+Europa Centrale,Paris,Hurghada,01/01/2027,06:05,Hawker 900XP,8,29640
 Altre Tratte,Paramaribo,Nice,01/01/2027,07:00,Global 6000,14,68839
 Europa Centrale,Memmingen,Barcelona,01/01/2027,08:30,Phenom 300,8,11468
 Europa Centrale,Geneva,Humberside,01/01/2027,08:45,Citation XLS,9,9720
 UK & Irlanda,London,Dublin,01/01/2027,08:45,Challenger 350,8,5620
 UK & Irlanda,London,Badajoz,01/01/2027,08:50,Citation XLS,7,15360
-Europa Centrale,Marseille,Chambery,01/01/2027,08:50,Citation XLS,7,3366
-Medio Oriente & Africa,Marrakech,Milan,01/01/2027,09:00,Pilatus PC-24,8,27101
+Europa Centrale,Marseille,Chambery,01/01/2027,08:50,Citation XLS,7,3372
+Medio Oriente & Africa,Marrakech,Milan,01/01/2027,09:00,Pilatus PC-24,8,18240
+Europa Centrale,Paris,Humberside,01/01/2027,09:15,Citation XLS+,9,9241
 Iberia,Faro,Lisbon,01/01/2027,09:30,Challenger 850,12,5620
 Europa Centrale,Rovaniemi,St Moritz,01/01/2027,09:30,Global 6000,12,26221
 Europa Centrale,Berne,Warsaw,01/01/2027,10:30,Gulfstream G-IV,13,14026
 Benelux,Amsterdam,Warsaw,01/01/2027,10:45,Legacy 650,13,10307
 Europa Centrale,Gray,Gstaad,01/01/2027,11:00,Pilatus PC-12/47E (NG),6,5940
-Iberia,Ibiza,Perugia,01/01/2027,11:00,Challenger 850,14,15600
+Europa Centrale,Gray,Gstaad,01/01/2027,11:00,Pilatus PC 12,6,4140
+Iberia,Ibiza,Perugia,01/01/2027,11:00,Challenger 850,14,14760
 Iberia,Madrid,Sion,01/01/2027,11:30,Legacy 650,13,11239
 Europa Centrale,Berlin,Geneva,01/01/2027,12:00,Global 5000,14,12960
 Grecia,Kalamata,Perugia,01/01/2027,12:00,Challenger 850,12,12172
@@ -766,6 +795,7 @@ Europa Centrale,Nice,Milan,01/01/2027,12:45,Pilatus PC-24,8,5400
 Iberia,Ibiza,Athens,01/01/2027,13:00,Challenger 850,12,15420
 Iberia,Madrid,Malaga,01/01/2027,13:30,Pilatus PC-24,8,10454
 Europa Centrale,St Moritz,Ibiza,01/01/2027,13:30,Citation XLS,9,12340
+Europa Centrale,St Moritz,Milan,01/01/2027,13:30,Citation XLS,9,9241
 Europa Centrale,Memmingen,Zurich,01/01/2027,14:30,Pilatus PC-12/47E (NG),8,5610
 Balcani / EST-EU,Rijeka,Lyon,01/01/2027,14:30,Global 6000,12,11782
 UK & Irlanda,London,Chambery,01/01/2027,15:00,Pilatus PC-24,8,15617
@@ -774,24 +804,26 @@ Europa Centrale,Paderborn,Annecy,01/01/2027,15:30,Phenom 300E,9,11484
 UK & Irlanda,London,Geneva,01/01/2027,15:45,Global 6000,13,12600
 UK & Irlanda,London,Geneva,01/01/2027,15:45,Falcon 900EX,12,13464
 Europa Centrale,Geneva,Ibiza,01/01/2027,16:00,Citation XLS,9,10748
-Europa Centrale,Gothenburg,Muenster,01/01/2027,16:00,Citation XLS+,8,9600
+Europa Centrale,Gothenburg,Muenster,01/01/2027,16:00,Citation XLS+,8,9120
 Europa Centrale,Lorient,Lyon,01/01/2027,16:00,Phenom 300,8,9740
 Europa Centrale,Avignon,London,01/01/2027,17:45,Citation XLS,6,6744
 Iberia,Palma Mallorca,Sevilla,01/01/2027,18:15,Citation XLS,8,7560
 Iberia,Albacete,Sevilla,01/01/2027,18:30,Citation XLS+,8,6804
-UK & Irlanda,Aberdeen,Bridgetown,01/01/2027,,Falcon 900LX,13,76200
+UK & Irlanda,Aberdeen,Bridgetown,01/01/2027,,Falcon 900LX,13,70320
 Iberia,Alicante,Caen,01/01/2027,,Citation CJ2,6,10908
 Iberia,Alicante,Antwerp,01/01/2027,,Citation XLS,8,17388
 Benelux,Amsterdam,Sonderborg,01/01/2027,,Falcon 7X,16,18658
 Benelux,Amsterdam,Innsbruck,01/01/2027,,Citation CJ3,7,8400
+Benelux,Amsterdam,Warsaw,01/01/2027,,Gulfstream G-550,19,14250
 Benelux,Antwerp,Innsbruck,01/01/2027,,Citation XLS,8,8868
 Benelux,Antwerp,Bern,01/01/2027,,Challenger 605,12,13188
 Iberia,Barcelona,Palma de Mallorca,01/01/2027,,Citation CJ4,8,4068
 Iberia,Barcelona,Birmingham,01/01/2027,,Gulfstream G-550,14,22800
 Iberia,Barcelona,Cirencester,01/01/2027,,Gulfstream G-550,14,21000
+Iberia,Barcelona,Cairo,01/01/2027,,Global 6000,14,30720
 Balcani / EST-EU,Belgrade,Munich,01/01/2027,,Citation XLS+,9,9948
 Balcani / EST-EU,Belgrade,St. Gallen,01/01/2027,,Citation XLS,8,11148
-UK & Irlanda,Blackpool,Kittila,01/01/2027,,Phenom 300E,8,11880
+UK & Irlanda,Blackpool,Kittila,01/01/2027,,Phenom 300E,8,12480
 UK & Irlanda,Blackpool,Barcelona,01/01/2027,,Phenom 300E,8,8520
 Italia,Bolzano,Zurich,01/01/2027,,Citation Mustang,4,3120
 Altre Tratte,Bridgetown,London,01/01/2027,,Praetor 600,9,90600
@@ -801,7 +833,7 @@ Benelux,Brussels,Paris,01/01/2027,,Citation XLS+,9,4668
 Medio Oriente & Africa,Dubai,Milan,01/01/2027,,Global 6000,13,55920
 Europa Centrale,DÃ¼sseldorf,Luxembourg,01/01/2027,,Citation Latitude,9,5028
 Iberia,Faro,Kittila,01/01/2027,,Phenom 300E,8,38388
-Iberia,Faro,Glasgow,01/01/2027,,Phenom 300E,8,11760
+Iberia,Faro,Glasgow,01/01/2027,,Phenom 300E,8,12360
 Iberia,Faro,Chambery,01/01/2027,,Phenom 300E,9,12120
 Italia,Florence,Geneva,01/01/2027,,Gulfstream G-550,19,9624
 Europa Centrale,Friedrichshafen,Aberdeen,01/01/2027,,Falcon 2000LXS,10,15240
@@ -809,7 +841,7 @@ Iberia,Funchal,Southampton,01/01/2027,,Citation Sovereign,9,24840
 Europa Centrale,Geneva,Nice,01/01/2027,,Citation CJ1+,6,4308
 Europa Centrale,Geneva,Dubai,01/01/2027,,Challenger 604,12,94428
 Europa Centrale,Geneva,Aix-Les-Bains,01/01/2027,,Pilatus PC-12,8,3348
-Europa Centrale,Geneva,Perugia,01/01/2027,,Premier I,6,9120
+Europa Centrale,Geneva,Perugia,01/01/2027,,Premier I,6,8640
 Europa Centrale,Geneva,Humberside,01/01/2027,,Citation XLS Gen 2,8,13600
 Europa Centrale,Geneva,Zurich,01/01/2027,,Citation Mustang,4,2040
 Europa Centrale,Geneva,Ibiza,01/01/2027,,Citation XLS Gen 2,8,11893
@@ -823,13 +855,14 @@ UK & Irlanda,Jersey,Dublin,01/01/2027,,Pilatus PC12 NGX,8,5040
 Iberia,Lisbon,Milan,01/01/2027,,Legacy 650,13,34668
 Benelux,LiÃ¨ge,Innsbruck,01/01/2027,,Citation XLS,8,7788
 UK & Irlanda,London,New York,01/01/2027,,Global Express,14,86880
-UK & Irlanda,London,Dublin,01/01/2027,,Pilatus PC-24,8,8368
+UK & Irlanda,London,Tashkent,01/01/2027,,Gulfstream G-700,13,75720
+UK & Irlanda,London,Dublin,01/01/2027,,Pilatus PC-24,8,8382
 UK & Irlanda,London,Palma Mallorca,01/01/2027,,Gulfstream G-650,13,23640
 UK & Irlanda,London,Charlotte,01/01/2027,,Global 5500,12,112279
-UK & Irlanda,London,Larnaca,01/01/2027,,Legacy 650,13,30000
+UK & Irlanda,London,Larnaca,01/01/2027,,Legacy 650,13,27000
 UK & Irlanda,London,Geneva,01/01/2027,,Phenom 300,8,12439
 UK & Irlanda,London,Geneva,01/01/2027,,Gulfstream G-650,13,15720
-UK & Irlanda,London,Dubai,01/01/2027,,Challenger 604,12,60960
+UK & Irlanda,London,Dubai,01/01/2027,,Challenger 604,12,46200
 UK & Irlanda,London,Dublin,01/01/2027,,Phenom 300,8,6270
 UK & Irlanda,London,Geneva,01/01/2027,,Gulfstream G-700,16,15600
 UK & Irlanda,London,Prague,01/01/2027,,Citation Sovereign+,9,12360
@@ -846,7 +879,7 @@ Iberia,Madrid,Malaga,01/01/2027,,Citation Ultra,7,6020
 Iberia,Madrid,Sion,01/01/2027,,Phenom 300,8,12540
 Iberia,Malaga,Antwerp,01/01/2027,,Citation CJ2+,6,17868
 Iberia,Malaga,Cologne,01/01/2027,,Phenom 300,8,15360
-Balcani / EST-EU,Malta,Glasgow,01/01/2027,,Phenom 300E,8,15720
+Balcani / EST-EU,Malta,Glasgow,01/01/2027,,Phenom 300E,8,16560
 Europa Centrale,Mengen,Barcelona,01/01/2027,,Phenom 300,7,5748
 USA Est,Miami,London,01/01/2027,,Gulfstream G-500,13,104880
 USA Est,Miami,Paris,01/01/2027,,Global 6000,16,111420
@@ -855,12 +888,13 @@ USA Est,Miami Opa-locka,Geneva,01/01/2027,,Falcon 8X,14,187188
 Italia,Milan,Frankfurt,01/01/2027,,Citation XLS+,6,7068
 Italia,Milan,Ibiza,01/01/2027,,Pilatus PC-24,8,12228
 Italia,Milan,Geneva,01/01/2027,,Gulfstream G-550,19,8368
+Europa Centrale,Muenster,Innsbruck,01/01/2027,,Pilatus PC 12,8,7682
 Europa Centrale,Munich,Geneva,01/01/2027,,Citation CJ2,6,5988
 Europa Centrale,Munich,Aix-Les-Bains,01/01/2027,,Citation CJ2,6,6588
 USA Est,New York,Edinburgh,01/01/2027,,Global Express,14,86280
 USA Est,New York,London,01/01/2027,,Legacy 600,6,65400
 Europa Centrale,Nice,Baku,01/01/2027,,Challenger 605,12,68388
-Europa Centrale,Nice,Naples,01/01/2027,,Hawker 900XP,8,8520
+Europa Centrale,Nice,Naples,01/01/2027,,Hawker 900XP,8,7920
 Europa Centrale,Nuremberg,Red Sea,01/01/2027,,Global Express,14,87108
 Europa Centrale,Nuremberg,Reykjavik,01/01/2027,,Learjet 60XR,8,36348
 Europa Centrale,Osnabrueck,Innsbruck,01/01/2027,,Pilatus PC12 NGX,8,7548
@@ -879,7 +913,7 @@ Europa Centrale,Prague,Palma de Mallorca,01/01/2027,,Citation Sovereign+,9,22188
 Europa Centrale,Prague,St Moritz,01/01/2027,,Citation XLS+,6,7188
 Europa Centrale,Prague,Geneva,01/01/2027,,Citation Excel,9,8868
 Europa Centrale,Prague,Toulouse,01/01/2027,,Praetor 600,10,17400
-Europa Centrale,Prague,Glasgow,01/01/2027,,Phenom 300E,8,8280
+Europa Centrale,Prague,Glasgow,01/01/2027,,Phenom 300E,8,8760
 Altre Tratte,Providenciales,Paris,01/01/2027,,Falcon 8X,14,173148
 Balcani / EST-EU,Rijeka,Lyon,01/01/2027,,Falcon 900EX,14,17432
 Italia,Rome,Milan,01/01/2027,,Learjet 45,8,5988
@@ -897,7 +931,7 @@ Europa Centrale,Innsbruck,Memmingen,02/01/2027,01:00,Praetor 600,9,8880
 Europa Centrale,Lyon,Enontekio,02/01/2027,05:45,Falcon 900LX,14,34196
 Benelux,Brussels,Krakow,02/01/2027,06:10,Challenger 605,10,9362
 Europa Centrale,Toulouse,Oxford,02/01/2027,06:20,Legacy 600,13,14280
-USA Est,Lexington,Berlin,02/01/2027,06:30,Global 6000,12,64906
+USA Est,Lexington,Berlin,02/01/2027,06:30,Global 6000,14,84120
 Italia,Milan,Bari,02/01/2027,06:30,Hawker 800XP,8,13514
 Balcani / EST-EU,Malta,Glasgow,02/01/2027,06:45,Phenom 300,9,31129
 Europa Centrale,Geneva,Poprad/Tatry,02/01/2027,06:55,Challenger 350,8,7496
@@ -905,12 +939,14 @@ Europa Centrale,Geneva,Poprad/Tatry,02/01/2027,06:55,Pilatus PC-24,8,8654
 Benelux,Amsterdam,Lulea,02/01/2027,07:00,Falcon 2000LXS,10,22861
 Europa Centrale,Brno,Cannes,02/01/2027,07:00,Pilatus PC-12/47E (NG),8,20460
 Europa Centrale,Cherbourg,Aberdeen,02/01/2027,07:00,Falcon 2000LX Easy,8,14732
-Europa Centrale,Cherbourg,Aberdeen,02/01/2027,07:00,Falcon 2000LX,8,10390
+Europa Centrale,Cherbourg,Aberdeen,02/01/2027,07:00,Falcon 2000LX,8,10382
+Balcani / EST-EU,Larnaca,Venice,02/01/2027,07:00,Challenger 350,8,16488
 Benelux,Liege,Tremuson,02/01/2027,07:00,Embraer ERJ 135,30,28510
 Europa Centrale,Prague,Tenerife,02/01/2027,07:03,Challenger 650,12,33120
-UK & Irlanda,London,Payerne,02/01/2027,07:30,Challenger 850,14,11612
+UK & Irlanda,London,Payerne,02/01/2027,07:30,Challenger 850,14,9362
 Balcani / EST-EU,Antalya,Venice,02/01/2027,08:00,Challenger 350,8,14611
 UK & Irlanda,London,Geneva,02/01/2027,08:00,Citation XLS+,7,10643
+Europa Centrale,Munich,Zurich,02/01/2027,08:00,Challenger 350,8,4495
 Benelux,Brussels,Lyon,02/01/2027,08:25,Legacy 650,13,7496
 Italia,Turin,Lyon,02/01/2027,08:25,Challenger 350,8,4495
 Italia,Milan,Innsbruck,02/01/2027,08:30,Pilatus PC-24,8,9241
@@ -920,22 +956,23 @@ UK & Irlanda,London,Innsbruck,02/01/2027,08:45,Pilatus PC-12/47E (NG),6,14033
 Italia,Pisa,Nice,02/01/2027,08:45,Falcon 7X,12,15000
 Europa Centrale,Salzburg,Berlin,02/01/2027,08:45,Praetor 600,10,16616
 UK & Irlanda,London,Beja,02/01/2027,08:50,Citation XLS,7,17381
-Iberia,Faro,Malaga,02/01/2027,09:00,Legacy 650,13,6480
+Iberia,Faro,Malaga,02/01/2027,09:00,Legacy 650,13,5880
+UK & Irlanda,London,Geneva,02/01/2027,09:00,Pilatus PC-24,8,14756
 Europa Centrale,Zurich,Tires,02/01/2027,09:00,Pilatus PC-24,8,15600
 Europa Centrale,Geneva,Berne,02/01/2027,09:15,Phenom 300E,8,6997
-Europa Centrale,Prague,St Moritz,02/01/2027,09:15,Citation XLS+,8,8040
+Europa Centrale,Prague,St Moritz,02/01/2027,09:15,Citation XLS+,8,7560
 Iberia,Madrid,Funchal,02/01/2027,09:20,Challenger 350,9,9744
 Europa Centrale,Cologne,Salzburg,02/01/2027,09:30,Citation CJ2,6,7320
 Iberia,Madrid,Annecy,02/01/2027,09:30,Pilatus PC-24,8,11760
 Europa Centrale,Paris,Payerne,02/01/2027,09:30,Global 6000,12,7867
 Europa Centrale,Paris,Payerne,02/01/2027,09:30,Falcon 900EX,12,8992
 Europa Centrale,Vienna,Berne,02/01/2027,09:30,Citation XLS,8,6840
-Europa Centrale,Dusseldorf,Leeds,02/01/2027,09:45,Phenom 300,9,7680
+Europa Centrale,Dusseldorf,Leeds,02/01/2027,09:45,Phenom 300,9,8160
 Benelux,Liege,Innsbruck,02/01/2027,09:45,Legacy 500,8,8400
 UK & Irlanda,London,Paris,02/01/2027,09:45,Citation CJ2,6,5280
 Europa Centrale,Marseille,Biarritz,02/01/2027,09:45,Citation CJ1,6,5160
 Benelux,Brussels,Innsbruck,02/01/2027,09:50,Legacy 500,8,9000
-Europa Centrale,Paris,Knock,02/01/2027,10:05,Pilatus PC-24,8,9762
+Europa Centrale,Paris,Knock,02/01/2027,10:05,Pilatus PC-24,8,9778
 Europa Centrale,Paris,Knock,02/01/2027,10:05,Challenger 350,8,8606
 Iberia,Faro,Tires,02/01/2027,10:15,Pilatus PC-24,8,9373
 Europa Centrale,Geneva,Ibiza,02/01/2027,10:15,Citation XLS,9,12233
@@ -943,13 +980,13 @@ Iberia,Reus,Ãvora,02/01/2027,10:15,Pilatus PC-24,8,16878
 Benelux,Antwerp,Altenrhein,02/01/2027,10:30,Citation Mustang,5,5040
 Benelux,Antwerp,Altenrhein,02/01/2027,10:30,Legacy 500,9,8280
 Europa Centrale,Karlsruhe/Baden Baden,St Moritz,02/01/2027,10:40,Challenger 350,8,4495
-Europa Centrale,Memmingen,Salzburg,02/01/2027,10:45,Phenom 300,8,4162
+Europa Centrale,Memmingen,Salzburg,02/01/2027,10:45,Phenom 300,8,5160
 Medio Oriente & Africa,Jeddah,Bremen,02/01/2027,11:00,Praetor 500,9,45960
 Europa Centrale,Prague,Avignon,02/01/2027,11:03,Learjet 75,6,4456
+UK & Irlanda,Yateley,Brussels,02/01/2027,11:05,Pilatus PC 12,8,3720
 UK & Irlanda,Yateley,Geneva,02/01/2027,11:05,Pilatus PC 12,6,6120
-Europa Centrale,Frankfurt,Altenrhein,02/01/2027,11:15,Citation XLS+,7,6120
+Europa Centrale,Frankfurt,Altenrhein,02/01/2027,11:15,Citation XLS+,7,5760
 UK & Irlanda,Yateley,Sion,02/01/2027,11:30,Pilatus PC-12/47E (NG),6,14033
-Europa Centrale,Lausanne,Brussels,02/01/2027,11:35,Pilatus PC 12,6,4560
 Italia,Milan,Gstaad,02/01/2027,11:35,Pilatus PC 12,6,2640
 Iberia,Barcelona,Kerkyra,02/01/2027,12:00,Citation XLS,9,10800
 Medio Oriente & Africa,Dubai,Geneva,02/01/2027,12:00,Challenger 650,10,45360
@@ -960,6 +997,7 @@ Europa Centrale,Lyon,Amsterdam,02/01/2027,12:05,Challenger 350,9,7867
 Europa Centrale,Lyon,Amsterdam,02/01/2027,12:05,Falcon 2000EX,9,8992
 Europa Centrale,Hamburg,Flensburg,02/01/2027,12:10,Cessna Grand Caravan 208B,9,2880
 Europa Centrale,St Moritz,Berne,02/01/2027,12:15,Phenom 300E,8,6997
+Europa Centrale,Lausanne,Brussels,02/01/2027,12:35,Pilatus PC 12,8,4560
 Europa Centrale,Lausanne,Brussels,02/01/2027,12:35,Pilatus PC-12/47E (NG),8,4560
 Italia,Milan,St Moritz,02/01/2027,12:35,Pilatus PC 12,8,2640
 UK & Irlanda,London,Lyon,02/01/2027,12:50,Praetor 600,9,13258
@@ -975,21 +1013,22 @@ Benelux,Amsterdam,Innsbruck,02/01/2027,13:45,Falcon 2000LXS,10,15935
 Europa Centrale,Paris,Chambery,02/01/2027,14:00,Citation XLS+,8,7560
 Europa Centrale,Paris,Chambery,02/01/2027,14:10,Challenger 350,8,4495
 Europa Centrale,Paris,Chambery,02/01/2027,14:10,Pilatus PC-24,8,5050
+Italia,Bolzano,Berlin,02/01/2027,14:28,Phenom 300,8,8059
 Europa Centrale,Karlsruhe/Baden Baden,Geneva,02/01/2027,14:45,Citation CJ1,5,6715
 Iberia,Tires,Malaga,02/01/2027,14:45,Challenger 350,9,6372
 Medio Oriente & Africa,Agadir,Chambery,02/01/2027,15:00,Citation XLS+,8,18960
 Europa Centrale,Chambery,Barcelona,02/01/2027,15:00,Falcon 900LX,14,10320
 Iberia,Barcelona,Mengen,02/01/2027,15:15,Phenom 300,8,12250
 Europa Centrale,St Moritz,Geneva,02/01/2027,15:15,Phenom 300E,8,6997
-Europa Centrale,Muenster,Bordeaux,02/01/2027,15:40,Hawker 900XP,8,11640
-Balcani / EST-EU,Vilnius,Brussels,02/01/2027,15:45,Citation XLS+,8,15120
+Europa Centrale,Muenster,Bordeaux,02/01/2027,15:40,Hawker 900XP,8,10920
+Balcani / EST-EU,Vilnius,Brussels,02/01/2027,15:45,Citation XLS+,8,13920
 Europa Centrale,Paderborn,London,02/01/2027,16:00,Phenom 300,8,7440
 Europa Centrale,Paris,Auxerre,02/01/2027,16:00,Citation CJ2+,7,4825
 Europa Centrale,Karlsruhe/Baden Baden,Stuttgart,02/01/2027,16:40,Cessna Grand Caravan 208B,9,2880
 Europa Centrale,Berne,Bolzano,02/01/2027,16:45,Gulfstream G-280,9,19800
 Italia,Rome,Athens,02/01/2027,16:50,Legacy 600,13,9834
 Europa Centrale,Cologne,Dusseldorf,02/01/2027,17:00,Citation XLS,7,4520
-UK & Irlanda,Manchester,Memmingen,02/01/2027,17:00,Phenom 300E,8,7560
+UK & Irlanda,Manchester,Memmingen,02/01/2027,17:00,Phenom 300E,8,8160
 Europa Centrale,Paris,Berlin,02/01/2027,17:10,Falcon 900EX,12,14699
 Europa Centrale,Paris,Madrid,02/01/2027,17:20,Global 6000,12,14419
 Iberia,Lisbon,Marrakech,02/01/2027,17:45,Citation Latitude,8,11400
@@ -1016,7 +1055,7 @@ Benelux,Antwerp,St Moritz,02/01/2027,,Global 6000,6,20268
 Benelux,Antwerp,Alicante,02/01/2027,,Legacy 500,9,26388
 Benelux,Antwerp,Malaga,02/01/2027,,Legacy 500,9,26268
 Benelux,Antwerp,Chambery,02/01/2027,,Falcon 2000LX,10,12000
-Benelux,Antwerp,Innsbruck,02/01/2027,,Citation XLS+,8,9480
+Benelux,Antwerp,Innsbruck,02/01/2027,,Citation XLS+,8,9000
 Iberia,Asturias,Palma de Mallorca,02/01/2027,,Citation CJ2+,6,9468
 Iberia,Barcelona,Tenerife Sur,02/01/2027,,Citation Sovereign+,9,32268
 Iberia,Barcelona,Palma de Mallorca,02/01/2027,,Citation Sovereign+,9,5148
@@ -1028,29 +1067,32 @@ Europa Centrale,Berlin,Salzburg,02/01/2027,,Citation CJ2,6,7788
 Europa Centrale,Berlin,Nuremberg,02/01/2027,,Premier IA,6,6708
 Europa Centrale,Berlin,Prague,02/01/2027,,Pilatus PC12 NGX,8,3468
 Europa Centrale,Berlin,Geneva,02/01/2027,,Pilatus PC 12,8,6355
-UK & Irlanda,Blackpool,Kittila,02/01/2027,,Phenom 300E,8,11880
+Europa Centrale,Billund,London,02/01/2027,,Falcon 2000LXS,10,22542
+UK & Irlanda,Blackpool,Kittila,02/01/2027,,Phenom 300E,8,12480
 Europa Centrale,Braunschweig,Sion,02/01/2027,,Pilatus PC-12 NGX,8,8748
 Europa Centrale,Braunschweig,St Moritz,02/01/2027,,Pilatus PC12 NGX,8,6348
 Benelux,Brussels,Sion,02/01/2027,,Citation Sovereign,9,9948
 Benelux,Brussels,Paris,02/01/2027,,Citation XLS+,9,4668
-Benelux,Brussels,Innsbruck,02/01/2027,,Citation XLS+,8,9240
+Benelux,Brussels,Krakow,02/01/2027,,Falcon 2000EX,10,13132
+Benelux,Brussels,Innsbruck,02/01/2027,,Citation XLS+,8,8760
 Italia,Cagliari,Corfu,02/01/2027,,Citation Excel,8,11748
 Europa Centrale,Cannes,Bern,02/01/2027,,Citation XLS,9,5148
 Europa Centrale,Cannes,Salzburg,02/01/2027,,Citation XLS+,9,8868
-Italia,Catania,Bolzano,02/01/2027,,Citation Mustang,4,7200
+Italia,Catania,Bolzano,02/01/2027,,Citation Mustang,4,6840
 Europa Centrale,Chambery,Dinard,02/01/2027,,Citation Mustang,4,5760
 Europa Centrale,Chambery,Barcelona,02/01/2027,,Falcon 900C,14,17420
 UK & Irlanda,Chester,London,02/01/2027,,Pilatus PC-12/47,8,4800
 Europa Centrale,Cologne,Speyer,02/01/2027,,Citation XLS+,9,5760
 Italia,Comiso,Olbia,02/01/2027,,Citation Mustang,4,5400
 Europa Centrale,Copenhagen,Hamburg,02/01/2027,,Challenger 604,12,8580
+Europa Centrale,Copenhagen,London,02/01/2027,,Falcon 2000LXS,10,28080
 UK & Irlanda,Cranfield,Zurich,02/01/2027,,Citation Mustang,4,6720
 Medio Oriente & Africa,Doha,Paris,02/01/2027,,Gulfstream G-700,16,122988
 Europa Centrale,Dortmund,Westerland,02/01/2027,,King Air 200,9,5084
 UK & Irlanda,Douglas,Mengen,02/01/2027,,Phenom 300,7,9348
 Medio Oriente & Africa,Dubai,Paris,02/01/2027,,Phenom 300,8,59657
 UK & Irlanda,Dublin,London,02/01/2027,,Hawker 400XP,7,4800
-Europa Centrale,Dusseldorf,Las Palmas,02/01/2027,,Citation Latitude,6,35880
+Europa Centrale,Dusseldorf,Las Palmas,02/01/2027,,Citation Latitude,6,33480
 Europa Centrale,DÃ¼sseldorf,Geneva,02/01/2027,,Citation Sovereign+,9,9948
 Europa Centrale,DÃ¼sseldorf,St Moritz,02/01/2027,,Pilatus PC-12,6,7308
 Europa Centrale,DÃ¼sseldorf,Speyer,02/01/2027,,Citation XLS+,9,4068
@@ -1058,7 +1100,7 @@ Europa Centrale,DÃ¼sseldorf,Paris,02/01/2027,,Falcon 2000LXS,10,15228
 Europa Centrale,Egelsbach,Sion,02/01/2027,,Pilatus PC12 NGX,8,6108
 Iberia,Faro,Caen,02/01/2027,,Citation CJ2,6,15948
 Iberia,Faro,Kittila,02/01/2027,,Phenom 300E,8,38388
-Iberia,Faro,Glasgow,02/01/2027,,Phenom 300E,8,11760
+Iberia,Faro,Glasgow,02/01/2027,,Phenom 300E,8,12360
 Europa Centrale,Frankfurt am Main (Lautzenhausen),Aix-Les-Bains,02/01/2027,,Phenom 300,7,5988
 Europa Centrale,Frankfurt am Main (Lautzenhausen),Paris,02/01/2027,,Phenom 300,7,4908
 Iberia,Funchal,Newcastle,02/01/2027,,Citation Sovereign,9,30600
@@ -1074,11 +1116,11 @@ Europa Centrale,Geneva,CastellÃ³n,02/01/2027,,Citation Sovereign+,9,13548
 Europa Centrale,Geneva,Ibiza,02/01/2027,,Citation XLS Gen 2,8,12240
 Europa Centrale,Geneva,Paris,02/01/2027,,Pilatus PC 12,8,3077
 Europa Centrale,Geneva,Palma Mallorca,02/01/2027,,Phenom 300,9,8696
-Europa Centrale,Geneva,Paris,02/01/2027,,Pilatus PC-24,8,6960
+Europa Centrale,Geneva,Paris,02/01/2027,,Pilatus PC-24,8,6480
 Europa Centrale,Geneva,Paris,02/01/2027,,Pilatus PC12 NGX,8,3077
-Europa Centrale,Geneva,Paris,02/01/2027,,Pilatus PC-12/47E (NG),8,4320
+Europa Centrale,Geneva,Paris,02/01/2027,,Pilatus PC-12/47E (NG),8,4680
 Europa Centrale,Grenoble,Belgrade,02/01/2027,,Citation XLS+,9,14268
-Benelux,Groningen,Alicante,02/01/2027,,Citation Mustang,4,11160
+Benelux,Groningen,Alicante,02/01/2027,,Citation Mustang,4,10560
 UK & Irlanda,Guernsey,Gloucester,02/01/2027,,Citation Bravo,7,3840
 Europa Centrale,Hamburg,Kassel,02/01/2027,,Pilatus PC12 NGX,8,3948
 Europa Centrale,Hamburg,Innsbruck,02/01/2027,,Citation XLS+,9,9468
@@ -1109,7 +1151,7 @@ Europa Centrale,Leipzig,CastellÃ³n,02/01/2027,,Citation Sovereign+,9,23148
 USA Est,Lexington,Madrid,02/01/2027,,Global 6000,13,164268
 Benelux,Liege,Innsbruck,02/01/2027,,Citation XLS+,8,8400
 Europa Centrale,Linz,St Moritz,02/01/2027,,Citation Mustang,4,5388
-Europa Centrale,Linz,Cranfield,02/01/2027,,Citation Mustang,4,7800
+Europa Centrale,Linz,Cranfield,02/01/2027,,Citation Mustang,4,7320
 Europa Centrale,Linz,Bolzano,02/01/2027,,Citation Mustang,4,3120
 Iberia,Lisbon,Istanbul,02/01/2027,,Gulfstream G-650,13,81348
 Iberia,Lisbon,Milan,02/01/2027,,Legacy 650,13,34668
@@ -1119,17 +1161,17 @@ Iberia,Lisbon,Malaga,02/01/2027,,Phenom 300,8,7111
 UK & Irlanda,Liverpool,Geneva,02/01/2027,,Citation M2,6,8520
 Benelux,LiÃ¨ge,Mengen,02/01/2027,,Pilatus PC-12,8,5508
 UK & Irlanda,London,Nice,02/01/2027,,Citation Latitude,9,14400
-UK & Irlanda,London,Larnaca,02/01/2027,,Legacy 650,13,30000
+UK & Irlanda,London,Larnaca,02/01/2027,,Legacy 650,13,27000
 UK & Irlanda,London,Chambery,02/01/2027,,Citation CJ2,6,9120
 UK & Irlanda,London,Bremen,02/01/2027,,Citation Latitude,9,10560
-UK & Irlanda,London,Isle Of Man,02/01/2027,,Phenom 300E,8,4080
+UK & Irlanda,London,Isle Of Man,02/01/2027,,Phenom 300E,8,4320
 UK & Irlanda,London,Innsbruck,02/01/2027,,Pilatus PC12 NGX,8,6420
 UK & Irlanda,London,Geneva,02/01/2027,,Global 5000,13,11400
 UK & Irlanda,London,Geneva,02/01/2027,,Legacy 600,6,12720
 UK & Irlanda,London,Sint Maarten,02/01/2027,,Gulfstream G-500,14,92280
-UK & Irlanda,London,Sion,02/01/2027,,Legacy 650,13,10440
+UK & Irlanda,London,Sion,02/01/2027,,Legacy 650,13,9720
 UK & Irlanda,London,"Stornoway, Outer Stat Hebrides",02/01/2027,,HondaJet,6,6960
-UK & Irlanda,London,Zurich,02/01/2027,,Falcon 2000LXS,10,11520
+UK & Irlanda,London,Zurich,02/01/2027,,Falcon 2000LXS,10,12240
 UK & Irlanda,London,Sion,02/01/2027,,Citation CJ4,8,12138
 UK & Irlanda,London,Payerne,02/01/2027,,Falcon 900EX,12,10547
 UK & Irlanda,London,Malaga,02/01/2027,,Falcon 2000,10,28260
@@ -1140,8 +1182,8 @@ UK & Irlanda,London,St Moritz,02/01/2027,,Citation CJ2+,6,9960
 UK & Irlanda,London,Gstaad,02/01/2027,,Falcon 7X,12,23520
 UK & Irlanda,London,Zurich,02/01/2027,,Falcon 2000,6,12240
 UK & Irlanda,London,Paris,02/01/2027,,Citation Latitude,6,6600
-UK & Irlanda,London,Geneva,02/01/2027,,Legacy 650,13,9960
-UK & Irlanda,London,Sion,02/01/2027,,HondaJet,6,6600
+UK & Irlanda,London,Geneva,02/01/2027,,Legacy 650,13,9360
+UK & Irlanda,London,Sion,02/01/2027,,HondaJet,6,6240
 UK & Irlanda,London,Altenrhein,02/01/2027,,Citation XLS+,6,10680
 UK & Irlanda,London,Geneva,02/01/2027,,Citation CJ2,6,8760
 UK & Irlanda,London,Geneva,02/01/2027,,Phenom 300,8,18810
@@ -1156,7 +1198,7 @@ Iberia,Malaga,Bern,02/01/2027,,Citation XLS,8,17748
 Iberia,Malaga,Bremen,02/01/2027,,Citation Latitude,9,30108
 Iberia,Malaga,Salzburg,02/01/2027,,Citation XLS+,9,21588
 Iberia,Malaga,Antwerp,02/01/2027,,Citation CJ2+,6,17868
-Balcani / EST-EU,Malta,Glasgow,02/01/2027,,Phenom 300E,9,15720
+Balcani / EST-EU,Malta,Glasgow,02/01/2027,,Phenom 300E,9,16560
 UK & Irlanda,Manchester,Mengen,02/01/2027,,Phenom 300E,8,5988
 UK & Irlanda,Manchester,Annecy,02/01/2027,,Pilatus PC-24,8,11212
 UK & Irlanda,Manchester,Memmingen,02/01/2027,,Phenom 300,9,6088
@@ -1173,7 +1215,7 @@ Italia,Milan,Annecy,02/01/2027,,Pilatus PC-24,8,4548
 Italia,Milan,Norwich,02/01/2027,,Citation XLS,8,8880
 Italia,Milan,Istanbul,02/01/2027,,Challenger 3500,9,23562
 Europa Centrale,Montpellier,Rome,02/01/2027,,Citation CJ3,7,8388
-Europa Centrale,Montpellier,Warsaw,02/01/2027,,Citation Mustang,4,10320
+Europa Centrale,Montpellier,Warsaw,02/01/2027,,Citation Mustang,4,9720
 Europa Centrale,Mulhouse,Madrid,02/01/2027,,Falcon 2000,10,25548
 Europa Centrale,Munich,Geneva,02/01/2027,,Citation CJ2,6,5988
 Europa Centrale,Munich,St Moritz,02/01/2027,,Pilatus PC12 NGX,8,3948
@@ -1199,7 +1241,7 @@ Europa Centrale,Oberpfaffenhofen,Malaga,02/01/2027,,Pilatus PC-24,8,20868
 Europa Centrale,Oslo,Paris,02/01/2027,,Gulfstream G-550,16,23040
 UK & Irlanda,Oxford,Birmingham,02/01/2027,,Legacy 500,8,4188
 UK & Irlanda,Oxford,Belgrade,02/01/2027,,Citation Sovereign,9,19200
-Iberia,Palma Mallorca,Annecy,02/01/2027,,Phenom 300,9,8760
+Iberia,Palma Mallorca,Annecy,02/01/2027,,Phenom 300,9,9240
 Iberia,Palma Mallorca,Geneva,02/01/2027,,Phenom 300,9,9480
 Iberia,Palma de Mallorca,Marseille,02/01/2027,,Citation XLS+,6,6948
 Europa Centrale,Paris,Rovaniemi,02/01/2027,,Phenom 300,8,25569
@@ -1215,7 +1257,7 @@ Europa Centrale,Paris,Payerne,02/01/2027,,Falcon 2000,10,7440
 Europa Centrale,Prague,Grenoble,02/01/2027,,Citation Longitude,8,16428
 Europa Centrale,Prague,Brussels,02/01/2027,,Citation XLS+,9,6288
 Europa Centrale,Prague,Sion,02/01/2027,,Citation Longitude,8,13668
-Europa Centrale,Prague,Glasgow,02/01/2027,,Phenom 300E,8,8280
+Europa Centrale,Prague,Glasgow,02/01/2027,,Phenom 300E,8,8760
 Altre Tratte,Providenciales,Paris,02/01/2027,,Falcon 8X,14,173148
 Balcani / EST-EU,Pula,Aix-Les-Bains,02/01/2027,,Citation XLS+,9,8628
 Iberia,Reus,Malaga,02/01/2027,,Pilatus PC-24,8,9228
@@ -1247,7 +1289,7 @@ Europa Centrale,Warsaw,Innsbruck,02/01/2027,,Citation Mustang,4,10428
 Europa Centrale,Warsaw,Bolzano,02/01/2027,,Citation Mustang,4,6600
 Europa Centrale,Warsaw,Linz,02/01/2027,,Citation Mustang,4,5520
 UK & Irlanda,Yateley,Sion,02/01/2027,,Pilatus PC-12/47,8,6720
-UK & Irlanda,Yateley,Geneva,02/01/2027,,Pilatus PC-12/47,8,6360
+UK & Irlanda,Yateley,Geneva,02/01/2027,,Pilatus PC-12/47,8,6480
 Europa Centrale,Zurich,Paris,02/01/2027,,Embraer 145 EP,13,11748
 Europa Centrale,Zurich,St. George's,02/01/2027,,Global Express,12,116640
 Europa Centrale,Zurich,Verona,02/01/2027,,Citation Mustang,4,3120
@@ -1256,7 +1298,7 @@ Europa Centrale,Zurich,Innsbruck,02/01/2027,,Pilatus PC12 NGX,6,2820
 Europa Centrale,Tremuson,Liege,03/01/2027,00:45,Embraer ERJ 135,30,28381
 Europa Centrale,Auxerre,Paris,03/01/2027,02:00,Citation CJ2+,6,6600
 UK & Irlanda,London,Ibiza,03/01/2027,06:00,Challenger 850,12,14048
-UK & Irlanda,Leeds,Annecy,03/01/2027,06:35,Pilatus PC 12,6,4116
+UK & Irlanda,Leeds,Annecy,03/01/2027,06:35,Pilatus PC 12,6,4099
 Benelux,Antwerp,Malaga,03/01/2027,07:00,Citation Sovereign,9,18840
 Benelux,Antwerp,Malaga,03/01/2027,07:00,Legacy 500,9,17400
 UK & Irlanda,Manchester,Chambery,03/01/2027,07:15,Pilatus PC-12/47E (NG),6,16607
@@ -1269,14 +1311,14 @@ Europa Centrale,Paris,Pisa,03/01/2027,08:00,Phenom 300,7,11400
 Iberia,Porto,Paris,03/01/2027,08:00,Falcon 7X,8,33120
 Europa Centrale,Zurich,Innsbruck,03/01/2027,08:00,Citation M2,6,4588
 Benelux,Liege,Sion,03/01/2027,08:15,Pilatus PC-12/47E (NG),8,11550
-Iberia,Malaga,Marrakech,03/01/2027,08:15,Legacy 600,13,11280
+Iberia,Malaga,Marrakech,03/01/2027,08:15,Legacy 600,13,16632
 Europa Centrale,Le Castellet,Annecy,03/01/2027,08:45,Pilatus PC-12/47E (NG),6,7819
 Italia,Milan,Sion,03/01/2027,08:45,Pilatus PC-24,8,5400
 Europa Centrale,Paris,Chambery,03/01/2027,08:54,Legacy 600,13,8040
 Europa Centrale,Geneva,Chambery,03/01/2027,09:00,Legacy 650,13,8713
 Benelux,Liege,Sion,03/01/2027,09:00,Citation Sovereign,9,8640
 Iberia,Madrid,Malaga,03/01/2027,09:00,Challenger 850,12,5620
-Benelux,Amsterdam,Cork,03/01/2027,09:15,Gulfstream G-200,9,26495
+Benelux,Amsterdam,Cork,03/01/2027,09:15,Gulfstream G-200,9,10800
 UK & Irlanda,London,Cologne,03/01/2027,09:15,Challenger 850,12,6552
 Iberia,Barcelona,Valencia,03/01/2027,09:30,Pilatus PC-24,8,5400
 Italia,Catania,Girona,03/01/2027,09:30,Citation CJ1,4,7680
@@ -1285,17 +1327,18 @@ UK & Irlanda,Leeds,Gstaad,03/01/2027,09:30,Pilatus PC-12/47E (NG),6,15062
 Benelux,Liege,Chambery,03/01/2027,09:30,Embraer ERJ 135,30,28510
 Europa Centrale,Paris,Le Puy,03/01/2027,09:45,Citation Mustang,4,5940
 Benelux,Amsterdam,Paris,03/01/2027,10:00,Legacy 450,8,6240
+Italia,Milan,Annecy,03/01/2027,10:00,Pilatus PC-24,8,9241
 Italia,Milan,Chambery,03/01/2027,10:00,Pilatus PC-24,8,9241
 Iberia,Palma Mallorca,Nice,03/01/2027,10:00,Citation XLS+,7,10692
 Italia,Rome,Girona,03/01/2027,10:00,Citation CJ1,4,6840
-Europa Centrale,Berlin,Bolzano,03/01/2027,10:05,Phenom 300,8,3338
+Europa Centrale,Berlin,Bolzano,03/01/2027,10:05,Phenom 300,8,3336
 Benelux,Brussels,Paris,03/01/2027,10:15,Legacy 450,8,6120
 Benelux,Amsterdam,Cologne,03/01/2027,10:50,Challenger 850,12,5620
-Europa Centrale,Annecy,London,03/01/2027,11:00,Pilatus PC 12,6,3256
+Europa Centrale,Annecy,London,03/01/2027,11:00,Pilatus PC 12,6,3242
 UK & Irlanda,London,Payerne,03/01/2027,11:00,Falcon 900EX,12,10115
 UK & Irlanda,London,Payerne,03/01/2027,11:00,Challenger 850,12,8902
 Europa Centrale,Paris,Bucharest,03/01/2027,11:00,Gulfstream G-200,10,15840
-Europa Centrale,Paris,Ankara,03/01/2027,11:00,Gulfstream G-200,10,20520
+Europa Centrale,Paris,Ankara,03/01/2027,11:00,Gulfstream G-200,10,20640
 Italia,Turin,Innsbruck,03/01/2027,11:00,Citation CJ2,6,5280
 Europa Centrale,Vienna,Innsbruck,03/01/2027,11:00,Challenger 350,8,4495
 Europa Centrale,Annecy,Zurich,03/01/2027,11:15,Phenom 300,8,5040
@@ -1309,8 +1352,9 @@ UK & Irlanda,London,Tours,03/01/2027,12:30,Pilatus PC-24,8,6720
 Italia,Milan,Olbia,03/01/2027,12:30,Hawker 400XP,7,4920
 Europa Centrale,Sion,Klagenfurt,03/01/2027,12:30,Pilatus PC 12,6,4680
 Europa Centrale,Geneva,Klagenfurt,03/01/2027,13:00,Pilatus PC 12,8,5280
+Europa Centrale,Lausanne,Klagenfurt,03/01/2027,13:00,Pilatus PC 12,8,5040
 UK & Irlanda,Leeds,London,03/01/2027,13:21,Legacy 600,13,8040
-Benelux,Amsterdam,Arvidsjaur,03/01/2027,13:30,Citation XLS+,8,17160
+Benelux,Amsterdam,Arvidsjaur,03/01/2027,13:30,Citation XLS+,8,15720
 Benelux,Antwerp,Chambery,03/01/2027,13:30,Embraer ERJ 135,30,28510
 Benelux,Rotterdam,Annemasse,03/01/2027,13:30,Pilatus PC 12,8,5400
 Europa Centrale,Chambery,Geneva,03/01/2027,13:45,Citation XLS,9,9241
@@ -1330,20 +1374,20 @@ Europa Centrale,St Moritz,Milan,03/01/2027,15:50,Challenger 350,8,4495
 Europa Centrale,Dortmund,Innsbruck,03/01/2027,16:00,Praetor 600,9,12510
 UK & Irlanda,Dublin,Palma Mallorca,03/01/2027,16:00,Citation XLS+,8,16211
 Italia,Perugia,Rome,03/01/2027,16:00,Citation CJ1,6,11992
-Medio Oriente & Africa,Dubai,Girona,03/01/2027,16:25,Global 6000,12,58255
+Medio Oriente & Africa,Dubai,Girona,03/01/2027,16:25,Global 6000,14,61320
 Europa Centrale,Hamburg,Palma Mallorca,03/01/2027,17:00,Citation XLS+,8,16682
 Benelux,Rotterdam,Frankfurt,03/01/2027,17:00,Citation Sovereign,9,6840
 Benelux,Rotterdam,Frankfurt,03/01/2027,17:00,Legacy 450,9,6120
 Europa Centrale,Zurich,Friedrichshafen,03/01/2027,17:00,Phenom 300,8,6865
-Europa Centrale,Paris,Prague,03/01/2027,17:03,Gulfstream G-280,10,8329
+Europa Centrale,Paris,Prague,03/01/2027,17:03,Gulfstream G-280,10,8286
 UK & Irlanda,London,Antwerp,03/01/2027,17:30,Embraer ERJ 135,30,28463
 Europa Centrale,Paris,Berne,03/01/2027,17:45,Challenger 3500,4,19800
 UK & Irlanda,London,Paris,03/01/2027,18:00,Global 6000,12,8519
 Italia,Naples,Geneva,03/01/2027,18:00,Pilatus PC 12,8,6000
-Benelux,Rotterdam,Memmingen,03/01/2027,18:00,Phenom 300,8,7440
+Benelux,Rotterdam,Memmingen,03/01/2027,18:00,Phenom 300,8,7920
 Europa Centrale,Hamburg,Milan,03/01/2027,19:00,Citation M2,6,11536
 Italia,Venice,Bucharest,03/01/2027,19:30,Gulfstream G-200,10,11520
-Europa Centrale,Oslo,Brussels,03/01/2027,20:30,Citation CJ2+,9,11400
+Europa Centrale,Oslo,Brussels,03/01/2027,20:30,Citation CJ2+,9,12000
 Europa Centrale,Oslo,Brussels,03/01/2027,20:30,Legacy 450,9,13560
 Europa Centrale,Aix-Les-Bains,Modlin,03/01/2027,,Challenger 605,12,27948
 Europa Centrale,Aix-Les-Bains,Beirut,03/01/2027,,Legacy 500,9,47628
@@ -1352,7 +1396,7 @@ Europa Centrale,Aix-Les-Bains,Belgrade,03/01/2027,,Citation XLS+,9,13788
 Europa Centrale,Aix-Les-Bains,Madrid,03/01/2027,,Phenom 300E,8,10428
 Europa Centrale,Aix-Les-Bains,Istanbul,03/01/2027,,Gulfstream G-IVSP,14,39228
 Benelux,Amsterdam,Luxembourg,03/01/2027,,Global Express X,14,8148
-Benelux,Amsterdam,Paris,03/01/2027,,Citation XLS+,8,6120
+Benelux,Amsterdam,Paris,03/01/2027,,Citation XLS+,8,5760
 Benelux,Amsterdam,Geneva,03/01/2027,,Phenom 300,8,8879
 Benelux,Antwerp,Alicante,03/01/2027,,Legacy 500,10,15360
 Benelux,Antwerp,Cannes,03/01/2027,,Pilatus PC-24,6,11460
@@ -1380,7 +1424,7 @@ Europa Centrale,Chambery,Salzburg,03/01/2027,,Citation Mustang,4,5400
 Europa Centrale,Chambery,Tours,03/01/2027,,Citation Mustang,4,4320
 Europa Centrale,Chambery,Helsinki,03/01/2027,,Praetor 600,10,26280
 Europa Centrale,Chambery,London,03/01/2027,,Pilatus PC-24,6,9960
-Italia,Comiso,Salzburg,03/01/2027,,Citation Mustang,4,8160
+Italia,Comiso,Salzburg,03/01/2027,,Citation Mustang,4,7680
 UK & Irlanda,Cranfield,Tours,03/01/2027,,Citation Mustang,4,4800
 UK & Irlanda,Cranfield,Salzburg,03/01/2027,,Citation Mustang,4,7440
 Italia,Cuneo,Milan,03/01/2027,,Global 6500,13,12096
@@ -1398,13 +1442,13 @@ Europa Centrale,Frankfurt,Klagenfurt,03/01/2027,,Challenger 3500,8,19800
 Europa Centrale,Geneva,Nice,03/01/2027,,Citation CJ1,5,4308
 Europa Centrale,Geneva,Monchengladbach,03/01/2027,,Citation CJ1,5,6588
 Europa Centrale,Geneva,Turin,03/01/2027,,Hawker 400XP,8,3840
-Europa Centrale,Geneva,Bolzano,03/01/2027,,Phenom 300E,9,3480
+Europa Centrale,Geneva,Bolzano,03/01/2027,,Phenom 300E,9,3720
 Europa Centrale,Geneva,Paris,03/01/2027,,Citation CJ2+,6,6600
 Europa Centrale,Geneva,Innsbruck,03/01/2027,,Citation M2,5,5760
 Europa Centrale,Geneva,Sion,03/01/2027,,Legacy 600,13,8040
 UK & Irlanda,Gerrards Cross,Sion,03/01/2027,,Pilatus PC-12,8,10428
-UK & Irlanda,Glasgow,Prague,03/01/2027,,Citation XLS+,9,14640
-UK & Irlanda,Glasgow,Frankfurt,03/01/2027,,Citation XLS+,9,13560
+UK & Irlanda,Glasgow,Prague,03/01/2027,,Citation XLS+,9,13440
+UK & Irlanda,Glasgow,Frankfurt,03/01/2027,,Citation XLS+,9,12840
 Europa Centrale,Grenoble,Belgrade,03/01/2027,,Citation XLS+,9,14268
 Benelux,Groningen,Perpignan,03/01/2027,,Citation Mustang,4,13668
 Europa Centrale,Gstaad,Aix-Les-Bains,03/01/2027,,Pilatus PC12 NGX,8,3348
@@ -1419,31 +1463,32 @@ Benelux,Kortrijk,Albertville,03/01/2027,,Pilatus PC-12/47,8,4068
 Benelux,Kortrijk,Sion,03/01/2027,,Citation CJ4 Gen2,9,4680
 Europa Centrale,KÃ¶ln/Bonn,Memmingen,03/01/2027,,Challenger 300,9,5268
 Balcani / EST-EU,Larnaca,Geneva,03/01/2027,,Legacy 600,13,52188
+Iberia,Las Palmas,Marrakech,03/01/2027,,Citation Latitude,9,11640
 Europa Centrale,Le Castellet,Gstaad,03/01/2027,,Pilatus PC-12/47,8,5388
 Europa Centrale,Le Castellet,Annecy,03/01/2027,,Pilatus PC 12,6,5040
 UK & Irlanda,Leeds,Birmingham,03/01/2027,,Legacy 500,8,6120
 UK & Irlanda,Leeds,Payerne,03/01/2027,,Gulfstream G-700,16,19320
 UK & Irlanda,Leeds,Oslo,03/01/2027,,Challenger 350,9,9840
-UK & Irlanda,Leeds,Zurich,03/01/2027,,Premier I,6,13320
+UK & Irlanda,Leeds,Zurich,03/01/2027,,Premier I,6,12360
 UK & Irlanda,Leeds,Madrid,03/01/2027,,Gulfstream G-700,16,23280
 UK & Irlanda,Leicestershire,St Moritz,03/01/2027,,Citation Sovereign+,9,12960
-Europa Centrale,Linz,London,03/01/2027,,Citation Mustang,4,7440
+Europa Centrale,Linz,London,03/01/2027,,Citation Mustang,4,6960
 UK & Irlanda,Liverpool,London,03/01/2027,,Global 6000,13,8040
-UK & Irlanda,Liverpool,Jerez De La Frontera,03/01/2027,,Falcon 2000EX EASy,10,20760
-UK & Irlanda,Liverpool,Madrid,03/01/2027,,Falcon 2000EX EASy,10,17040
+UK & Irlanda,Liverpool,Jerez De La Frontera,03/01/2027,,Falcon 2000EX EASy,10,19680
+UK & Irlanda,Liverpool,Madrid,03/01/2027,,Falcon 2000EX EASy,10,15840
 UK & Irlanda,Liverpool,Geneva,03/01/2027,,Citation M2,6,8520
 UK & Irlanda,London,Salzburg,03/01/2027,,Falcon 6X,16,29868
 UK & Irlanda,London,Cannes,03/01/2027,,Citation CJ1,5,9600
-UK & Irlanda,London,Geneva,03/01/2027,,Legacy 650,13,9960
+UK & Irlanda,London,Geneva,03/01/2027,,Legacy 650,13,9360
 UK & Irlanda,London,Bolzano,03/01/2027,,Global 7500,16,22200
 UK & Irlanda,London,St Moritz,03/01/2027,,Falcon 900LX,13,13800
 UK & Irlanda,London,Geneva,03/01/2027,,Global 8000,16,17761
-UK & Irlanda,London,Ibiza,03/01/2027,,Legacy 600,13,17280
+UK & Irlanda,London,Ibiza,03/01/2027,,Legacy 600,13,16200
 UK & Irlanda,London,Gstaad,03/01/2027,,Pilatus PC12 NGX,8,6120
 UK & Irlanda,London,Paris,03/01/2027,,Global 7500,16,11520
 UK & Irlanda,London,Prague,03/01/2027,,Citation Sovereign+,9,12360
 UK & Irlanda,London,Sint Maarten,03/01/2027,,Global 7500,6,103320
-UK & Irlanda,London,Payerne,03/01/2027,,Global 6000,13,12360
+UK & Irlanda,London,Payerne,03/01/2027,,Global 6000,13,13080
 UK & Irlanda,London,Istanbul,03/01/2027,,Global 7500,16,39960
 UK & Irlanda,London,Berlin,03/01/2027,,Phenom 300,8,12439
 UK & Irlanda,London,Sion,03/01/2027,,Citation CJ4,8,4440
@@ -1518,6 +1563,7 @@ Italia,Turin,Zurich,03/01/2027,,Premier IA,6,3948
 Balcani / EST-EU,Valletta,Palma de Mallorca,03/01/2027,,Phenom 300E,8,11868
 Balcani / EST-EU,Valletta,Geneva,03/01/2027,,Challenger 604,12,22428
 Balcani / EST-EU,Vilnius,Nuremberg,03/01/2027,,Challenger 604,12,24348
+USA Est,Westhampton,London,03/01/2027,,Global Express XRS,12,97560
 Iberia,Zaragoza,Zurich,03/01/2027,,Premier I,6,10788
 Europa Centrale,Zurich,Nuremberg,03/01/2027,,Citation M2,6,4548
 Europa Centrale,Zurich,Nice,03/01/2027,,Citation Sovereign,9,8268
@@ -1527,8 +1573,8 @@ Europa Centrale,ÅÃ³dÅº,Innsbruck,03/01/2027,,Citation CJ2,6,8628
 Europa Centrale,Cologne,Kosice,04/01/2027,06:30,Phenom 300E,9,13375
 UK & Irlanda,London,St Moritz,04/01/2027,06:55,Pilatus PC-24,8,8976
 Benelux,Luxembourg,Wiener Neustadt,04/01/2027,07:00,Pilatus PC 12,8,6120
-Europa Centrale,Paris,Stockholm,04/01/2027,07:00,Legacy 600,13,18360
-UK & Irlanda,Leeds,Chambery,04/01/2027,07:10,Legacy 650,13,12360
+Europa Centrale,Paris,Stockholm,04/01/2027,07:00,Legacy 600,13,17400
+UK & Irlanda,Leeds,Chambery,04/01/2027,07:10,Legacy 650,13,11520
 Benelux,Amsterdam,Alicante,04/01/2027,07:15,Citation CJ3+,6,9366
 UK & Irlanda,London,Rome,04/01/2027,07:15,Legacy 650,13,11711
 UK & Irlanda,London,Rome,04/01/2027,07:15,Gulfstream G-550,13,14048
@@ -1537,7 +1583,7 @@ Europa Centrale,Muenster,Palma Mallorca,04/01/2027,07:38,King Air 200,6,9480
 UK & Irlanda,London,Paris,04/01/2027,08:00,Citation XLS+,9,6000
 UK & Irlanda,London,Geneva,04/01/2027,08:00,Falcon 900LX,14,15199
 Europa Centrale,Stuttgart,Palma Mallorca,04/01/2027,08:00,Citation M2,5,9120
-Europa Centrale,Muenster,Stockholm,04/01/2027,08:15,Citation XLS,8,9632
+Europa Centrale,Muenster,Stockholm,04/01/2027,08:15,Citation XLS,8,9240
 Benelux,Amsterdam,Friedrichshafen,04/01/2027,08:20,Challenger 850,12,9362
 Europa Centrale,Zurich,Paris,04/01/2027,08:30,Global Express XRS,13,12720
 Europa Centrale,Mengen,Toulouse,04/01/2027,08:45,Pilatus PC-12/47E (NG),8,14521
@@ -1547,27 +1593,27 @@ Europa Centrale,Geneva,Paris,04/01/2027,09:00,Falcon 2000EX,9,5844
 Italia,Milan,Paris,04/01/2027,09:15,Hawker 400XP,7,5760
 Italia,Milan,Gstaad,04/01/2027,10:00,Pilatus PC12 NGX,8,2640
 Italia,Cuneo,St Moritz,04/01/2027,10:25,Citation CJ2+,6,5160
-Europa Centrale,Chambery,Geneva,04/01/2027,10:30,Citation XLS,9,9241
+Europa Centrale,Chambery,Geneva,04/01/2027,10:30,Citation XLS+,9,9241
 Europa Centrale,Bremen,Tires,04/01/2027,11:00,Pilatus PC-24,8,36098
 Europa Centrale,Paderborn,Geneva,04/01/2027,11:15,Phenom 300,8,7680
 Europa Centrale,Sion,Paris,04/01/2027,11:34,Falcon 7X,13,15120
 Europa Centrale,Sion,Nice,04/01/2027,11:45,Pilatus PC 12,8,3120
-Europa Centrale,St Moritz,Vienna,04/01/2027,12:00,Citation M2,5,6468
+Europa Centrale,St Moritz,Vienna,04/01/2027,12:00,Citation M2,5,5880
 UK & Irlanda,London,Dublin,04/01/2027,12:40,Gulfstream G-200,9,15240
 Europa Centrale,Zurich,Mengen,04/01/2027,13:00,Phenom 300E,9,6865
-Iberia,Faro,Alicante,04/01/2027,13:15,Citation XLS+,8,9480
+Iberia,Faro,Alicante,04/01/2027,13:15,Citation XLS+,8,9000
 Italia,Catania,Istanbul,04/01/2027,13:45,Challenger 350,8,8992
 Europa Centrale,Nice,Sion,04/01/2027,13:45,Citation CJ1,6,7418
 Europa Centrale,Paris,Biarritz,04/01/2027,14:00,Citation XLS,8,9101
-UK & Irlanda,London,Bordeaux,04/01/2027,14:04,Pilatus PC 12,6,6698
+UK & Irlanda,London,Bordeaux,04/01/2027,14:04,Pilatus PC 12,6,6641
 Europa Centrale,Chambery,Annecy,04/01/2027,14:15,Pilatus PC-24,8,9241
 Europa Centrale,Chambery,Speyer,04/01/2027,14:45,Citation XLS,8,6486
 Europa Centrale,Vienna,Mengen,04/01/2027,16:15,Pilatus PC-12/47E (NG),8,10956
 Europa Centrale,Berlin,Salzburg,04/01/2027,16:45,Praetor 600,10,16615
-Europa Centrale,Saarbruecken,Zurich,04/01/2027,17:00,Hawker 900XP,9,5520
+Europa Centrale,Saarbruecken,Zurich,04/01/2027,17:00,Hawker 900XP,9,5160
 Italia,Genoa,Milan,04/01/2027,17:15,Hawker 750,8,7530
 Italia,Milan,Antwerp,04/01/2027,20:45,Citation Mustang,7,6120
-Italia,Milan,Antwerp,04/01/2027,20:45,Citation CJ2+,6,8280
+Italia,Milan,Antwerp,04/01/2027,20:45,Citation CJ2+,6,8760
 Europa Centrale,Aix-Les-Bains,Istanbul,04/01/2027,,Gulfstream G-IVSP,14,39228
 Italia,Albenga,Biarritz,04/01/2027,,Citation XLS+,9,10068
 Medio Oriente & Africa,Amman,Geneva,04/01/2027,,Legacy 650,13,27720
@@ -1575,14 +1621,14 @@ Benelux,Amsterdam,Linz,04/01/2027,,Citation Mustang,4,9708
 Benelux,Antwerp,Palermo,04/01/2027,,Citation CJ2,7,14388
 Iberia,Asturias,Palma de Mallorca,04/01/2027,,Citation CJ2+,6,9468
 Iberia,Barcelona,Seo De Urgel,04/01/2027,,Citation Mustang,4,3348
-UK & Irlanda,Blackpool,Augsburg,04/01/2027,,Premier I,6,12360
+UK & Irlanda,Blackpool,Augsburg,04/01/2027,,Premier I,6,11520
 USA Est,Boca Raton,Zurich,04/01/2027,,Global Express,14,189468
 Italia,Bolzano,Stuttgart,04/01/2027,,Citation Sovereign+,9,6348
 Italia,Bolzano,London,04/01/2027,,Citation Sovereign+,9,12240
 Benelux,Brussels,Bern,04/01/2027,,Citation XLS+,9,7068
 Medio Oriente & Africa,Casablanca,Geneva,04/01/2027,,Falcon 2000LX,10,37788
 Italia,Catania,Arnavutkoy,04/01/2027,,Challenger 350,8,8972
-Europa Centrale,Cologne,Kosice,04/01/2027,,Phenom 300,9,11040
+Europa Centrale,Cologne,Kosice,04/01/2027,,Phenom 300,9,11640
 Medio Oriente & Africa,Dubai,Salzburg,04/01/2027,,Praetor 600,9,55080
 Medio Oriente & Africa,Dubai,Geneva,04/01/2027,,Legacy 650,13,43560
 Medio Oriente & Africa,Dubai,Paris,04/01/2027,,Legacy 650,13,46320
@@ -1597,29 +1643,29 @@ Europa Centrale,Geneva,Belgrade,04/01/2027,,Citation XLS+,6,13668
 Europa Centrale,Geneva,Brussels,04/01/2027,,Falcon 8X,14,21468
 Europa Centrale,Geneva,London,04/01/2027,,Citation M2,6,7560
 Europa Centrale,Geneva,Biarritz,04/01/2027,,Citation CJ1,5,6000
-UK & Irlanda,Glasgow,Prague,04/01/2027,,Citation XLS+,9,14640
-UK & Irlanda,Glasgow,Frankfurt,04/01/2027,,Citation XLS+,9,13560
+UK & Irlanda,Glasgow,Prague,04/01/2027,,Citation XLS+,9,13440
+UK & Irlanda,Glasgow,Frankfurt,04/01/2027,,Citation XLS+,9,12840
 Europa Centrale,Gstaad,Jersey,04/01/2027,,Global Express,14,17520
 Europa Centrale,Hannover,Valletta,04/01/2027,,Citation Latitude,6,27468
 UK & Irlanda,Isle Of Man,London,04/01/2027,,Citation CJ1,5,3720
-UK & Irlanda,Isle Of Man,Jersey,04/01/2027,,Phenom 300E,8,4800
+UK & Irlanda,Isle Of Man,Jersey,04/01/2027,,Phenom 300E,8,5040
 UK & Irlanda,Jersey,Rome,04/01/2027,,Pilatus PC-24,8,13080
 Europa Centrale,Karlsruhe/Baden Baden,Geneva,04/01/2027,,Citation CJ1,5,4440
 Europa Centrale,Lausanne,Nice,04/01/2027,,Pilatus PC-12/47,8,4068
 UK & Irlanda,Leeds,Oslo,04/01/2027,,Challenger 350,9,9840
 UK & Irlanda,London,Edinburgh,04/01/2027,,Citation Latitude,9,8988
-UK & Irlanda,London,Bermuda,04/01/2027,,Global Express XRS,14,78900
+UK & Irlanda,London,Bermuda,04/01/2027,,Global Express XRS,14,78670
 UK & Irlanda,London,Gstaad,04/01/2027,,Pilatus PC 12,8,5640
 UK & Irlanda,London,Munich,04/01/2027,,Challenger 604,12,14400
-UK & Irlanda,London,Sion,04/01/2027,,Citation CJ2+,6,8760
+UK & Irlanda,London,Sion,04/01/2027,,Citation CJ2+,6,9240
 UK & Irlanda,London,Bermuda,04/01/2027,,Global 6000,6,61920
 UK & Irlanda,London,Brussels,04/01/2027,,Phenom 300,7,5280
 UK & Irlanda,London,Milan,04/01/2027,,Hawker 400XP,7,7440
-UK & Irlanda,London,Salzburg,04/01/2027,,Premier I,6,13320
+UK & Irlanda,London,Salzburg,04/01/2027,,Premier I,6,12360
 UK & Irlanda,London,Sion,04/01/2027,,Citation CJ4,6,10980
 UK & Irlanda,London,Prague,04/01/2027,,Citation Sovereign+,9,12360
 UK & Irlanda,London,Bangor,04/01/2027,,Legacy 600,6,54840
-UK & Irlanda,London,Bangor,04/01/2027,,Legacy 650,13,44040
+UK & Irlanda,London,Bangor,04/01/2027,,Legacy 650,13,39720
 UK & Irlanda,London,Pisa,04/01/2027,,Global Express,14,24240
 UK & Irlanda,London,Sint Maarten,04/01/2027,,Global 7500,6,105000
 UK & Irlanda,London,St Moritz,04/01/2027,,Challenger 350,9,8880
@@ -1628,28 +1674,30 @@ Europa Centrale,Lyon,London,04/01/2027,,Citation XLS+,6,10320
 Iberia,Madrid,Dublin,04/01/2027,,Phenom 300,7,14988
 Iberia,Madrid,Praia da VitÃ³ria,04/01/2027,,Falcon 2000LX,10,40788
 Iberia,Madrid,Bern,04/01/2027,,Citation XLS+,9,13788
-Iberia,Madrid,Boston,04/01/2027,,Falcon 2000LX,8,51120
+Iberia,Madrid,Boston,04/01/2027,,Falcon 2000LX,8,48000
 Iberia,Malaga,Marrakech,04/01/2027,,Citation Latitude,9,10320
 UK & Irlanda,Manchester,Palma Mallorca,04/01/2027,,Pilatus PC-24,6,9610
-UK & Irlanda,Manchester,Paris,04/01/2027,,Phenom 300,6,7200
+UK & Irlanda,Manchester,Paris,04/01/2027,,Phenom 300,6,7800
 UK & Irlanda,Manchester,Prague,04/01/2027,,Citation XLS+,9,12360
 Europa Centrale,Marseille,Malaga,04/01/2027,,Citation CJ3,7,11868
 Europa Centrale,Marseille,Friedrichshafen,04/01/2027,,Phenom 300,7,7668
 Europa Centrale,Memmingen,Kosice,04/01/2027,,Phenom 300,9,5760
 Europa Centrale,Mengen,KoÅ¡ice,04/01/2027,,Phenom 300E,8,5508
 USA Est,Miami,Brussels,04/01/2027,,Falcon 7X,13,99240
+USA Est,Miami,Amsterdam,04/01/2027,,Falcon 900B,13,83520
 USA Est,Miami Opa-locka,Amsterdam,04/01/2027,,Falcon 900B,12,140748
 Italia,Milan,Palma de Mallorca,04/01/2027,,Pilatus PC-24,6,10788
 Europa Centrale,Montpellier,Geneva,04/01/2027,,Citation Mustang,4,5028
 Europa Centrale,Muenster,Palma Mallorca,04/01/2027,,King Air 260,5,11100
 Italia,Naples,St Moritz,04/01/2027,,Hawker 900XP,9,8400
+USA Est,New York,Amsterdam,04/01/2027,,Falcon 900B,13,66480
 USA Est,New York,Edinburgh,04/01/2027,,Global Express,14,86280
 Europa Centrale,Nice,Helsinki,04/01/2027,,Phenom 300E,8,21948
 UK & Irlanda,Northolt,Gstaad,04/01/2027,,Falcon 7X,12,24360
 UK & Irlanda,Northolt,Malaga,04/01/2027,,Praetor 600,9,22560
 UK & Irlanda,Northolt,Helsinki,04/01/2027,,Praetor 600,9,24360
 Europa Centrale,Oberpfaffenhofen,Prague,04/01/2027,,Citation Sovereign+,9,9468
-Europa Centrale,Oslo,London,04/01/2027,,Challenger 350,9,9960
+Europa Centrale,Oslo,London,04/01/2027,,Challenger 350,9,9120
 Europa Centrale,Paris,Verona,04/01/2027,,Gulfstream G-650,13,22788
 Europa Centrale,Paris,Linz,04/01/2027,,Citation Mustang,4,10308
 Europa Centrale,Paris,Geneva,04/01/2027,,Citation CJ2+,6,5388
@@ -1663,30 +1711,34 @@ UK & Irlanda,Southampton,Saint Kitts,04/01/2027,,Falcon 7X,12,137040
 Altre Tratte,St John's,KÃ¶ln/Bonn,04/01/2027,,Falcon 6X,16,172548
 Europa Centrale,Stockholm,Munich,04/01/2027,,Praetor 600,10,18480
 Europa Centrale,SÃ¸nderborg,Aix-Les-Bains,04/01/2027,,Falcon 2000LXS,10,23388
-Iberia,Terceira,Barranquilla,04/01/2027,,Falcon 2000LX,8,52920
+Iberia,Terceira,Barranquilla,04/01/2027,,Falcon 2000LX,8,49800
 USA Est,Teterboro,Amsterdam,04/01/2027,,Falcon 900B,12,111468
 Europa Centrale,Tours,Paris,04/01/2027,,Phenom 300E,8,3588
 Balcani / EST-EU,Vilnius,Nuremberg,04/01/2027,,Challenger 604,12,24348
 Europa Centrale,Zurich,Mahe Island,04/01/2027,,Gulfstream G-650,11,103680
-Europa Centrale,Zurich,Dubai,04/01/2027,,Global Express XRS,13,90000
+Europa Centrale,Zurich,Dubai,04/01/2027,,Global Express XRS,13,78720
 Europa Centrale,Zurich,Mengen,04/01/2027,,Phenom 300,9,5280
-Italia,Venice,Bacau,05/01/2027,06:20,Gulfstream G-200,10,11880
+Italia,Venice,Bacau,05/01/2027,06:20,Gulfstream G-200,10,12840
 UK & Irlanda,London,Paris,05/01/2027,07:00,Falcon 900LX,14,15199
 UK & Irlanda,Edinburgh,Milan,05/01/2027,07:15,Legacy 650,13,12644
-Europa Centrale,Copenhagen,Dublin,05/01/2027,07:25,Gulfstream G-200,9,10560
+Europa Centrale,Copenhagen,Dublin,05/01/2027,07:25,Gulfstream G-200,9,11520
 Iberia,Madrid,Santander,05/01/2027,08:15,Beechjet 400A,8,11352
 Europa Centrale,Geneva,Bourgas,05/01/2027,08:40,Pilatus PC-24,8,15840
-UK & Irlanda,Manchester,Brussels,05/01/2027,08:50,Pilatus PC 12,6,3708
+UK & Irlanda,Manchester,Brussels,05/01/2027,08:50,Pilatus PC 12,6,3690
+Europa Centrale,Geneva,Paris,05/01/2027,09:00,Pilatus PC-24,8,13896
+Italia,Milan,Grosseto,05/01/2027,09:10,Legacy 650,13,5620
 Europa Centrale,Frankfurt,St Moritz,05/01/2027,10:00,Citation XLS+,9,6017
 UK & Irlanda,London,Zurich,05/01/2027,10:00,Falcon 900LX,14,15199
 Europa Centrale,ChÃ¢lons-en-Champagne,Brussels,05/01/2027,10:15,Citation XLS,8,8766
-Grecia,Athens,Geneva,05/01/2027,12:00,Global Express XRS,13,31920
+Europa Centrale,Paderborn,St Moritz,05/01/2027,11:15,Phenom 300,9,11467
+Iberia,Valencia,Palma Mallorca,05/01/2027,11:45,Phenom 300,9,11484
+Grecia,Athens,Geneva,05/01/2027,12:00,Global Express XRS,13,29640
 UK & Irlanda,Northolt,Kortrijk,05/01/2027,12:00,Citation Mustang,4,3000
-Europa Centrale,Salzburg,Paris,05/01/2027,12:00,Global 6000,13,12600
-Europa Centrale,Stuttgart,Westerland,05/01/2027,12:00,Citation M2,5,7200
+Europa Centrale,Salzburg,Paris,05/01/2027,12:00,Global 6000,13,13320
+Europa Centrale,Stuttgart,Westerland,05/01/2027,12:00,Citation M2,6,8462
 UK & Irlanda,Dublin,London,05/01/2027,12:40,Praetor 600,9,9604
 UK & Irlanda,London,Paris,05/01/2027,12:50,Piaggio Avanti II,7,3720
-Italia,Rome,Chambery,05/01/2027,13:00,Pilatus PC 12,6,10038
+Italia,Rome,Chambery,05/01/2027,13:00,Pilatus PC 12,6,9948
 UK & Irlanda,Manchester,Prague,05/01/2027,14:00,Citation XLS+,8,12360
 Europa Centrale,Prague,London,05/01/2027,15:00,Citation XLS+,8,13200
 Europa Centrale,Hanover,Stuttgart,05/01/2027,16:15,Citation M2,5,4920
@@ -1694,36 +1746,37 @@ Italia,Ancona,Prague,05/01/2027,,Citation XLS+,9,9468
 Benelux,Antwerp,Ibiza,05/01/2027,,Citation CJ2,6,14388
 Iberia,Asturias,Palma de Mallorca,05/01/2027,,Citation CJ2+,6,9468
 Europa Centrale,Augsburg,Ljubljana,05/01/2027,,Pilatus PC12 NGX,8,5028
+Europa Centrale,Augsburg,Ljubljana,05/01/2027,,Pilatus PC 12,8,4388
 USA Est,Boca Raton,Zurich,05/01/2027,,Global Express,14,189468
 Italia,Bolzano,Stuttgart,05/01/2027,,Citation Sovereign+,9,6348
 Italia,Bolzano,London,05/01/2027,,Citation Sovereign+,9,12480
 UK & Irlanda,"Borehamwood, Hertfordshire",Gstaad,05/01/2027,,Pilatus PC-12 PRO,8,9588
 Benelux,Brussels,Bern,05/01/2027,,Citation XLS+,9,7068
-Medio Oriente & Africa,Dubai,Munich,05/01/2027,,Gulfstream G-500,13,65160
+Medio Oriente & Africa,Dubai,Munich,05/01/2027,,Gulfstream G-500,13,69000
 Europa Centrale,DÃ¼sseldorf,Paris,05/01/2027,,Falcon 2000LXS,10,15228
 Europa Centrale,DÃ¼sseldorf,Valletta,05/01/2027,,Citation Latitude,9,26628
 Iberia,Faro,Palma de Mallorca,05/01/2027,,Hawker 400XP,7,10548
 Europa Centrale,Frankfurt,Poznan,05/01/2027,,Learjet 60XR,8,10908
 Europa Centrale,Geneva,Burgas,05/01/2027,,Pilatus PC-24,8,20268
-UK & Irlanda,Glasgow,Frankfurt,05/01/2027,,Citation XLS+,9,13560
+UK & Irlanda,Glasgow,Frankfurt,05/01/2027,,Citation XLS+,9,12840
 UK & Irlanda,Jersey,London,05/01/2027,,Pilatus PC-24,8,5400
-Benelux,Kortrijk,Malaga,05/01/2027,,Falcon 2000,10,18360
+Benelux,Kortrijk,Malaga,05/01/2027,,Falcon 2000,10,17640
 Europa Centrale,KÃ¶ln/Bonn,Verona,05/01/2027,,Gulfstream G-600,13,20868
 UK & Irlanda,Leeds,Oslo,05/01/2027,,Challenger 350,9,9840
 UK & Irlanda,Leeds,Palma Mallorca,05/01/2027,,Phenom 300,7,13680
 Benelux,Lelystad,Malmo,05/01/2027,,King Air C90A,7,7788
 Europa Centrale,Linz,St Moritz,05/01/2027,,Citation Mustang,6,5388
-UK & Irlanda,London,Zaragoza,05/01/2027,,HondaJet,5,7440
+UK & Irlanda,London,Zaragoza,05/01/2027,,HondaJet,5,6960
 UK & Irlanda,London,Sint Maarten,05/01/2027,,Global 7500,6,105000
 UK & Irlanda,London,Providenciales,05/01/2027,,Global Express XRS,14,71774
 UK & Irlanda,London,Munich,05/01/2027,,Gulfstream G-280,9,12240
 UK & Irlanda,London,St Moritz,05/01/2027,,Global 5000,13,30480
-UK & Irlanda,London,Bangor,05/01/2027,,Legacy 650,13,44040
+UK & Irlanda,London,Bangor,05/01/2027,,Legacy 650,13,39720
 UK & Irlanda,London,Milan,05/01/2027,,Hawker 400XP,7,7440
 UK & Irlanda,London,Zurich,05/01/2027,,Falcon 900,6,12480
-UK & Irlanda,London,Linz,05/01/2027,,Citation Mustang,4,7440
+UK & Irlanda,London,Linz,05/01/2027,,Citation Mustang,4,6960
 UK & Irlanda,London,Sion,05/01/2027,,Citation CJ2+,6,8760
-UK & Irlanda,London,Bermuda,05/01/2027,,Global Express XRS,14,102960
+UK & Irlanda,London,Bermuda,05/01/2027,,Global Express XRS,14,90120
 UK & Irlanda,London,Chambery,05/01/2027,,Falcon 900LX,13,12480
 USA Ovest,Los Angeles,London,05/01/2027,,Gulfstream G-650ER,16,130680
 Benelux,Luxembourg,Jersey,05/01/2027,,Pilatus PC-24,6,8280
@@ -1763,12 +1816,12 @@ USA Est,Teterboro,Amsterdam,05/01/2027,,Falcon 900B,12,111468
 USA Est,Toronto,Nice,05/01/2027,,Global Express,14,161988
 Europa Centrale,Zurich,St Moritz,05/01/2027,,Global Express,14,7428
 Europa Centrale,Dusseldorf,Rovaniemi,06/01/2027,08:00,Phenom 300,9,16800
-Europa Centrale,Bordeaux,Paris,06/01/2027,09:00,Pilatus PC 12,6,5410
-UK & Irlanda,London,Cherbourg,06/01/2027,09:05,Falcon 2000LXS,8,3701
-UK & Irlanda,London,Cherbourg,06/01/2027,09:05,Falcon 2000LX,4,4937
+Europa Centrale,Bordeaux,Paris,06/01/2027,09:00,Pilatus PC 12,6,5372
+UK & Irlanda,London,Cherbourg,06/01/2027,09:05,Falcon 2000LXS,8,3697
+UK & Irlanda,London,Cherbourg,06/01/2027,09:05,Falcon 2000LX,4,4832
 Medio Oriente & Africa,Dubai,London,06/01/2027,09:42,Challenger 650,12,49680
 Grecia,Athens,Dusseldorf,06/01/2027,12:00,Citation Sovereign,9,21000
-Europa Centrale,Dortmund,Billund,06/01/2027,15:00,Citation CJ2+,6,6240
+Europa Centrale,Dortmund,Billund,06/01/2027,15:00,Citation CJ2+,6,6600
 Benelux,Kortrijk,Frankfurt,06/01/2027,15:35,Citation CJ4,8,5280
 Europa Centrale,Aarhus,Bolzano,06/01/2027,,Phenom 300E,8,11748
 Benelux,Amsterdam,Bern,06/01/2027,,Citation XLS+,8,8388
@@ -1776,12 +1829,12 @@ Benelux,Amsterdam,Berne,06/01/2027,,Citation XLS+,8,8760
 Italia,Ancona,Prague,06/01/2027,,Citation XLS+,9,9468
 Italia,Bari,Milan,06/01/2027,,Hawker 800XP,6,12708
 Europa Centrale,Berlin,Salzburg,06/01/2027,,Citation CJ2,6,7788
-Europa Centrale,Berlin,Dubai,06/01/2027,,Falcon 8X,14,122400
+Europa Centrale,Berlin,Dubai,06/01/2027,,Falcon 8X,14,116280
 USA Est,Boca Raton,Zurich,06/01/2027,,Global Express,14,189468
 Benelux,Brussels,Berne,06/01/2027,,Citation XLS+,8,7800
 Medio Oriente & Africa,Cairo,Munich,06/01/2027,,Citation II,8,8028
-Europa Centrale,Copenhagen,London,06/01/2027,,Phenom 300E,8,6960
-Europa Centrale,Copenhagen,London,06/01/2027,,Phenom 300,6,10200
+Europa Centrale,Copenhagen,London,06/01/2027,,Phenom 300E,8,7320
+Europa Centrale,Copenhagen,London,06/01/2027,,Phenom 300,6,10920
 Europa Centrale,DÃ¼sseldorf,Paris,06/01/2027,,Falcon 2000LXS,10,15228
 UK & Irlanda,Edinburgh,London,06/01/2027,,Citation Latitude,9,8988
 Iberia,Faro,Geneva,06/01/2027,,Falcon 2000,6,32268
@@ -1790,6 +1843,7 @@ Europa Centrale,"GdaÅsk, Poland",Zurich,06/01/2027,,Phenom 300E,8,11148
 Europa Centrale,Geneva,New York,06/01/2027,,Global 6000,14,69120
 Iberia,Girona,London,06/01/2027,,Citation CJ3,6,12000
 Europa Centrale,Hamburg,Bridgetown,06/01/2027,,Falcon 6X,16,182388
+Europa Centrale,Hamburg,Bridgetown,06/01/2027,,Falcon 7X,10,151560
 Europa Centrale,Innsbruck,Bergamo,06/01/2027,,Citation M2,6,3708
 Benelux,Kortrijk,Toulon,06/01/2027,,Citation CJ4,8,4920
 Benelux,Kortrijk,Toulon,06/01/2027,,Citation CJ4 Gen2,9,5880
@@ -1800,11 +1854,11 @@ Europa Centrale,La Roche-Sur-Yon,Paris,06/01/2027,,Citation M2,6,5388
 UK & Irlanda,Leeds,Oslo,06/01/2027,,Challenger 350,9,9840
 Benelux,LiÃ¨ge,Stockholm,06/01/2027,,Embraer ERJ 145,13,26988
 UK & Irlanda,London,Istanbul,06/01/2027,,Falcon 6X,16,64668
-UK & Irlanda,London,Bermuda,06/01/2027,,Global Express XRS,14,102960
-UK & Irlanda,London,Abu Dhabi,06/01/2027,,Praetor 600,9,72720
+UK & Irlanda,London,Bermuda,06/01/2027,,Global Express XRS,14,90120
+UK & Irlanda,London,Abu Dhabi,06/01/2027,,Praetor 600,9,68760
 UK & Irlanda,London,Palma Mallorca,06/01/2027,,Phenom 300,7,12240
 UK & Irlanda,London,Milan,06/01/2027,,Hawker 400XP,7,7440
-UK & Irlanda,London,Friedrichshafen,06/01/2027,,Falcon 2000LXS,10,12000
+UK & Irlanda,London,Friedrichshafen,06/01/2027,,Falcon 2000LXS,10,12720
 UK & Irlanda,London,Miami,06/01/2027,,Falcon 7X,12,148440
 UK & Irlanda,London,Delhi,06/01/2027,,Falcon 7X,12,141480
 UK & Irlanda,London,Sint Maarten,06/01/2027,,Global 7500,6,105000
@@ -1831,7 +1885,7 @@ Europa Centrale,Nice,Paris,06/01/2027,,Global 7500,6,21228
 Europa Centrale,Nice,Barcelona,06/01/2027,,Challenger 3500,8,15854
 Europa Centrale,Oberpfaffenhofen,Prague,06/01/2027,,Citation Sovereign+,9,9468
 Europa Centrale,Oslo,Brussels,06/01/2027,,Legacy 450,8,17148
-Europa Centrale,Ostersund,Chambery,06/01/2027,,Legacy 600,13,23520
+Europa Centrale,Ostersund,Chambery,06/01/2027,,Legacy 600,13,21960
 USA Ovest,Palm Springs,London,06/01/2027,,Global Express,14,139080
 Europa Centrale,Paris,Nice,06/01/2027,,Citation CJ1,5,7908
 Europa Centrale,Paris,London,06/01/2027,,Global 6500,14,10320
@@ -1848,12 +1902,12 @@ Europa Centrale,Stockholm,Zurich,06/01/2027,,Falcon 6X,6,39468
 Europa Centrale,Stockholm,Oberpfaffenhofen,06/01/2027,,Praetor 600,9,24468
 Europa Centrale,Stockholm,Paris,06/01/2027,,Falcon 6X,16,41028
 Europa Centrale,Stuttgart,Giebelstadt,06/01/2027,,Citation XLS+,9,6000
-Iberia,Terceira,Bogota,06/01/2027,,Falcon 2000LX,8,56640
+Iberia,Terceira,Bogota,06/01/2027,,Falcon 2000LX,8,53280
 USA Est,Teterboro,Amsterdam,06/01/2027,,Falcon 900B,12,111468
 Altre Tratte,Tulum,Paris,06/01/2027,,Global 6000,13,202668
 Benelux,Weert,Milan,06/01/2027,,Pilatus PC-24,8,9228
 Europa Centrale,Zurich,Seychelles,06/01/2027,,Gulfstream G-650,13,180228
-UK & Irlanda,Manchester,Chambery,07/01/2027,06:33,Pilatus PC 12,6,12708
+UK & Irlanda,Manchester,Chambery,07/01/2027,06:33,Pilatus PC 12,6,12617
 Iberia,Malaga,Albacete,07/01/2027,15:11,Citation CJ2,6,5280
 Europa Centrale,Chambery,Nice,07/01/2027,19:58,Learjet 60XR,7,5520
 Italia,Albenga,St Moritz,07/01/2027,,Falcon 900,6,9468
@@ -1867,7 +1921,7 @@ USA Est,Boca Raton,Zurich,07/01/2027,,Global Express,14,189468
 Italia,Bolzano,Paris,07/01/2027,,Citation Latitude,7,11340
 Europa Centrale,Bratislava,Geneva,07/01/2027,,Citation CJ4 Gen2,8,8160
 Benelux,Bruges,Dublin,07/01/2027,,Falcon 2000,10,18062
-Balcani / EST-EU,Bucharest,Chambery,07/01/2027,,Citation XLS+,8,16320
+Balcani / EST-EU,Bucharest,Chambery,07/01/2027,,Citation XLS+,8,15000
 Medio Oriente & Africa,Cairo,Munich,07/01/2027,,Citation II,6,16488
 Europa Centrale,Clermont-Ferrand,Annemasse,07/01/2027,,Pilatus PC12 NGX,8,3828
 UK & Irlanda,Dublin,Nice,07/01/2027,,Citation XLS+,9,17268
@@ -1883,7 +1937,7 @@ Europa Centrale,Geneva,Maafaru,07/01/2027,,Global Express XRS,13,120714
 Europa Centrale,Geneva,Liverpool,07/01/2027,,Citation M2,5,8520
 Europa Centrale,Geneva,Wroclaw,07/01/2027,,Citation M2,5,7961
 Iberia,Girona,London,07/01/2027,,Citation CJ3,7,12000
-UK & Irlanda,Glasgow,Bermuda,07/01/2027,,Global Express XRS,14,98160
+UK & Irlanda,Glasgow,Bermuda,07/01/2027,,Global Express XRS,14,85920
 Europa Centrale,Hamburg,Bridgetown,07/01/2027,,Falcon 6X,16,182388
 Europa Centrale,Innsbruck,Toulon,07/01/2027,,Citation CJ2,6,7920
 Balcani / EST-EU,Istanbul,Zurich,07/01/2027,,Global 6000,6,46788
@@ -1919,8 +1973,8 @@ Europa Centrale,Paris,London,07/01/2027,,Citation Latitude,6,7980
 Europa Centrale,Paris,Bridgetown,07/01/2027,,Global 7500,12,107760
 Europa Centrale,Paris,London,07/01/2027,,Falcon 2000LXS,10,7320
 Iberia,Reus,Cascais,07/01/2027,,Pilatus PC-24,8,11748
-Balcani / EST-EU,Riga,London,07/01/2027,,Legacy 650,13,15960
-Balcani / EST-EU,Riga,London,07/01/2027,,Legacy 600,6,19920
+Balcani / EST-EU,Riga,London,07/01/2027,,Legacy 650,13,14040
+Balcani / EST-EU,Riga,London,07/01/2027,,Legacy 600,6,18600
 Europa Centrale,Sion,Paris,07/01/2027,,Global Express XRS,14,12708
 USA Est,St Petersburg-Clearwater,Geneva,07/01/2027,,Global Express,14,187908
 USA Est,Teterboro,Amsterdam,07/01/2027,,Falcon 900B,12,111468
@@ -1934,7 +1988,7 @@ UK & Irlanda,London,Vienna,08/01/2027,06:00,Praetor 600,9,18408
 Benelux,Brussels,Geneva,08/01/2027,09:00,Dassault Falcon 8X,14,25950
 Europa Centrale,Stuttgart,Mannheim,08/01/2027,09:00,Cessna Grand Caravan 208B,9,2760
 Grecia,Athens,St Moritz,08/01/2027,12:00,Citation Sovereign,10,16440
-Benelux,Brussels,Manchester,08/01/2027,14:48,Pilatus PC 12,6,4210
+Benelux,Brussels,Manchester,08/01/2027,14:48,Pilatus PC 12,6,4193
 Benelux,Antwerp,Alicante,08/01/2027,,Citation XLS,8,17388
 Iberia,Barcelona,Madrid,08/01/2027,,Falcon 2000LX,8,7440
 Balcani / EST-EU,Belgrade,Milan,08/01/2027,,Citation Encore+,7,7788
@@ -1947,6 +2001,7 @@ Europa Centrale,Budapest,Vienna,08/01/2027,,Challenger 3500,9,6468
 Medio Oriente & Africa,Cairo,Munich,08/01/2027,,Citation II,6,16488
 Medio Oriente & Africa,Cairo,Bolzano,08/01/2027,,Citation Sovereign,8,24480
 Balcani / EST-EU,ChiÅinÄu,Aix-Les-Bains,08/01/2027,,Legacy 600,13,36348
+Medio Oriente & Africa,Dubai,Munich,08/01/2027,,Global 7500,18,94776
 Italia,Florence,Istanbul,08/01/2027,,Hawker 750,8,22188
 Europa Centrale,Friedrichshafen,Salzburg,08/01/2027,,Citation XLS+,6,4668
 Europa Centrale,Geneva,Vienna,08/01/2027,,Citation CJ3+,7,9108
@@ -1965,8 +2020,8 @@ Europa Centrale,Klagenfurt,Barcelona,08/01/2027,,Challenger 3500,8,26146
 Altre Tratte,Koh Samui,Amsterdam,08/01/2027,,Falcon 8X,14,216120
 UK & Irlanda,London,Istanbul,08/01/2027,,Falcon 6X,16,64668
 UK & Irlanda,London,St. George's,08/01/2027,,Falcon 7X,12,145800
-USA Est,London,Halifax,08/01/2027,,Falcon 900LX,13,52080
-UK & Irlanda,London,Geneva,08/01/2027,,Phenom 300E,8,5880
+USA Est,London,Halifax,08/01/2027,,Falcon 900LX,13,48120
+UK & Irlanda,London,Geneva,08/01/2027,,Phenom 300E,8,6360
 UK & Irlanda,London,Bolzano,08/01/2027,,Citation Sovereign,6,13440
 UK & Irlanda,London,Innsbruck,08/01/2027,,Falcon 900LX,13,14760
 UK & Irlanda,London,Jersey,08/01/2027,,Citation CJ1+,6,3840
@@ -2009,7 +2064,7 @@ Europa Centrale,Zurich,Rotterdam,08/01/2027,,Legacy 600,13,14388
 Europa Centrale,Zurich,Gstaad,08/01/2027,,Pilatus PC12 NGX,8,2760
 Benelux,Brussels,Geneva,09/01/2027,09:00,Dassault Falcon 8X,14,25950
 Europa Centrale,Nice,Athens,09/01/2027,12:00,Challenger 350,8,21000
-Europa Centrale,Stockholm,London,09/01/2027,17:00,Legacy 600,13,17160
+Europa Centrale,Stockholm,London,09/01/2027,17:00,Legacy 600,13,16080
 Iberia,Alicante,Nuremberg,09/01/2027,,Challenger 604,12,32268
 Benelux,Amsterdam,Innsbruck,09/01/2027,,Citation CJ3,7,9299
 Benelux,Antwerp,Alicante,09/01/2027,,Citation XLS,8,17388
@@ -2039,7 +2094,7 @@ Balcani / EST-EU,Istanbul,St Moritz,09/01/2027,,Citation XLS+,9,19068
 Europa Centrale,KÃ¶ln/Bonn,Palma de Mallorca,09/01/2027,,Citation CJ2+,6,11388
 Balcani / EST-EU,Ljubljana,Geneva,09/01/2027,,Citation CJ3+,7,5388
 UK & Irlanda,London,Paris,09/01/2027,,Global 6000,6,8040
-UK & Irlanda,London,Chambery,09/01/2027,,Falcon 2000LXS,10,11760
+UK & Irlanda,London,Chambery,09/01/2027,,Falcon 2000LXS,10,12480
 UK & Irlanda,London,Geneva,09/01/2027,,Citation XLS+,6,10080
 UK & Irlanda,London,Rimini,09/01/2027,,Pilatus PC-24,8,11760
 UK & Irlanda,London,Chambery,09/01/2027,,Citation XLS,8,7200
@@ -2055,10 +2110,11 @@ Italia,Milan,Geneva,09/01/2027,,Gulfstream G-500,14,10668
 Italia,Milan,Aix-Les-Bains,09/01/2027,,Citation XLS+,6,4668
 Italia,Milan,London,09/01/2027,,Learjet 45,8,8520
 Europa Centrale,Monchengladbach,Cascais,09/01/2027,,Phenom 300E,8,18708
+Europa Centrale,Munich,Miami,09/01/2027,,Global 7500,18,162624
 Europa Centrale,Munich,London,09/01/2027,,Citation CJ2,6,10320
-Europa Centrale,Nice,Antwerp,09/01/2027,,Falcon 2000LX,10,13668
 Europa Centrale,Nice,Paris,09/01/2027,,Citation Latitude,6,11748
-UK & Irlanda,Northolt,Geneva,09/01/2027,,Citation XLS+,6,10440
+Europa Centrale,Nice,Antwerp,09/01/2027,,Falcon 2000LX,10,16746
+UK & Irlanda,Northolt,Geneva,09/01/2027,,Citation XLS+,6,9840
 Europa Centrale,Nuremberg,Vilnius,09/01/2027,,Challenger 604,12,24348
 Iberia,Palma de Mallorca,Madrid,09/01/2027,,Global 6000,6,17988
 Europa Centrale,Paris,Lille,09/01/2027,,Phenom 300,6,3348
@@ -2080,12 +2136,13 @@ Europa Centrale,Zurich,San Francisco,09/01/2027,,Global 6000,13,227268
 Italia,Milan,Sion,10/01/2027,12:00,Pilatus PC-24,8,5400
 Europa Centrale,St Moritz,Nice,10/01/2027,12:00,Citation CJ2+,7,5160
 Benelux,Antwerp,Alicante,10/01/2027,13:15,Citation XLS,8,10560
-Benelux,Maastricht,Alicante,10/01/2027,13:15,Citation Mustang,5,9840
+Benelux,Maastricht,Alicante,10/01/2027,13:15,Citation Mustang,5,9240
 Europa Centrale,Altenrhein,Erfurt,10/01/2027,,Citation M2,5,5150
 Benelux,Amsterdam,Zurich,10/01/2027,,Citation Latitude,6,10428
 Benelux,Amsterdam,Innsbruck,10/01/2027,,Citation CJ3,7,8758
 Benelux,Antwerp,BraganÃ§a,10/01/2027,,Pilatus PC-24,8,13428
 Benelux,Antwerp,Geneva,10/01/2027,,Citation CJ3+,7,6708
+Iberia,Barcelona,Biarritz,10/01/2027,,Challenger 3500,8,6960
 Iberia,Barcelona,Klagenfurt,10/01/2027,,Challenger 3500,8,26928
 Europa Centrale,Berlin,Milan,10/01/2027,,Phenom 300E,8,9228
 USA Est,Boca Raton,Geneva,10/01/2027,,Global Express,14,124788
@@ -2097,9 +2154,10 @@ Europa Centrale,Dortmund,Salzburg,10/01/2027,,King Air B200,9,6540
 Europa Centrale,Dusseldorf,Malaga,10/01/2027,,Citation Latitude,6,19560
 Europa Centrale,Geneva,London,10/01/2027,,Falcon 6X,14,23388
 Europa Centrale,Geneva,Faro,10/01/2027,,Falcon 2000,6,32268
-Europa Centrale,Geneva,Bologna,10/01/2027,,Pilatus PC-12/47E (NG),8,4680
+Europa Centrale,Geneva,Bologna,10/01/2027,,Pilatus PC-12/47E (NG),8,4920
 Europa Centrale,Giebelstadt,Stuttgart,10/01/2027,,Citation XLS+,9,6000
 Europa Centrale,Graz,Teterboro,10/01/2027,,Global 6000,13,166188
+Europa Centrale,Graz,New York,10/01/2027,,Global 6000,10,76080
 Europa Centrale,Hamburg,Florence,10/01/2027,,Citation XLS+,6,13428
 Europa Centrale,Hamburg,Geneva,10/01/2027,,Citation XLS+,9,10788
 Europa Centrale,Hannover,Innsbruck,10/01/2027,,Citation XLS Gen 2,8,8148
@@ -2144,18 +2202,18 @@ Europa Centrale,Stuttgart,Birmingham,10/01/2027,,Citation M2,6,10428
 Europa Centrale,Stuttgart,Kigali,10/01/2027,,Global 6000,14,95130
 Europa Centrale,Stuttgart,Klagenfurt,10/01/2027,,Global 6000,15,8040
 Balcani / EST-EU,Suceava,London,10/01/2027,,Phenom 300E,8,10920
-Iberia,Tenerife,Chester,10/01/2027,,Hawker 750,8,34320
+Iberia,Tenerife,Chester,10/01/2027,,Hawker 750,8,31680
 Iberia,Valencia,Agadir,10/01/2027,,Citation XLS+,9,15588
 Italia,Venice,Chambery,10/01/2027,,King Air 200 GT,8,2006
 Balcani / EST-EU,Vilnius,Sion,10/01/2027,,Phenom 300E,8,16188
 Europa Centrale,Zurich,San Francisco,10/01/2027,,Global 6000,13,227268
 Europa Centrale,Zurich,Washington,10/01/2027,,Falcon 2000LXS,10,68280
-Europa Centrale,Zurich,London,10/01/2027,,Phenom 300E,8,5760
-Europa Centrale,Zurich,London,10/01/2027,,Phenom 300,6,8640
+Europa Centrale,Zurich,London,10/01/2027,,Phenom 300E,8,6120
+Europa Centrale,Zurich,London,10/01/2027,,Phenom 300,6,9120
 Europa Centrale,Zurich,Miami,10/01/2027,,Global Express,15,120840
 Europa Centrale,Metz/Nancy,Luxembourg,11/01/2027,06:00,Citation CJ4,9,2520
-UK & Irlanda,Dublin,Manchester,11/01/2027,09:00,Pilatus PC 12,6,5312
-Europa Centrale,Zurich,London,11/01/2027,09:40,Pilatus PC 12,6,8423
+UK & Irlanda,Dublin,Manchester,11/01/2027,09:00,Pilatus PC 12,6,5287
+Europa Centrale,Zurich,London,11/01/2027,09:40,Pilatus PC 12,6,8389
 Europa Centrale,Prague,Geneva,11/01/2027,13:00,Gulfstream G-V,14,12240
 Benelux,Luxembourg,Metz/Nancy,11/01/2027,20:00,Citation CJ4,9,2520
 Balcani / EST-EU,Belgrade,Geneva,11/01/2027,,Citation XLS+,6,13668
@@ -2213,7 +2271,7 @@ Iberia,Girona,Kortrijk,12/01/2027,,Citation CJ4,8,6600
 Iberia,Girona,Kortrijk,12/01/2027,,Citation CJ4 Gen2,9,6600
 Iberia,Ibiza,Gerona,12/01/2027,,Citation CJ2+,6,4788
 Iberia,Ibiza,London,12/01/2027,,Citation CJ2,6,12720
-Europa Centrale,Klagenfurt,Genoa,12/01/2027,,Global 6000,15,9360
+Europa Centrale,Klagenfurt,Genoa,12/01/2027,,Global 6000,15,9840
 Benelux,Kortrijk,London,12/01/2027,,Citation Mustang,4,4188
 Benelux,Kortrijk,Northolt,12/01/2027,,Citation Mustang,4,3000
 Altre Tratte,La Romana,Geneva,12/01/2027,,Global Express,14,180228
@@ -2226,7 +2284,7 @@ UK & Irlanda,London,Genoa,12/01/2027,,Global 6000,15,30780
 UK & Irlanda,London,Tenerife,12/01/2027,,Citation Sovereign,6,32520
 UK & Irlanda,London,Larnaca,12/01/2027,,Global 6000,14,57646
 UK & Irlanda,London,Milan,12/01/2027,,Learjet 45,8,8520
-USA Ovest,Los Angeles,Paris,12/01/2027,,Global 6000,14,104160
+USA Ovest,Los Angeles,Paris,12/01/2027,,Global 6000,14,104640
 Iberia,Madrid,Gerona,12/01/2027,,Citation CJ3,7,6828
 Italia,Milan,Geneva,12/01/2027,,Gulfstream G-500,13,10908
 Europa Centrale,Munich,London,12/01/2027,,Citation CJ2,6,10320
