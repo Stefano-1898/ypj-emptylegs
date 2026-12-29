@@ -1,3 +1,4 @@
+29/12/2026 15:16:40 — Errore: TypeError: '>' not supported between instances of 'NoneType' and 'int'
 29/12/2026 13:16:35 — Errore: TypeError: '>' not supported between instances of 'NoneType' and 'int'
 29/12/2026 11:16:23 — Errore: TypeError: '>' not supported between instances of 'NoneType' and 'int'
 29/12/2026 09:16:27 — Errore: TypeError: '>' not supported between instances of 'NoneType' and 'int'
@@ -198,4 +199,3 @@
 09/12/2026 19:16:14 — Controllo automatico OK: accesso valido, 270 voli in community, 120 con partenza Europa/Med/Medio Oriente, di cui 120 non presenti su Telegram.
 09/12/2026 17:16:24 — Controllo automatico OK: accesso valido, 271 voli in community, 121 con partenza Europa/Med/Medio Oriente, di cui 121 non presenti su Telegram.
 09/12/2026 15:16:24 — Controllo automatico OK: accesso valido, 259 voli in community, 116 con partenza Europa/Med/Medio Oriente, di cui 116 non presenti su Telegram.
-09/12/2026 13:16:21 — Controllo automatico OK: accesso valido, 249 voli in community, 108 con partenza Europa/Med/Medio Oriente, di cui 108 non presenti su Telegram.
