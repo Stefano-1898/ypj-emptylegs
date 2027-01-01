@@ -1,3 +1,5 @@
+01/01/2027 21:17 — Elenco unico: 3438 voli (Community 3438, Telegram 0, doppioni tolti 0, partenze corrette 10). Per area: Europa Centrale 1595, UK & Irlanda 669, Iberia 317, Benelux 221, Italia 194, Balcani / EST-EU 133, USA Est 122, USA Ovest 67, Medio Oriente & Africa 57, Altre Tratte 53, Grecia 10.
+01/01/2027 21:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
 01/01/2027 19:16 — Elenco unico: 3417 voli (Community 3417, Telegram 0, doppioni tolti 0, partenze corrette 10). Per area: Europa Centrale 1591, UK & Irlanda 664, Iberia 311, Benelux 221, Italia 192, Balcani / EST-EU 130, USA Est 122, USA Ovest 67, Medio Oriente & Africa 56, Altre Tratte 53, Grecia 10.
 01/01/2027 19:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
 01/01/2027 17:16 — Elenco unico: 3582 voli (Community 3582, Telegram 0, doppioni tolti 0, partenze corrette 10). Per area: Europa Centrale 1646, UK & Irlanda 687, Iberia 339, Benelux 233, Italia 206, Balcani / EST-EU 139, USA Est 133, USA Ovest 70, Medio Oriente & Africa 62, Altre Tratte 57, Grecia 10.
@@ -57,5 +59,3 @@
 29/12/2026 23:16 — Elenco unico: 3362 voli (Community 3362, Telegram 0, doppioni tolti 0, partenze corrette 2). Per area: Europa Centrale 1587, UK & Irlanda 584, Iberia 319, Benelux 218, Italia 200, Balcani / EST-EU 137, USA Est 112, Altre Tratte 72, USA Ovest 66, Medio Oriente & Africa 60, Grecia 7.
 29/12/2026 23:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
 29/12/2026 21:16 — Elenco unico: 3387 voli (Community 3387, Telegram 0, doppioni tolti 0, partenze corrette 2). Per area: Europa Centrale 1558, UK & Irlanda 559, Iberia 340, Benelux 237, Italia 209, Balcani / EST-EU 141, USA Est 126, Altre Tratte 74, USA Ovest 70, Medio Oriente & Africa 64, Grecia 9.
-29/12/2026 21:16 — Controllo eseguito, nessuna novità: 0 voli futuri.
-29/12/2026 19:16 — Elenco unico: 3238 voli (Community 3238, Telegram 0, doppioni tolti 0, partenze corrette 1). Per area: Europa Centrale 1485, UK & Irlanda 541, Iberia 326, Benelux 225, Italia 202, Balcani / EST-EU 123, USA Est 121, Altre Tratte 71, USA Ovest 70, Medio Oriente & Africa 64, Grecia 10.
